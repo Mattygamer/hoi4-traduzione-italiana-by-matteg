@@ -65,7 +65,7 @@ Sono rimaste volutamente in inglese le righe che non hanno testo da tradurre (so
 
 ## Licenza
 
-I testi tradotti (cartella `mod`) sono rilasciati con licenza [**Creative Commons Attribuzione - Non commerciale - Condividi allo stesso modo 4.0 Internazionale (CC BY-NC-SA 4.0)**](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.it): potete usarli, modificarli e ridistribuirli citando gli autori, senza scopi commerciali e con la stessa licenza. Vedi [LICENSE](LICENSE).
+I testi tradotti (cartella `mod`) sono rilasciati con licenza [**Creative Commons Attribuzione - Non commerciale - Condividi allo stesso modo 4.0 Internazionale (CC BY-NC-SA 4.0)**](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.it): potete usarli, modificarli e ridistribuirli citando gli autori, senza scopi commerciali e con la stessa licenza. Testo completo in [LICENSE](LICENSE), attribuzioni in [NOTICE](NOTICE).
 
 Lo script in `tools` è rilasciato con licenza MIT, vedi [tools/LICENSE-MIT](tools/LICENSE-MIT).
 
