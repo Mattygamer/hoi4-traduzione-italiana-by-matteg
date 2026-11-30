@@ -2,7 +2,7 @@
 
 Mod di localizzazione che porta in italiano i testi di **Hearts of Iron IV 1.20**: focus, eventi, decisioni, interfaccia e descrizioni.
 
-> **Stato:** traduzione assistita da IA, **rivista e provata in gioco da matteg**. Possono restare imprecisioni: segnalatele con una *issue*.
+> **Stato:** traduzione assistita da IA, **rivista e provata in gioco**. Possono restare imprecisioni: segnalatele con una *issue*.
 
 ## Cosa contiene
 
@@ -18,7 +18,7 @@ Sono rimaste volutamente in inglese le righe che non hanno testo da tradurre (so
 
 ## Crediti
 
-- **Traduzione di base:** [Traduzione Italiana - Italian Localisation](https://steamcommunity.com/sharedfiles/filedetails/?id=2893881113) (Steam Workshop), autore: **Arukan**, inclusa con il suo permesso.
+- **Traduzione di base:** [Traduzione Italiana - Italian Localisation](https://steamcommunity.com/sharedfiles/filedetails/?id=2893881113) (Steam Workshop), autore: **Arukan**.
 - **Integrazione 1.20 e revisione:** **matteg**. Le righe nuove sono state tradotte con l'aiuto di un modello di IA, con controllo automatico di chiavi, segnaposto e virgolette, e riviste giocando.
 - Hearts of Iron IV è un marchio di Paradox Interactive. Questo progetto non è affiliato a Paradox né da essa approvato.
 
