@@ -1,0 +1,158 @@
+﻿l_english:
+
+ BOP_TOOLTIP:1 "Il §Y[root.GetPowerBalanceName]§! è attualmente [?.root.power_balance_value|0%H] sul lato di §Y[root.GetActiveSideName]§!"
+ BOP_TOOLTIP_TREND:0 "Il rapporto di forza si sta attualmente spostando dalla parte di §Y[root.GetTrendingSideName]§! da [root.GetBopTrendTextIcon][root.GetChangeRateDesc].\n[root.GetPowerBalanceModDesc]"
+ BOP_TOOLTIP_STABLE:0 "Il rapporto di forza è attualmente stabile."
+ BOP_LEFT_SIDE_TOOLTIP:0 "[root.GetLeftSideName]"
+ BOP_RIGHT_SIDE_TOOLTIP:0 "[root.GetRightSideName]"
+ BOP_ACTIVE_RANGE_DESC:0 "[root.GetActiveRangeName]"
+ BOP_ACTIVE_RANGE_TOOLTIP:0 "[root.GetActiveRangeModDesc][root.GetActiveRangeRuleDesc]"
+
+ BOP_CHANGE_RATE_DAILY:2 "$VALUE|2%H$ per giorno"
+ BOP_CHANGE_RATE_WEEKLY:2 "$VALUE|2%H$ per settimana"
+
+ BOP_RANGE_DESC:0 "$NAME|Y$\nPortata: $MIN|%Y$ - $MAX|%Y$\n$MODIFIER$\n$RULE$\n$ACTIVATION_EFFECT$\n$DEACTIVATION_EFFECT$"
+ BOP_RANGE_MODIFIER:0 "§YModificatori:§!\n$DESC$"
+ BOP_RANGE_RULE:0 "§YRegole:§!\n$DESC$"
+ BOP_RANGE_ACTIVATION_EFFECT:0 "\n§YEffetto dell'attivazione:§!\n$DESC$"
+ BOP_RANGE_DEACTIVATION_EFFECT:0 "\n§YEffetto della disattivazione:§!\n$DESC$"
+ 
+ BOP_PERCENTAGE:0 "$VALUE|0%$"
+ BOP_LEVELS:0 "$UNLOCKED$/$TOTAL$"
+ 
+ BOP_STATIC_MODIFIER:0 "$NAME|H$"
+ 
+ ETH_centralization_balance:0 "Equilibrio di Potere"
+ ETH_mesafint_total_control_range:0 "Mesafint Controllano la Politica"
+ ETH_mesafint_dominant_range:0 "Mesafint Dominano la Politica"
+ ETH_mesafint_power_range:0 "Mesafint al Potere"
+ ETH_mesafint_influence_range:0 "Mesafint Influenzano la Politica"
+ ETH_balance_range:0 "Equilibrio Politico"
+ ETH_mekwanint_influence_range:0 "Mekwanint Influenzano la Politica"
+ ETH_mekwanint_power_range:0 "Mekwanint al Potere"
+ ETH_mekwanint_dominant_range:0 "Mekwanint Dominano la Politica"
+ ETH_mekwanint_total_control_range:0 "Mekwanint Controllano la Politica"
+ 
+ ETH_decentralization_anarchist:0 "Anarchici"
+ ETH_total_anarchist_range:0 "Anarchici Controllano la Politica"
+ ETH_anarchist_dominant_range:0 "Anarchici Dominano la Politica"
+ ETH_anarchist_power_range:0 "Anarchici al Potere"
+ ETH_anarchist_influence_range:0 "Anarchici influenzano la Politica"
+
+ ETH_communist_side:0 "Comunisti"
+ ETH_communist_total_control_range:0 "Comunisti Controllano la Politica"
+ ETH_communist_influence_range:0 "Comunisti Influenzano la Politica"
+ ETH_communist_power_range:0 "Comunisti al Potere"
+ ETH_communist_dominant_range:0 "Comunisti Dominano la Politica"
+
+ ETH_bop_is_mesafint_influence_or_higher_tt:0 "Influenza Mesafint:\n Almeno §Y$ETH_mesafint_influence_range$§!"
+ ETH_bop_is_mesafint_power_or_higher_tt:0 "Influenza Mesafint:\n Almeno §Y$ETH_mesafint_power_range$§!"
+ ETH_bop_is_mekwanint_influence_or_higher_tt:0 "Influenza Mekwanint:\n Almeno §Y$ETH_mekwanint_influence_range$§!"
+ ETH_bop_is_mekwanint_power_or_higher_tt:0 "Influenza Mekwanint:\n Almeno §Y$ETH_mekwanint_power_range$§!"
+ # Ethiopia Static Modifiers 
+ ETH_withdraw_priviliges_power_balance:0 "Privilegi dei Mesafint Ridotti"
+ ETH_increase_priviliges_power_balance:0 "Privilegi dei Mesafint Aumentati"
+ ETH_increase_communist_power_balance:0 "Il sostegno al comunismo è in aumento"
+ ETH_increase_anarchist_power_balance:0 "Il sostegno all'anarchismo è in aumento"
+ ETH_bop_anarchist_communist_changed:0 "Meno di un anno dall'inizio della campagna di sostegno."
+ ETH_bop_anarchist_privileges_changed:0 "Meno di un anno dall'inizio della campagna di sostegno."
+ ETH_mesafint_side:0 "Dalla parte dei §YMesafint§!"
+ ETH_mekwanint_side:0 "Dalla parte dei §YMekwanint§!"
+
+ ETH_mesafint_total_control_range_state_modifiers_tt:1 "\n§YModificatori di stato:§!\n$MODIFIER_LOCAL_BUILDING_SLOTS_FACTOR$: §R-25%§!\n$modifier_production_speed_infrastructure_factor$: §R-20%§!\n$MODIFIER_LOCAL_RESOURCES_FACTOR$: §R-20%§!\n$MODIFIERS_ARMY_DEFENCE_FACTOR$: §G+20%§!\n$MODIFIERS_ARMY_ATTACK_FACTOR$: §G+20%§!\n$MODIFIER_RECRUITABLE_POPULATION_FACTOR$: §R-25%§!\n$MODIFIER_ARMY_SPEED_FACTOR$: §G+10%§!"
+ ETH_mesafint_dominant_range_state_modifiers_tt:0 "\n§YModificatori di stato:§!\n$MODIFIER_LOCAL_BUILDING_SLOTS_FACTOR$: §R-20%§!\n$modifier_production_speed_infrastructure_factor$: §R-15%§!\n$MODIFIER_LOCAL_RESOURCES_FACTOR$: §R-15%§!\n$MODIFIERS_ARMY_DEFENCE_FACTOR$: §G+15%§!\n$MODIFIERS_ARMY_ATTACK_FACTOR$: §G+15%§!\n$MODIFIER_RECRUITABLE_POPULATION_FACTOR$: §R-20%§!\n$MODIFIER_ARMY_SPEED_FACTOR$: §G+10%§!"
+ ETH_mesafint_power_range_state_modifiers_tt:1 "\n§YModificatori di stato:§!\n$MODIFIER_LOCAL_BUILDING_SLOTS_FACTOR$: §R-15%§!\n$modifier_production_speed_infrastructure_factor$: §R-10%§!\n$MODIFIER_LOCAL_RESOURCES_FACTOR$: §R-10%§!\n$MODIFIERS_ARMY_DEFENCE_FACTOR$: §G+10%§!\n$MODIFIERS_ARMY_ATTACK_FACTOR$: §G+10%§!\n$MODIFIER_RECRUITABLE_POPULATION_FACTOR$: §R-15%§!\n$MODIFIER_ARMY_SPEED_FACTOR$: §G+10%§!"
+ ETH_mesafint_influence_range_state_modifiers_tt:1 "\n§YModificatori di stato:§!\n$MODIFIER_LOCAL_BUILDING_SLOTS_FACTOR$: §R-10%§!\n$modifier_production_speed_infrastructure_factor$: §R-5%§!\n$MODIFIER_LOCAL_RESOURCES_FACTOR$: §R-5%§!\n$MODIFIERS_ARMY_DEFENCE_FACTOR$: §G+5%§!\n$MODIFIERS_ARMY_ATTACK_FACTOR$: §G+5%§!\n$MODIFIER_RECRUITABLE_POPULATION_FACTOR$: §R-10%§!\n$MODIFIER_ARMY_SPEED_FACTOR$: §G+10%§!"
+ 
+ ETH_balance_range_tt:1 "\n§YModificatori di stato:§!\n$MODIFIER_LOCAL_BUILDING_SLOTS_FACTOR$: §Y0%§!\n$MODIFIER_LOCAL_RESOURCES_FACTOR$: §Y0%§!\n$MODIFIERS_ARMY_DEFENCE_FACTOR$: §Y0%§!\n$MODIFIERS_ARMY_ATTACK_FACTOR$: §Y0%§!\n$MODIFIER_ARMY_SPEED_FACTOR$: §Y0%§!"
+ 
+ ETH_mekwanint_influence_range_state_modifiers_tt:1 "\n§YModificatori di stato:§!\n$MODIFIER_LOCAL_BUILDING_SLOTS_FACTOR$: §R-5%§!\n$modifier_production_speed_infrastructure_factor$: §G+5%§!\n$MODIFIER_LOCAL_RESOURCES_FACTOR$: §G+5%§!\n$MODIFIERS_ARMY_DEFENCE_FACTOR$: §R-5%§!\n$MODIFIERS_ARMY_ATTACK_FACTOR$: §G+0%§!\n$MODIFIER_RECRUITABLE_POPULATION_FACTOR$: §G+5%§!\n$MODIFIER_ARMY_SPEED_FACTOR$: §R-10%§!"
+ ETH_mekwanint_power_range_state_modifiers_tt:1 "\n§YModificatori di stato:§!\n$MODIFIER_LOCAL_BUILDING_SLOTS_FACTOR$: §G+0%§!\n$modifier_production_speed_infrastructure_factor$: §G+10%§!\n$MODIFIER_LOCAL_RESOURCES_FACTOR$: §G+10%§!\n$MODIFIERS_ARMY_DEFENCE_FACTOR$: §R-10%§!\n$MODIFIERS_ARMY_ATTACK_FACTOR$: §R-5%§!\n$MODIFIER_RECRUITABLE_POPULATION_FACTOR$: §G+10%§!\n$MODIFIER_ARMY_SPEED_FACTOR$: §R-10%§!"
+ ETH_mekwanint_dominant_range_state_modifiers_tt:1 "\n§YModificatori di stato:§!\n$MODIFIER_LOCAL_BUILDING_SLOTS_FACTOR$: §G+0%§!\n$modifier_production_speed_infrastructure_factor$: §G+15%§!\n$MODIFIER_LOCAL_RESOURCES_FACTOR$: §G+15%§!\n$MODIFIERS_ARMY_DEFENCE_FACTOR$: §R-15%§!\n$MODIFIERS_ARMY_ATTACK_FACTOR$: §R-5%§!\n$MODIFIER_RECRUITABLE_POPULATION_FACTOR$: §G+15%§!\n$MODIFIER_ARMY_SPEED_FACTOR$: §R-10%§!"
+ ETH_mekwanint_total_control_range_state_modifiers_tt:1 "\n§YModificatori di stato:§!\n$MODIFIER_LOCAL_BUILDING_SLOTS_FACTOR$: §G+0%§!\n$modifier_production_speed_infrastructure_factor$: §G+20%§!\n$MODIFIER_LOCAL_RESOURCES_FACTOR$: §G+20%§!\n$MODIFIERS_ARMY_DEFENCE_FACTOR$: §R-20%§!\n$MODIFIERS_ARMY_ATTACK_FACTOR$: §R-10%§!\n$MODIFIER_RECRUITABLE_POPULATION_FACTOR$: §G+20%§!\n$MODIFIER_ARMY_SPEED_FACTOR$: §R-10%§!"
+ 
+ 
+ ETH_risk_of_rebellion_tt:0 "Rischio di ribellione\n Una ribellione si scatenerà se la stabilità è inferiore a §Y15%§! o se la popolarità del partito al governo è inferiore a §Y40%§!."
+ ETH_risk_of_disintegration_tt:0 "§RRischio§! di [ROOT.GetName] cade a pezzi\n il paese si dividerà se la stabilità è inferiore a §Y15%§! o se la popolarità del partito al governo è inferiore a §Y40%§!."
+ ETH_risk_of_demoralized_ras_tt:0 "§RRischio§! di Rs demoralizzati se controllano solo il 50% o meno del territorio nazionale.\n Questo farà scattare una §Ymission§! per riprendere il paese."
+ ETH_BoP_spanish_exiles_modifier:0 "Rifugio per gli anarchici spagnoli in esilio"
+
+ ####### SWITZERLAND BoP Modifiers #######
+
+ SWI_centralization_bop:1 "Equilibrio di Potere"
+ SWI_centralization_bop_canton:0 "Cantoni"
+ SWI_centralization_bop_council:0 "Consiglio Federale"
+ SWI_centralization_bop_fully_cantons:0 "Potere Assoluto dei Cantoni"
+ SWI_centralization_bop_very_cantons:0 "Forte Influenza dei Cantoni"
+ SWI_centralization_bop_balanced:0 "Equilibrio tra Consiglio e Cantoni"
+ SWI_centralization_bop_very_council:0 "Forte Influenza del Consiglio"
+ SWI_centralization_bop_fully_council:0 "Potere Assoluto del Consiglio"
+
+
+ SWI_guiding_principles_cantons:0 "Principi guida della Svizzera"
+ SWI_guiding_principles_council:0 "Principi guida della Svizzera"
+ SWI_guisan_power_balance:0 "Henri Guisan"
+ SWI_aktion_nationaler_widerstand_mod:0 "Aktion Nationaler Widerstand"
+
+
+
+
+ ####### ITALY #######
+ ITA_power_balance:0 "Equilibrio di Potere Nazionale"
+ ITA_grand_council_side:1 "[GetGrandCouncilName]"
+ ITA_mussolini_side:0 "$ITA_benito_mussolini$"
+ ITA_balbo_side:0 "$ITA_italo_balbo$"
+ ITA_grandi_side:0 "$ITA_dino_grandi$"
+ ITA_king_side:1 "$ITA_vittorio_emanuele_iii$"
+ ITA_king_umberto_side:0 "$ITA_prince_umberto_king$"
+ ITA_communism_side:0 "Fazione Comunista"
+ ITA_democratic_side:0 "Fazione Socialista"
+ ITA_pope_side:0 "Sua Santità"
+
+ ITA_balance_range:0 "Equilibrio Politico"
+ ITA_grand_council_low_control_range:0 "Bassa Influenza del Consiglio"
+ ITA_grand_council_medium_control_range:0 "Media Influenza del Consiglio"
+ ITA_grand_council_high_control_range:0 "Alta Influenza del Consiglio"
+ ITA_grand_council_total_control_range:0 "Controllo Totale del Gran Consiglio"
+ ITA_mussolini_low_control_range:0 "Autorità del Duce Bassa"
+ ITA_mussolini_medium_control_range:0 "Potere del Duce Consolidato"
+ ITA_mussolini_high_control_range:0 "Forte Influenza del Duce"
+ ITA_mussolini_total_control_range:0 "Autorità Assoluta del Duce"
+ ITA_balbo_low_control_range:0 "$ITA_mussolini_low_control_range$"
+ ITA_balbo_medium_control_range:0 "$ITA_mussolini_medium_control_range$"
+ ITA_balbo_high_control_range:0 "$ITA_mussolini_high_control_range$"
+ ITA_balbo_total_control_range:0 "$ITA_mussolini_total_control_range$"
+ ITA_grandi_low_control_range:0 "$ITA_mussolini_low_control_range$"
+ ITA_grandi_medium_control_range:0 "$ITA_mussolini_medium_control_range$"
+ ITA_grandi_high_control_range:0 "$ITA_mussolini_high_control_range$"
+ ITA_grandi_total_control_range:0 "$ITA_mussolini_total_control_range$"
+ ITA_king_low_control_range:0 "Influenza di Casa Savoia Debole"
+ ITA_king_medium_control_range:0 "Influenza di Casa Savoia Media"
+ ITA_king_high_control_range:0 "Casa Savoia Consolidata"
+ ITA_king_total_control_range:0 "Casa Savoia Dominante"
+ ITA_king_umberto_low_control_range:0 "$ITA_king_low_control_range$"
+ ITA_king_umberto_medium_control_range:0 "$ITA_king_medium_control_range$"
+ ITA_king_umberto_high_control_range:0 "$ITA_king_high_control_range$"
+ ITA_king_umberto_total_control_range:0 "$ITA_king_total_control_range$"
+ ITA_communism_low_control_range:0 "Bassa Influenza Comunista"
+ ITA_communism_medium_control_range:0 "Media Influenza Comunista in Politica"
+ ITA_communism_high_control_range:0 "Dominio Comunista in Politica"
+ ITA_communism_total_control_range:0 "Supremazia Comunista"
+ ITA_democratic_low_control_range:0 "Bassa Influenza Socialista"
+ ITA_democratic_medium_control_range:0 "Media Influeza Socialista in Politica"
+ ITA_democratic_high_control_range:0 "Dominio Socialista in Politica"
+ ITA_democratic_total_control_range:0 "Supremazia Socialista"
+ ITA_pope_low_control_range:0 "Bassa Influenza del Papa"
+ ITA_pope_medium_control_range:0 "Influenza Papale Consolidata"
+ ITA_pope_high_control_range:0 "Dominio Papale"
+ ITA_pope_total_control_range:0 "Ascesa Papale"
+ ITA_bop_cap_for_colonies_impact_tt:0 "La perdita di territori non essenziali non influisce più sull'equilibrio di potere finché il valore è superiore al §Y30%§! di §Y$ITA_grand_council_side$§!."
+
+ ITA_power_balance_lost_core_1:0 "Territori Nazionali perduti"
+ ITA_power_balance_lost_core_2:0 "$ITA_power_balance_lost_core_1$"
+ ITA_power_balance_lost_core_3:0 "$ITA_power_balance_lost_core_1$"
+ ITA_power_balance_lost_core_4:0 "$ITA_power_balance_lost_core_1$"
+ ITA_power_balance_lost_core_5:0 "$ITA_power_balance_lost_core_1$"
+
+ 
+ BOP_TOOLTIP_STABLE:1 "Il rapporto di forza è attualmente stabile."

@@ -1,0 +1,8 @@
+﻿l_english:
+ SM_EVENT_SOUNDS:0 "Suoni degli eventi"
+ SM_EVENT_SOUNDS_DESC:0 "Consente suoni e musica attivati tramite script. Consigliato se si gioca con mod."
+ COLOR_AFTER_OVERLORD:0 "I domini usano il colore dei loro sovrani"
+ WASD_CAMERA:0 "Telecamera WASD"
+ WASD_CAMERA_DESC:0 "Aggiunge lo spostamento della telecamera con WASD, oltre ai tasti freccia.\n\nSposta anche il comportamento attuale di WASD su Ctrl+WASD, quello di Ctrl+WASD su Ctrl+Maiusc+WASD e quello di Ctrl+Maiusc+WASD su Ctrl+Alt+Maiusc+WASD."
+ WASD_CAMERA_CUSTOM_KEYBIND_PROFILE_TOOLTIP:0 "È attivo un profilo di scelte rapide personalizzato ($KEYBIND_PROFILE|Y$). Cancella keybind_profile in settings.txt per usare questa opzione."
+ achievement_steiner_reached_surrender:0 "Ha raggiunto oltre il 30% di progresso di resa dopo il 22 giugno 1941"

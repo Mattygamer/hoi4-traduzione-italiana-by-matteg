@@ -1,0 +1,257 @@
+﻿l_english:
+# Career Profile
+ CAREER_PROFILE_INCOMPATIBLE_PLATFORM_MS:1 "Puoi vedere soltanto altri giocatori con account Microsoft"
+ CAREER_PROFILE_INCOMPATIBLE_PLATFORM_STEAM:1 "Puoi vedere soltanto altri giocatori con account Steam"
+ CAREER_PROFILE_INCOMPATIBLE_PLATFORM_GENERIC:0 "Non puoi vedere altri giocatori su questa piattaforma"
+
+# Statistics Tab
+ CAREER_PROFILE_COMPARE_STATS_LABEL:0 "Confronta con le tue statistiche"
+ CAREER_PROFILE_DROPDOWN_ALL_MODES:0 "Tutte le modalità"
+ CAREER_PROFILE_DROPDOWN_SINGLE_PLAYER:0 "Giocatore Singolo"
+ CAREER_PROFILE_DROPDOWN_MULTIPLAYER:0 "Multigiocatore"
+
+ CAREER_PROFILE_COMPARE_STATS_VALUE_TOOLTIP:0 "Hai: $VALUE$\nDifferenza: $DIFFERENCE$"
+ CAREER_PROFILE_COMPARE_HOURS:0 "$VALUE|Y*$ ore"
+ CAREER_PROFILE_COMPARE_DAYS:0 "$VALUE|Y*$ giorni"
+ CAREER_PROFILE_COMPARE_MONTHS:0 "$VALUE|Y*$ mesi"
+ CAREER_PROFILE_COMPARE_YEARS:0 "$VALUE|Y*$ anni"
+ CAREER_PROFILE_COMPARE_HOURS_DIFFERENCE:0 "$VALUE|=+*$ ore"
+ CAREER_PROFILE_COMPARE_DAYS_DIFFERENCE:0 "$VALUE|=+*$ giorni"
+ CAREER_PROFILE_COMPARE_MONTHS_DIFFERENCE:0 "$VALUE|=+*$ mesi"
+ CAREER_PROFILE_COMPARE_YEARS_DIFFERENCE:0 "$VALUE|=+*$ anni"
+ CAREER_PROFILE_COMPARE_STATS_VALUE_POSITIVE_TOOLTIP:0 "Hai: $VALUE|Y*$\nDifferenza: $DIFFERENCE|=+*$"
+ CAREER_PROFILE_COMPARE_STATS_VALUE_POSITIVE_TOOLTIP_NO_SI_PREFIX:0 "Hai: $VALUE|Y$\nDifferenza $DIFFERENCE|=+$"
+ CAREER_PROFILE_COMPARE_STATS_VALUE_NEGATIVE_TOOLTIP:0 "Hai: $VALUE|Y*$\nDifferenza: $DIFFERENCE|=-*$"
+ CAREER_PROFILE_COMPARE_STATS_VALUE_PERCENTAGE_TOOLTIP:0 "Hai: $VALUE|Y1%$\nDiffereza: $DIFFERENCE|=+1%$"
+
+ CAREER_PROFILE_STAT_PLAIN_NUMBER:0 "$VALUE|*$"
+ CAREER_PROFILE_STAT_PLAIN_NUMBER_NO_SI_PREFIX:0 "$VALUE$"
+ CAREER_PROFILE_STAT_PLAIN_NUMBER_NO_SI_PREFIX_MORE_THAN:0 ">$VALUE|*$"
+ CAREER_PROFILE_STAT_PERCENTAGE:0 "$VALUE|1%$"
+
+ CAREER_PROFILE_BEFORE_1940:0 "Prima 1940"
+ CAREER_PROFILE_1940_TO_1944:0 "Dal 1940 al 1944"
+ CAREER_PROFILE_1945_AND_LATER:0 "Dal 1945 in poi"
+
+# Awards tab
+ CAREER_PROFILE_PRODUCTION_IS_POWER_BRONZE:0 "§H50§! fabbriche"
+ CAREER_PROFILE_PRODUCTION_IS_POWER_SILVER:0 "§H250§! fabbriche"
+ CAREER_PROFILE_PRODUCTION_IS_POWER_GOLD:0 "§H500§! fabbriche"
+ CAREER_PROFILE_QUALITY_OVER_QUANTITY_BRONZE:0 "Rapporto §H1.5:1§!"
+ CAREER_PROFILE_QUALITY_OVER_QUANTITY_SILVER:0 "Rapporto §H3:1§!"
+ CAREER_PROFILE_QUALITY_OVER_QUANTITY_GOLD:0 "Rapporto §H5:1§!"
+
+# Profile Picture Tab
+ CAREER_PROFILE_BADGE_TAB_LABEL:0 "Badge"
+ CAREER_PROFILE_TOOLTIP_BACKGROUND_UNLOCKED:0 "Usa come sfondo del profilo"
+ CAREER_PROFILE_TOOLTIP_BACKGROUND_LOCKED:0 "§b.§!\n\n\n£$ICON$£\n\n\n\n\n§b.§!\n$REQUIREMENT$" # The black . prevent the newlines from being trimmed
+ CAREER_PROFILE_PICTURES:0 "Immagini del Profilo"
+ CAREER_PROFILE_BACKGROUNDS:0 "Sfondi del Profilo"
+
+# Award Display
+ CAREER_PROFILE_EMPTY_MEDAL_SLOT_TOOLTIP:0 "Nessuna medaglia assegnata."
+ CAREER_PROFILE_EMPTY_MEDAL_SLOT_BUTTON_TOOLTIP:0 "Nessuna medaglia assegnata.\n\nClicca per selezionare una medaglia da mostrare qui."
+ CAREER_PROFILE_EMPTY_MEDAL_PICKER_ITEM_TITLE:0 "Nessuna medaglia"
+ CAREER_PROFILE_EMPTY_MEDAL_PICKER_ITEM_DESCRIPTION:0 "Seleziona per svuotare lo slot."
+
+ CAREER_PROFILE_EMPTY_RIBBON_SLOT_TOOLTIP:0 "Nessun nastro selezionato."
+ CAREER_PROFILE_EMPTY_RIBBON_SLOT_BUTTON_TOOLTIP:0 "Nessun nastro selezionato.\n\nClicca per selezionare un nastro da mostrare qui."
+ CAREER_PROFILE_EMPTY_RIBBON_PICKER_ITEM_TITLE:0 "Nessun nastro"
+ CAREER_PROFILE_EMPTY_RIBBON_PICKER_ITEM_DESCRIPTION:0 "Seleziona per svuotare lo slot."
+
+# Log in
+ LOGIN_DESCRIPTION_FRIENDS_BOLD:0 "Entra con il tuo Account Paradox per vedere le statistiche dei tuoi amici"
+ LOGIN_DESCRIPTION_CUSTOMIZATION_BOLD:0 "Entra con il tuo Account Paradox per personalizzare il tuo profilo"
+
+ CAREER_PROFILE_WRONG_ACCOUNT_POPUP_HEADER:0 "Account PDX sbagliato?"
+ CAREER_PROFILE_WRONG_ACCOUNT_POPUP_MESSAGE:0 "Sei entrato con un account diverso dal solito.\n I tuoi dati, le tue statistiche e i tuoi premi non saranno tracciati"
+
+ CAREER_PROFILE_CLOUD_STORAGE_NOT_AVAILABLE_POPUP_HEADER:0 "Spazio Cloud non disponibile"
+ CAREER_PROFILE_CLOUD_STORAGE_NOT_AVAILABLE_POPUP_MESSAGE:0 "I tuoi dati, le tue statistiche e i tuoi premi non saranno caricati.\n Controlla il tuo Steam Cloud."
+
+# Privacy switcher
+ CAREER_PROFILE_SWITCHER_PUBLIC:0 "Pubblico"
+ CAREER_PROFILE_SWITCHER_PRIVATE:0 "Privato"
+ CAREER_PROFILE_SWITCHER_FRIENDS:0 "Amici"
+ CAREER_PROFILE_VISIBILITY:0 "Visibilità del Profilo"
+
+# Chat
+ CHAT_ERROR_UNKNOWNSLASH:0 "Comando sconosciuto, digita '/help' o '/?' per la lista comandi"
+ CHAT_ERROR_UNKNOWNCHANNELUSER:0 "Impossibile trovare l'utente '$NAME$' nel canale corrente"
+ CHAT_SLAP:0 "$FIRST$ sputa in faccia a $SECOND$ con un piccolo ordigno nucleare"
+ CHAT_ERROR_SLAP_MISSINGARG:0 "Sintassi invalida, previsto: /slap <nome utente>"
+ CHAT_ERROR_ME_MISSINGARG:0 "Sintassi invalida, previsto: /me <messaggio>"
+ CHAT_ERROR_CREATE_MISSINGARG:0 "Sintassi invalida, previsto: /create <nome canale>"
+ CHAT_ERROR_INVITE_MISSINGARG:0 "Sintassi invalida, previsto: /invite <nome utente>"
+ CHAT_ERROR_INVITE_NOTOPERATOR:0 "Solo il creatore del canale può invitare utenti"
+ CHAT_ERROR_INVITE_ALREADYTHERE:0 "L'utente è già nel canale"
+ CHAT_ERROR_KICK_MISSINGARG:0 "Sintassi invalida, previsto: /kick <nome utente>"
+ CHAT_ERROR_KICK_NOTOPERATOR:0 "Solo il creatore del canale può espellere utenti"
+ CHAT_ERROR_KICK_NOTTHERE:0 "L'utente non è nel canale"
+ CHAT_ERROR_WHISPER_MISSINGARG:0 "Sintassi invalida, previsto: /whisper <nome utente> <messaggio>"
+ CHAT_ERROR_REPLY_MISSINGARG:0 "Sintassi invalida, previsto: /reply <messaggio>"
+ CHAT_ERROR_REPLY_MISSINGUSER:0 "Nessun utente connesso a cui rispondere"
+ CHAT_ROLL:0 "$USER$ tira un dado $DIE$, il Computer dice '$NUMBER$'"
+ CHAT_YES:0 "Sì" # Used as $NUMBER$ in CHAT_ROLL if $DIE$ is 2
+ CHAT_NO:0 "No" # Used as $NUMBER$ in CHAT_ROLL if $DIE$ is 2
+ CHAT_BETWEEN_X_AND_Y:0 "Chat tra $X$ e $Y$"
+ CHAT_YOUWEREBANNED:0 "Sei stato espulso da $OP$ dal canale $CHANNEL$"
+
+ # Medals
+ CAREER_PROFILE_MODERN_VERDUN:0 "Una Moderna Verdun"
+ CAREER_PROFILE_MODERN_VERDUN_DESCRIPTION:0 "Avere una battaglia ininterrotta per un certo numero di giorni."
+ CAREER_PROFILE_NEVERMINE_ME_MEDAL:0 "Non Disturminarmi"
+ CAREER_PROFILE_NEVERMINE_ME_MEDAL_DESCRIPTION:1 "Ottenere più del 50% di supremazia navale grazie alle mine in un certo numero di zone marittime."
+ CAREER_PROFILE_QUALITY_OVER_QUANTITY:0 "Qualità su Quantità"
+ CAREER_PROFILE_QUALITY_OVER_QUANTITY_DESCRIPTION:0 "Avere un rapporto di perdite a tuo vantaggio dopo aver inflitto al nemico almeno 1 milione di perdite."
+ CAREER_PROFILE_BRAINS_AND_BRUTE_FORCE_MEDAL:0 "Cervelli e Forza Bruta"
+ CAREER_PROFILE_BRAINS_AND_BRUTE_FORCE_MEDAL_DESCRIPTION:0 "Decifrare un certo numero di cifrari."
+ CAREER_PROFILE_I_AM_INEVITABLE:0 "Io sono Ineluttabile"
+ CAREER_PROFILE_I_AM_INEVITABLE_DESCRIPTION:0 "Ottenere almeno una provincia ogni settimana per un certo numero di settimane."
+ CAREER_PROFILE_FINESSE_IS_FASTER:0 "La Finezza è più Veloce"
+ CAREER_PROFILE_FINESSE_IS_FASTER_DESCRIPTION:0 "Mentre si decifra un cifrario, avere un'operazione "Ottieni Cifrario" completata che risulti in più di un certo numero di giorni rimossi dalla sua decrittazione."
+ CAREER_PROFILE_CARGO_EMBARGO:0 "Embargo Carichi"
+ CAREER_PROFILE_CARGO_EMBARGO_DESCRIPTION:0 "Mettere in Embargo un certo numero di Nazioni."
+ CAREER_PROFILE_PRODUCTION_IS_POWER:0 "Produzione è Potere"
+ CAREER_PROFILE_PRODUCTION_IS_POWER_DESCRIPTION:0 "Costruire un certo numero di Fabbriche Civili o Militari."
+ CAREER_PROFILE_ENGINEERING_BEHEMOTH_MEDAL:0 "Colosso dell'Ingegneria"
+ CAREER_PROFILE_ENGINEERING_BEHEMOTH_MEDAL_DESCRIPTION:1 "Progettare un carro armato con un certo valore di Armor Rating, e schierane sul campo almeno 1000."
+ CAREER_PROFILE_CASTLES_IN_THE_AIR_MEDAL:0 "Castelli Volanti"
+ CAREER_PROFILE_CASTLES_IN_THE_AIR_MEDAL_DESCRIPTION:1 "Progettare un aereo con un certo valore di Difesa Aerea e schierane almeno un interno Stormo (100 aerei)."
+
+ # Ribbons
+ CAREER_PROFILE_SYNTHETIC_SECURITY:0 "Sicurezza Sintetica"
+ CAREER_PROFILE_SYNTHETIC_SECURITY_DESCRIPTION:0 "Ottenere oltre 30 unità di Gomma da fonti artificiali (Raffinerie sintetiche)."
+ CAREER_PROFILE_SYNTHETIC_SECURITY_QUOTE:0 ""Se le donne nelle fabbriche smettessero di lavorare per 20 minuti, gli Alleati perderebbero la guerra."\n\n- Maresciallo di Campo e Comandante in Capo francese Joseph Joffre, Prima Guerra Mondiale."
+ CAREER_PROFILE_RUBBER_BARON:0 "Barone della Gomma"
+ CAREER_PROFILE_RUBBER_BARON_DESCRIPTION:0 "Controllare almeno 1000 unità di Gomma e avere un'Economia Chiusa."
+ CAREER_PROFILE_RUBBER_BARON_QUOTE:0 ""...la cattura delle principali aree di produzione della gomma del Lontano Oriente nel 1942 ha eliminato le fonti del 90 per cento della produzione mondiale di gomma naturale."\n\n- Il Southern Economic Journal, Gennaio 1947"
+ CAREER_PROFILE_THE_TRUCK_WILL_ALWAYS_GET_THROUGH:0 "Il Camion Passerà Sempre"
+ CAREER_PROFILE_THE_TRUCK_WILL_ALWAYS_GET_THROUGH_DESCRIPTION:0 "Avere più di 5000 camion rifornimenti che trasportano risorse alle armate."
+ CAREER_PROFILE_THE_TRUCK_WILL_ALWAYS_GET_THROUGH_QUOTE:0 ""Dicevano che il bombardiere passerà sempre, ma i camion erano già lì."\n\n- Sconosciuto"
+ CAREER_PROFILE_MARE_NOSTRUM:0 "Mare Nostrum"
+ CAREER_PROFILE_MARE_NOSTRUM_DESCRIPTION:0 "Ottenere la Supremazia Navale nelle sei principali regioni del Mar Mediterraneo, delle quali almeno una è contestata."
+ CAREER_PROFILE_MARE_NOSTRUM_QUOTE:0 "\n"Quando persi il mio fucile, l'Esercito mi fece pagare 85 dollari. Per questo nella Marina il Capitano va sempre giù con la nave."\n\n- Dick Gregory"
+ CAREER_PROFILE_BLITZ_THIS:0 "Blitza questo..."
+ CAREER_PROFILE_BLITZ_THIS_DESCRIPTION:0 "Scegliere Difesa Elastica come strategia preferita di un generale, maresciallo o del paese."
+ CAREER_PROFILE_BLITZ_THIS_QUOTE:0 ""Tira indietro la linea come un arcere che tende un arco, per poi scoccare."\n\n- Sconosciuto"
+ CAREER_PROFILE_SCORCHED_EARTH:0 "Terra Bruciata"
+ CAREER_PROFILE_SCORCHED_EARTH_DESCRIPTION:0 "Detonare delle ferrovie usando la tattica "Terra Bruciata" per rallentare l'avanzata del nemico."
+ CAREER_PROFILE_SCORCHED_EARTH_QUOTE:0 ""...il nemico non deve trovare un singolo motore, un singolo vagone, non un singolo chilo di grano o gallone di carburante."\n\n- Joseph Stalin, discorso alla radio, 3 Luglio 1941"
+ CAREER_PROFILE_RULED_BY_FURNITURE:0 "Guidati dai Mobili!"
+ CAREER_PROFILE_RULED_BY_FURNITURE_DESCRIPTION:0 "Non avere alcuna persona visibile a guidare la tua nazione."
+ CAREER_PROFILE_RULED_BY_FURNITURE_QUOTE:0 ""Preoccuparsi è come una sedia a dondolo, ti dà qualcosa da fare, ma non ti porta da nessuna parte."\n\n- Vecchio proverbio inglese"
+ CAREER_PROFILE_THE_THOUSAND_YEAR_BOND:0 "Un Legame Millenario"
+ CAREER_PROFILE_THE_THOUSAND_YEAR_BOND_DESCRIPTION:0 "Schierare cento battaglioni di cavalleria o cammelleria."
+ CAREER_PROFILE_THE_THOUSAND_YEAR_BOND_QUOTE:0 ""Un cavallo deve essere un po' arrabbiato per essere un buon cavallo da cavalcare, e il suo fantino dev'esserlo completamente."\n\n- Steven Pressfield"
+ CAREER_PROFILE_ROCKETS_REIGN:0 "I Razzi Regnano"
+ CAREER_PROFILE_ROCKETS_REIGN_DESCRIPTION:0 "Costruire più di 10 siti missilistici."
+ CAREER_PROFILE_ROCKETS_REIGN_QUOTE:0 ""Il razzo funzionò perfettamente, tranne che per l'atteraggio sul pianeta sbagliato."\n\n- Wernher Von Braun"
+ CAREER_PROFILE_STEEL_AT_HIGH_SPEED:0 "Acciaio ad Alta Velocità"
+ CAREER_PROFILE_STEEL_AT_HIGH_SPEED_DESCRIPTION:0 "Schierare più di 4000 carri armati con una Velocità Massima di almeno 12km/h."
+ CAREER_PROFILE_STEEL_AT_HIGH_SPEED_QUOTE:0 ""Se tutto sembra sotto controllo, non stai andando abbastanza in fretta."\n\n- Mario Andretti"
+ CAREER_PROFILE_ORCHESTRA_OF_BOOM:0 "Orchestra di Boom"
+ CAREER_PROFILE_ORCHESTRA_OF_BOOM_DESCRIPTION:0 "Schierare una divisione che contenga almeno un battaglione di "Anti-Aerea", "Artiglieria", "Artiglieria Razzo" e "Anti-Carro", supportata da una Compagnia Trasmissioni."
+ CAREER_PROFILE_ORCHESTRA_OF_BOOM_QUOTE:0 "\n"Un incredibile crescendo di suoni, così continui che si fondono in un singolo annichilente ruggito, il ruggito di un treno in un tunnel amplificato un milione di volte."\n\n- Arnold D. Harvey"
+
+ # Statistics
+ CAREER_PROFILE_AIRSPACE_SUPERIORITY_RATING_LABEL:0 "Tasso di Superiorità degli Spazi Aerei Contestati"
+ CAREER_PROFILE_CIVILIAN_FACTORIES_BUILT_LABEL:0 "Fabbriche Civili costruite"
+ CAREER_PROFILE_MILITARY_FACTORIES_BUILT_LABEL:0 "Fabbriche Militari costruite"
+ CAREER_PROFILE_DOCKYARDS_BUILT_LABEL:0 "Cantieri Navali costruiti"
+ CAREER_PROFILE_ROCKET_SITES_BUILT_LABEL:0 "Siti Missilistici costruiti"
+ CAREER_PROFILE_LAND_DOCTRINE:0 "Dottrina Terrestre più usata"
+ CAREER_PROFILE_MOBILE_WARFARE_XP_LABEL:0 "Guerra di Movimento"
+ CAREER_PROFILE_SUPERIOR_FIREPOWER_XP_LABEL:0 "Superiorità di Fuoco"
+ CAREER_PROFILE_GRAND_BATTLEPLAN_XP_LABEL:0 "Grande Piano di Battaglia"
+ CAREER_PROFILE_MASS_ASSAULT_XP_LABEL:0 "Attacco di Massa"
+ CAREER_PROFILE_NAVAL_DOCTRINE:0 "Dottrina Navale più usata"
+ CAREER_PROFILE_FLEET_IN_BEING_XP_LABEL:0 "Flotta in Potenza"
+ CAREER_PROFILE_TRADE_INTERDICTION_XP_LABEL:0 "Embargo"
+ CAREER_PROFILE_BASE_STRIKE_XP_LABEL:0 "Attacco Portuale"
+ CAREER_PROFILE_AIR_DOCTRINE:0 "Dottrina Aerea più usata"
+ CAREER_PROFILE_STRATEGIC_DESTRUCTION_XP_LABEL:0 "Distruzione Strategica"
+ CAREER_PROFILE_BATTLEFIELD_SUPPORT_XP_LABEL:0 "Supporto del Campo di Battaglia"
+ CAREER_PROFILE_OPERATIONAL_INTEGRITY_XP_LABEL:0 "Integrità Operazionale"
+ CAREER_PROFILE_MOST_USED_COMBAT_WIDTH_LABEL:0 "Ampiezza dell'Unità più usata"
+
+ CAREER_PROFILE_MILITARY_PRODUCTION:0 "Produzione Militare"
+ CAREER_PROFILE_MILITARY_PRODUCTION_OTHER_LABEL:0 "Armi ed Equipaggiamento"
+ CAREER_PROFILE_MILITARY_PRODUCTION_LAND_VEHICLES_LABEL:1 "Veicoli di Terra"
+ CAREER_PROFILE_MILITARY_PRODUCTION_AIRCRAFT_LABEL:0 "Aeroplani"
+
+ CAREER_PROFILE_AIR_PRODUCTION:0 "Produzione di Velivoli"
+ CAREER_PROFILE_FIGHTER_LABEL:0 "Caccia"
+ CAREER_PROFILE_CAS_LABEL:0 "CAS"
+ CAREER_PROFILE_TACTICAL_BOMBER_LABEL:0 "Bombardieri Tattici"
+ CAREER_PROFILE_NAVAL_BOMBER_LABEL:0 "Bombardieri Navali"
+ CAREER_PROFILE_STRATEGIC_BOMBER_LABEL:0 "Bombardieri Strategici"
+ CAREER_PROFILE_OTHER_LABEL:0 "Altro"
+
+ CAREER_PROFILE_TANK_PRODUCTION:0 "Produzione di Carri"
+ CAREER_PROFILE_LIGHT_TANK_LABEL:0 "Carri Leggeri"
+ CAREER_PROFILE_MEDIUM_TANK_LABEL:0 "Carri Medi"
+ CAREER_PROFILE_HEAVY_TANK_LABEL:0 "Carri Pesanti"
+ CAREER_PROFILE_SUPER_HEAVY_TANK_LABEL:1 "Carri Super-Pesanti"
+ CAREER_PROFILE_MODERN_TANK_LABEL:0 "Carri Moderni"
+
+ CAREER_PROFILE_NAVAL_PRODUCTION:0 "Produzione di Navi"
+ CAREER_PROFILE_SUBMARINE_LABEL:0 "Sottomarini"
+ CAREER_PROFILE_SCREENING_LABEL:0 "Navi Schermo"
+ CAREER_PROFILE_CAPITAL_SHIP_LABEL:0 "Incrociatori Pesanti e Corazzate"
+ CAREER_PROFILE_CARRIERS_LABEL:0 "Portaerei"
+
+# Tooltips
+ CAREER_PROFILE_TRIGGER_DEPLOYED_TANKS_WITH_ARMOR_RATING:0 "$VALUE|0H$ carri con armor rating $TOOLTIP_VALUE|0H$"
+ CAREER_PROFILE_TRIGGER_DEPLOYED_AIRPLANES_WITH_AIR_DEFENSE:0 "$VALUE|0H$ aerei con difesa aerea $TOOLTIP_VALUE|0H$"
+ CAREER_PROFILE_TRIGGER_MINED_SEA_REGIONS:0 "$VALUE|0H$ regioni marittime"
+ CAREER_PROFILE_TRIGGER_DECRYPTED_CIPHERS:0 "$VALUE|0H$ cifrari"
+ CAREER_PROFILE_TRIGGER_NATIONS:0 "$VALUE|0H$ nazioni"
+ CAREER_PROFILE_TRIGGER_DAYS:0 "$VALUE|0H$ giorni"
+ CAREER_PROFILE_TRIGGER_PROVINCE_GAINING_WEEKS:0 "$VALUE|0H$ settimane"
+ CAREER_PROFILE_TRIGGER_DECRYPTING_DAYS_SAVED:0 "$VALUE|0H$ giorni risparmiati"
+
+# Backup Flavor Texts
+ CAREER_PROFILE_BACKUP_QUOTE_31:0 ""...molti di noi pensavano che non avremmo mai sentito un suono più benvenuto del forte ruggito e schianto che iniziò dietro di noi."\n\n- Fritz Kreisler"
+ CAREER_PROFILE_BACKUP_QUOTE_32:0 ""La Legge! Che mi frega della legge? Non ho già il potere?"\n\n- Cornelius Vanderbilt"
+
+# Batch 2
+ CAREER_PROFILE_GAME_TIME_LABEL:0 "Tempo in gioco"
+
+ CAREER_PROFILE_STAT_YEARS_MONTHS:0 "$YEARS$ anni, $MONTHS$ mesi"
+ CAREER_PROFILE_STAT_YEARS_MONTHS_MORE:0 "$YEARS$ anni, $MONTHS$ mesi in più"
+ CAREER_PROFILE_STAT_YEARS_MONTHS_LESS:0 "$YEARS$ anni, $MONTHS$ mesi di meno"
+
+# Countries
+# Countries in Profile Picture Tab, original loc key in comment
+ CAREER_PROFILE_COUNTRY_ETH:0 "Etiopia" # ETH_neutrality
+ CAREER_PROFILE_COUNTRY_ITA:0 "Italia" # ITA_fascism
+ CAREER_PROFILE_COUNTRY_SWI:0 "Svizzera" # SWI_democratic
+
+ CAREER_PROFILE_EXPERIMENTAL_SCIENCE_MASTERY: "Experimental Science Mastery"
+ CAREER_PROFILE_EXPERIMENTAL_SCIENCE_MASTERY_DESCRIPTION: "Prima della fine del 1945, completa il seguente numero di progetti speciali."
+ CAREER_PROFILE_RACE_FOR_THE_BOMB: "Corsa alla bomba"
+ CAREER_PROFILE_RACE_FOR_THE_BOMB_DESCRIPTION: "Effettua un raid nucleare con successo prima di"
+ CAREER_PROFILE_KNOWLEDGE_IS_POWER: "Knowledge is Power"
+ CAREER_PROFILE_KNOWLEDGE_IS_POWER_DESCRIPTION: "Avere almeno il seguente numero di scienziati specializzati"
+ #New Medals TTs
+
+ CAREER_PROFILE_EXPERIMENTAL_SCIENCE_MASTERY_PROJECTS_FINISHED: "$VALUE|0H$ projects"
+ CAREER_PROFILE_RACE_FOR_THE_BOMB_GOLD: "End of 1943"
+ CAREER_PROFILE_RACE_FOR_THE_BOMB_SILVER: "End of 1944"
+ CAREER_PROFILE_RACE_FOR_THE_BOMB_BRONZE: "End of 1945"
+ CAREER_PROFILE_KNOWLEDGE_IS_POWER_GOLD: "$VALUE|0H$ level 5 scientist"
+ CAREER_PROFILE_KNOWLEDGE_IS_POWER_SILVER: "$VALUE|0H$ level 4 scientists"
+ CAREER_PROFILE_KNOWLEDGE_IS_POWER_BRONZE: "$VALUE|0H$ level 3 scientists"
+ CAREER_PROFILE_TASK_FAILED_SUCCESSFULLY: "Task Failed Successfully"
+ CAREER_PROFILE_TASK_FAILED_SUCCESSFULLY_DESCRIPTION: "Fallire un raid con una probabilità di successo dell'80% o superiore."
+ CAREER_PROFILE_TASK_FAILED_SUCCESSFULLY_QUOTE: ""Il raid deve essere considerato una ricognizione in forze... Dovevamo ottenere tutte le informazioni necessarie prima di lanciare operazioni su scala molto più ampia..."\n\n- Winston Churchill, sul raid di Dieppe, 8 settembre 1942"
+ CAREER_PROFILE_PUNCH_IT: "Punch It!"
+ CAREER_PROFILE_PUNCH_IT_DESCRIPTION: "Attaccare con successo una struttura nucleare, controllando almeno uno stato confinante con la struttura"
+ CAREER_PROFILE_PUNCH_IT_QUOTE: ""For the sake of the nations life it was neccessary to restore the army's will to die"\n\n - Alexander Kerensky on the June Offensive"
+ CAREER_PROFILE_PLAN_L: "Plan L"
+ CAREER_PROFILE_PLAN_L_DESCRIPTION: "Partendo da una nazione senza sbocco sul mare, completa 2 progetti speciali navali, costruisci 10 cacciatorpediniere, 5 incrociatori, 2 corazzate e 1 portaerei."
+ CAREER_PROFILE_PLAN_L_QUOTE: ""Alla marina occorrono tre anni per costruire una nave. Ce ne vorranno trecento per costruire una nuova tradizione. L'evacuazione continuerà."\n\n - Andrew Cunningham, sull'evacuazione di Creta"
+ CAREER_PROFILE_SWEETENER_HEXADECAGON: "Sweetener Hexadecagon"
+ CAREER_PROFILE_SWEETENER_HEXADECAGON_DESCRIPTION: "Ricerca 16 tecnologie sbloccate dai Progetti Speciali"
+ CAREER_PROFILE_SWEETENER_HEXADECAGON_QUOTE: ""Quando vi ho portato quei calcoli, pensavamo di poter innescare una reazione a catena capace di distruggere il mondo intero."\n\n - Robert Oppenheimer, Oppenheimer" 

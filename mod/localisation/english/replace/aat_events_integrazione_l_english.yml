@@ -1,0 +1,8 @@
+﻿l_english:
+ AAT_norway_news.99.a:0 "Questa situazione sta diventando ingestibile!"
+ AAT_finland_continuation_war.01.t.2:0 "Proposta [FROM.GetAdjective] per una Guerra Finno-[SOV.GetAdjective]"
+ AAT_finland_continuation_war.02.t.2:0 "Patto Finno-[FROM.GetAdjective] per una Guerra Finno-[SOV.GetAdjective]"
+ AAT_finland_continuation_war.04.t.2:0 "Patto per la Guerra Finno-[SOV.GetAdjective] infranto"
+ AAT_finland_continuation_war.05.t.2:0 "Guerra Finno-[SOV.GetAdjective]"
+ aat_news.100.desc.2:0 "Dopo un ultimatum del governo [SOV.GetAdjective] che li ha costretti a cedere [146.GetName], il popolo [FIN.GetAdjective] si è ora mobilitato e si prepara a riconquistare i territori perduti e a liberare il popolo [FIN.GetAdjective] e [KAR.GetAdjective] dall'oppressione straniera, come erede spirituale della Guerra d'Indipendenza finlandese e della Heimosodat."
+ aat_news.100.desc.3:0 "Con le ambizioni [SOV.GetAdjective] su [FIN.GetNameDef] ormai evidenti, il popolo [FIN.GetAdjective] si è ora mobilitato e si prepara a fermare preventivamente questi piani, come erede spirituale della Guerra d'Indipendenza finlandese e della Heimosodat."

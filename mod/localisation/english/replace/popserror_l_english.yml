@@ -1,0 +1,19 @@
+﻿l_english:
+ POPS_invalid-email:0 "E-mail non valida"
+ POPS_account-exists:0 "Un account con quell'e-mail esiste già"
+ POPS_dynamodb-failure:0 "Non è riuscito a connettersi"
+ POPS_ua:0 "Non soddisfa i requisiti"
+ POPS_not-authorized:0 "L'e-mail e la password che hai inserito non corrispondono"
+# Questi non dovrebbero "mai" accadere, dovremmo aver validato il dato prima di inviarlo
+ POPS_bad-password-length:0 "La password è troppo corta" #Potrebbe anche essere troppo lunga, ma il limite superiore è 128 caratteri (quando questo file è stato scritto)
+ POPS_missing-required-account-details-keys:0 "Mancano le informazioni richieste"
+ POPS_invalid-country-code:0 "Il codice paese non è valido"
+ POPS_invalid-language-code:0 "Il codice lingua non è valido"
+ POPS_invalid-ISO-8601-format:0 "Il formato della data non è valido"
+# Anche questi non dovrebbero accadere, ma non sono relativi alla validazione del nostro form
+ POPS_parse-failure:0 "Fallimento client (analisi)"
+ POPS_unsupported-account-details-keys:0 "Fallimento client (chiavi non supportate)"
+ POPS_invalid-script-code:0 "Fallimento client (Script non valido)"
+# Questi possono accadere qualche volta, quando cade la connessione o viene fuori qualche errore
+ POPS_NO_MESSAGE:0 "Si è verificato un errore inaspettato"
+ POPS_UNEXPECTED_ERROR:0 "Si è verificato un errore inaspettato."

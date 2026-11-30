@@ -1,0 +1,5 @@
+﻿l_english:
+ SELECT_GROUP_TOOLTIP_WITH_HQ:0 "§GClick§! per selezionare tutte le divisioni\n§GCtrl+Click§! per selezionare tutte le divisioni non di quartier generale"
+ SELECT_GROUP_HQ_REASSIGN_BLOCKED_TOOLTIP:0 "I §YQuartieri Generali d'Armata§! §Rnon possono§! essere riassegnati a una nuova armata"
+ COMMAND_GROUP_CANT_REASSIGN:0 "§RNessuna delle divisioni selezionate può essere riassegnata dalla propria armata attuale§!"
+ ARMY_HQ_BADGE_TOOLTIP:0 "Il §YQuartier Generale d'Armata§! di §Y$NAME$§! è in combattimento."

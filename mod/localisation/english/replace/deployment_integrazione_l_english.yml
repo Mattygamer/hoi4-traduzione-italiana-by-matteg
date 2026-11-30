@@ -1,0 +1,4 @@
+﻿l_english:
+ DEPLOYMENT_TEMPLATE_ITEM_EDIT_HQ:0 "§GClic§! per modificare il modello del Quartier generale d'armata"
+ ONLY_ONE_HQ_TEMPLATE_LEFT:0 "§RNon puoi eliminare l'ultimo modello di Quartier generale d'armata.§!"
+ DEPLOYMENT_CANNOT_TRAIN_HQ:0 "§RI modelli di Quartier generale d'armata non possono essere addestrati§!, ma solo schierati da un'armata con un §Ycomandante assegnato.§!"

@@ -1,0 +1,6 @@
+﻿l_english:
+ CHAT_USERJOINEDCHANNEL:0 "$NAME$ si è unito."
+ CHAT_USERDISCONNECTED:0 "$NAME$ si è disconnesso."
+ CHAT_USERWASBANNED:0 "$NAME$ è stato bandito."
+ CHAT_USERLEFTCHANNEL:0 "$NAME$ ha abbandonato il canale."
+ CHAT_CHANNEL_GENERAL:0 "Generale"

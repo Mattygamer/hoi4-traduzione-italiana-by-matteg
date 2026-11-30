@@ -1,0 +1,9 @@
+﻿l_english:
+ operation_rescue_general:0 "Liberare il Comandante Catturato"
+ operation_rescue_general_desc:0 "§LUno dei nostri comandanti è stato catturato dal nemico e viene tenuto prigioniero. Dobbiamo organizzare un'operazione per liberarlo.§!"
+ free_general_free_in_transit:0 "Liberato Durante il Trasferimento"
+ free_general_free_in_transit_desc:0 "I nostri operativi hanno individuato un imminente trasferimento del prigioniero e pianificheranno un'occasione per intercettare e tendere un'imboscata al convoglio durante il percorso."
+ free_general_assault_holding_area:0 "Assalto alla Zona di Detenzione"
+ free_general_assault_holding_area_desc:0 "Il nemico tiene il nostro comandante in una località sicura, individuata dai nostri operativi. Verrà preparato un audace assalto per liberare il prigioniero."
+ free_general_disguise_and_extract:0 "Travestimento ed Estrazione"
+ free_general_disguise_and_extract_desc:0 "Con grande astuzia, i nostri operativi aiuteranno il comandante catturato a preparare un travestimento, permettendogli di ingannare i carcerieri e fuggire in territorio amico"

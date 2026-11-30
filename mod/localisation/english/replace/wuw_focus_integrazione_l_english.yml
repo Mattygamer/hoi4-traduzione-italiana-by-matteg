@@ -1,0 +1,4 @@
+﻿l_english:
+ BEL_chasseurs_ardennais_ncns_tt:0 "§Y$ranger_battalion$§!:\n§YColline§!:\n Variazione Effettiva di Movimento: §G+10%§!\n Variazione Effettiva di Attacco: §G+15%§!\n Variazione Effettiva di Difesa: §G+15%§!\n§YMontagna§!:\n Variazione Effettiva di Movimento: §G+5%§!\n Variazione Effettiva di Attacco: §G+5%§!"
+ BEL_european_crusade_no_focus_tt:0 "I §YRexisti§! beneficeranno del Fattore di Popolazione Reclutabile \nSe il §YVNV§!"
+ GER_salvage_captured_equipment_custom_tt:0 "Due generali [ROOT.GetAdjective] casuali otterranno il tratto §YRecuperatore§!."

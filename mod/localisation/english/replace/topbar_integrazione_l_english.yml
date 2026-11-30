@@ -1,0 +1,9 @@
+﻿l_english:
+ TOPBAR_TECHNOLOGY_ALT_CLICK:0 "§GAlt+clic§! per aprire la finestra di ricerca con uno slot di ricerca libero selezionato, se disponibile"
+ TOPBAR_FACTORY_STATUS_SUBJECT:0 "Rapporti con i Sudditi: $COUNT|+=$"
+ TOPBAR_ENERGY_DEMAND:0 "£energy_texticon Domanda di Energia: $DEMAND_VAL|H1$ ($ENERGY_RATIO|H1%$)"
+ TOPBAR_ENERGY_GENERATED:0 "£energy_texticon Energia Generata: $ENERGY_GENERATED|H1$"
+ TOPBAR_COAL_CURRENTLY_USED:0 "Da §Y$COUNT$§! £energy_consumption_texticon Carbone attualmente utilizzato"
+ TOPBAR_MAXIMUM_ENERGY_GENERATED:0 "£energy_texticon Energia Massima Generata: $ENERGY_GENERATED|H1$"
+ TOPBAR_TOTAL_COAL:0 "Da §Y$COUNT$§! £energy_consumption_texticon Carbone disponibile per l'uso"
+ TOPBAR_FLAG_DESC:0 "§GClic§! per alternare la vista della tua §YPolitica§!\n§GClic destro§! per alternare la tua vista della §YDiplomazia§!"

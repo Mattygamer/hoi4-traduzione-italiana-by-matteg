@@ -1,0 +1,4 @@
+﻿l_english:
+ PEACE_COST_BREAKDOWN_MODIFIER_FACTION_POWER_PROJECTION:0 "Proiezione di potere della fazione: $PERC$"
+ PEACE_WAR_SCORE_REDISTRIBUTION_FROM_TOP_FACTION_INFLUENCE:0 "Ricevuto per essere tra i primi $AMOUNT|Y$ per influenza nella propria fazione"
+ PEACE_WAR_SCORE_REDISTRIBUTION_TO_TOP_FACTION_INFLUENCE:0 "Dato ai primi $AMOUNT|Y$ influenti della propria fazione"

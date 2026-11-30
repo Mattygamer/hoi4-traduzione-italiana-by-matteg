@@ -1,0 +1,6 @@
+﻿l_english:
+ operation_SIA_sabotage_indochina_ports:0 "Sabotare i Porti dell'Indocina"
+ operation_SIA_sabotage_indochina_ports_desc:0 "Infiltrare squadre di demolitori nei grandi porti dell'Indocina francese e predisporre cariche su moli, gru e depositi di carburante. Restano dormienti fino al giorno della nostra marcia, poi i porti saltano in un colpo solo, prima che la flotta nemica possa disperdersi."
+ operation_SIA_sabotage_indochina_ports_potential_tt:0 "§YSe riuscita:§! Piazza cariche nascoste nei porti dell'Indocina (§YAnnam§!, §YTonkino§! e §YCambogia§!). Le cariche esplodono nel momento in cui entriamo in guerra con il loro detentore, distruggendo completamente ogni base navale."
+ operation_SIA_sabotage_indochina_ports_failed_tt:0 "§RL'operazione è fallita:§! le nostre squadre non sono riuscite a piazzare le cariche."
+ SIA_plant_indochina_port_charges_tt:0 "Cariche di demolizione nascoste vengono piazzate nei §YPorti dell'Indocina§!; esploderanno quando entreremo in guerra con il loro detentore."

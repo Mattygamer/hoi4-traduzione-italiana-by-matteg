@@ -1,0 +1,12 @@
+﻿l_english:
+ JUNO_brazil_news.7.t:0 "La Morte di Pedro de Alcântara"
+ JUNO_brazil_news.7.desc:0 "Il nostro vecchio imperatore, Dom Pedro de Alcântara di Orléans-Braganza, Principe di Grão Pará e Imperatore del Brasile, è morto. Durante il suo breve regno è stato un simbolo di pace e stabilità per il nostro popolo e un punto di riferimento per i [FROM.GetAdjective] in questi tempi turbolenti. Il popolo in lutto è sceso nelle strade per mostrare la propria riconoscenza e il proprio sostegno al defunto imperatore. \n\n La nazione spera che l'erede e successore del vecchio imperatore, il principe Pedro Gastão, sia un punto fermo altrettanto saldo per il popolo [FROM.GetAdjective]. Il principe sarà presto incoronato Imperatore Dom Pedro IV: lunga vita al sovrano!"
+ JUNO_brazil_news.7.a:0 "Lunga vita a Pedro Gastão di Orléans-Braganza!"
+ south_american_news.20.t:0 "Le Antille Unite"
+ south_american_news.20.d:0 "La Confederazione Antillana fu la veemente idea di Ramón Emeterio Betances sulla necessità che gli abitanti dei Caraibi si unissero in un'entità regionale volta a preservare la sovranità e il benessere delle nazioni antillane. Il sostegno fu più forte dagli anni Cinquanta dell'Ottocento fino alla guerra ispano-americana, per poi esaurirsi in gran parte. Tuttavia, dopo l'unificazione della regione ad opera di [FROM.GetLeader], l'idea è di nuovo viva e, ora che la Confederazione Antillana è stata proclamata, è più chiaro che mai che le Antille sono davvero per gli antillani!"
+ south_american_news.20.a:0 "Un'Idea Condannata"
+ south_american_news.20.b:0 "Le Antille agli Antillani!"
+ south_american_events.63.t:0 "[MEX.GetNameDefCap] Alimenta il Sentimento Fascista"
+ south_american_events.63.desc:0 "Fascisti da [MEX.GetNameDef] sono stati visti fomentare manifestazioni entro i nostri confini. Come dovremmo reagire?"
+ south_american_events.63.a:0 "Lasciamoli fare."
+ south_american_events.63.b:0 "Reprimiamo questi agitatori fascisti!"

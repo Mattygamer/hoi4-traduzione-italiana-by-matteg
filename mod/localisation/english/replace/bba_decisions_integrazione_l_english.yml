@@ -1,0 +1,10 @@
+﻿l_english:
+ SWI_avoid_failing_country_angry_TT_NOT:0 "Non: l'opinione di [?SWI.SWI_angriest_country.GetName] su [ROOT.GetName] è superiore a [?SWI.SWI_no_longer_angry_threshold]"
+ SWI_already_has_gold_partner_tt:0 "Non stiamo scambiando oro con un'altra nazione"
+ SWI_gold_offer_still_pending_tt:0 "Non è in corso una richiesta di banche aperte"
+ SWI_concessions_to_fascists_active:0 "Abbiamo già fatto concessioni ai fascisti svizzeri"
+ SWI_concessions_to_democrats_active:0 "Abbiamo già fatto concessioni ai democratici svizzeri"
+ SWI_concessions_to_communists_active:0 "Abbiamo già fatto concessioni ai comunisti svizzeri"
+ SWI_concessions_to_monarchists_active:0 "Abbiamo già fatto concessioni ai monarchici svizzeri"
+ SWI_council_not_filled_TT_NOT:0 "Non ci sono seggi vacanti nel consiglio"
+ liberate_sidamo:0 "Libera i Sidama"

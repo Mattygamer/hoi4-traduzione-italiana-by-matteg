@@ -1,0 +1,11 @@
+﻿l_english:
+ GRE_king_george_ii:0 "Giorgio II"
+ TUR_inventive_genius_electronics_modifier_tt:0 "Velocità di ricerca $electronics$: §G+10%§!"
+ TUR_first_five_year_plan:0 "Birinci Beş Yıllık Sanayi Planı"
+ TUR_first_five_year_plan_desc:0 "Modellato sui piani quinquennali [SOV.GetAdjective] e guidato da esperti [SOV.GetAdjective] e [USA.GetAdjective], il nostro primo piano quinquennale è entrato in vigore il 17 aprile 1934. Con questo piano intendiamo avere 20 nuove fabbriche costruite entro l'attuazione del secondo piano."
+ TUR_widespread_illiteracy_idea:0 "Analfabetismo diffuso"
+ TUR_widespread_illiteracy_idea_desc:0 "Sebbene l'alfabetizzazione nella nostra nazione sia aumentata notevolmente dalle prime applicazioni delle riforme dell'alfabeto e della lingua, grazie alla campagna di alfabetizzazione e alle campagne di istruzione nazionali di Atatürk, che gli sono valse persino il titolo di başöğretmen, resta ancora molto da fare."
+ etibank:0 "Etibank"
+ electricity_focused_state_bank:0 "Banca statale del settore elettrico"
+ sumerbank:0 "Sümerbank"
+ industrial_investment_bank:0 "Banca per gli investimenti industriali"

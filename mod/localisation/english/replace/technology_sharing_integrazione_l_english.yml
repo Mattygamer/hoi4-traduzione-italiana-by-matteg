@@ -1,0 +1,13 @@
+﻿l_english:
+ jap_geacps_research_name:0 "Sfera di Sviluppo Tecnologico della GEACPS"
+ jap_geacps_research_desc:0 "Riduce il tempo di ricerca per le tecnologie ricercate dagli altri membri della GEACPS."
+ MAN_PRC_technology_sharing_group_name:0 "Gruppo di Ricerca Congiunta del PCC"
+ MAN_PRC_technology_sharing_group_desc:0 "Con più di un territorio sotto il controllo del PCC, è necessario intensificare la comunicazione tra le due parti, affinché nessuna resti indietro. Coordinare gli sforzi di ricerca è una delle parti più importanti di questa comunicazione."
+ CZE_balkan_tech_sharing_group_name:0 "Comitato Scientifico della Piccola Intesa"
+ CZE_balkan_tech_sharing_group_desc:0 "Accordo di ricerca tra le nazioni prevalentemente balcaniche e [CZE.GetNameDef] per mantenere la loro tecnologia industriale alla pari con quella delle nazioni più grandi."
+ CZE_german_czechoslovak_equipment_design_group_name:0 "Comitato Cecoslovacco-Tedesco per la Progettazione degli Equipaggiamenti"
+ CZE_german_czechoslovak_equipment_design_group_desc:0 "Gli scienziati di [GER.GetNameDef] e [CZE.GetNameDef] hanno iniziato a collaborare alla progettazione di carri armati e aerei."
+ cominwealth_allied_research_name:0 "Ricerca del Cominwealth"
+ cominwealth_allied_research_desc:0 "Riduce il tempo di ricerca per le tecnologie ricercate dai membri del Cominwealth."
+ siam_tech_sharing_group:0 "Ricerca Thai"
+ siam_tech_sharing_group_desc:0 "Riduce il tempo di ricerca per le tecnologie ricercate dagli altri paesi alleati thai."

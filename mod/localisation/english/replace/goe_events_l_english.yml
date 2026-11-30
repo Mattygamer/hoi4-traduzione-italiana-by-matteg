@@ -1,0 +1,1788 @@
+﻿l_english:
+ AFG_industrial_events.10.t: "[FROM.GetNameDefCap] Offers Oil Concessions"
+ AFG_industrial_events.10.desc: "Il governo di [FROM.GetNameDef] ha proposto una joint venture con cui ci aiuterebbe a sviluppare i giacimenti petroliferi recentemente scoperti, in cambio di concessioni a lungo termine su qualsiasi petrolio prodotto. Sebbene la proposta appaia genuina, non possiamo garantire di mantenere l'accesso al petrolio se gli umori del governo [FROM.GetAdjective] dovessero cambiare."
+ AFG_industrial_events.10.a: "Questo rientra nel nostro interesse strategico."  
+ AFG_industrial_events.10.b: "Non abbiamo alcun bisogno di immischiarci negli affari interni [FROM.GetAdjective]."
+
+ AFG_industrial_events.11.t: "[FROM.GetNameDefCap] accetta l'accordo petrolifero"
+ AFG_industrial_events.11.desc: "Il governo [FROM.GetAdjective] ha accettato di investire nello sviluppo delle nostre risorse petrolifere, in cambio di una quota a lungo termine una volta avviata la produzione."
+ AFG_industrial_events.11.a: "Sarà un grande passo verso l'industrializzazione."  
+
+ AFG_industrial_events.12.t: "[FROM.GetNameDefCap] Rejects Oil Deal"
+ AFG_industrial_events.12.desc: "Il governo [FROM.GetAdjective] ha respinto con mentalità ristretta la nostra proposta di sviluppo congiunto delle nostre risorse petrolifere."
+ AFG_industrial_events.12.a: "Troveremo un altro partner per il progetto." 
+
+ AFG_industrial_events.13.t: "[FROM.GetNameDefCap] Nationalizes Oil Industry"
+ AFG_industrial_events.13.desc: "Il governo [FROM.GetAdjective] ha nazionalizzato la propria industria petrolifera nonostante i nostri forti investimenti. La nazionalizzazione ha provocato l'immediata interruzione della concessione petrolifera a lungo termine che avevamo concordato. La regione ora trattiene il fiato in attesa della nostra risposta."
+ AFG_industrial_events.13.a: "Abbiamo osato e perso." 
+ AFG_industrial_events.13.b: "Quelle risorse ci saranno restituite con la forza."
+
+ AFG_industrial_events.14.t: "[FROM.GetName] Declares War on [ROOT.GetName]"
+ AFG_industrial_events.14.desc: "L'arrogante regime [FROM.GetAdjective] ha dichiarato l'intenzione di rovesciare il nostro giusto governo, colpevole di usare le nostre risorse naturali a beneficio del nostro popolo. Non è ancora chiaro come intendano mettere in atto le loro minacce, ma dovremmo iniziare a prepararci a un'incursione militare nel nostro territorio."
+ AFG_industrial_events.14.a: "Non possiamo essere costretti alla sottomissione."  
+
+ AFG_industrial_events.15.t: "[FROM.GetNameDefCap] offre poca resistenza alla nazionalizzazione"
+ AFG_industrial_events.15.desc: "Il governo di [FROM.GetNameDef] ha usato parole dure riguardo alla nostra nazionalizzazione dell'industria petrolifera. Tuttavia non ci sono segni che intendano portare la questione oltre."
+ AFG_industrial_events.15.a: "La questione è chiusa."  
+
+ AFG_industrial_events.16.t: "[FROM.GetAdjective] Oil Concession Suspended"
+ AFG_industrial_events.16.desc: "A causa delle recenti ostilità tra le nostre nazioni, il governo di [FROM.GetNameDef] ha sospeso le nostre concessioni petrolifere nel paese. Anche se le ostilità dovessero finire, probabilmente vorranno mantenere il controllo delle proprie risorse."
+ AFG_industrial_events.16.a: "Era prevedibile." 
+
+ AFG_industrial_events.20.t: "[FROM.GetName] Investment Opportunity"
+ AFG_industrial_events.20.desc: "Il governo [FROM.GetAdjective] sta perseguendo una politica di aumento degli investimenti esteri nel paese e si è rivolto a noi per i nostri interessi. Sebbene non ci sia molto da guadagnare economicamente da questo accordo, sarebbe un'ottima occasione per influenzare il governo [FROM.GetAdjective] nel nostro senso."
+ AFG_industrial_events.20.a: "Rafforzare la nostra influenza nella regione è importante."
+ AFG_industrial_events.20.b: "[FROM.GetNonIdeologyName] non rientra nei nostri piani a lungo termine"
+
+ AFG_industrial_events.21.t: "[FROM.GetAdjective] Government Announces Investment"
+ AFG_industrial_events.21.desc: "I nostri amici di [FROM.GetNameDef] hanno annunciato l'intenzione di investire ingenti somme nell'industrializzazione del nostro paese. Sebbene ciò sia di grande beneficio economico per noi, dobbiamo restare vigili affinché i [FROM.GetAdjective] non usino questo per influenzare drasticamente la nostra politica."
+ AFG_industrial_events.21.a: "Excellent news!"
+
+ AFG_industrial_events.22.t: "$bftb_greece.194.t$"
+ AFG_industrial_events.22.desc: "$bftb_greece.194.desc$"
+ AFG_industrial_events.22.a: "$bftb_greece.194.a$"
+
+ AFG_industrial_events.30.t: "[FROM.GetNameDefCap] altera il corso del fiume Helmand"
+ AFG_industrial_events.30.desc: "Negli ultimi anni il governo [FROM.GetAdjective] ha organizzato numerosi progetti di dighe e irrigazione lungo i suoi fiumi. Ciò ha portato a diverse alterazioni del fiume Helmand, che scorre verso le nostre province orientali. I livelli dell'acqua che attraversa il confine si riducono sensibilmente di anno in anno e la nostra popolazione è sempre più preoccupata di non poterlo più utilizzare se la situazione continua. Dobbiamo decidere se affrontare la questione internamente o portarla davanti ai [FROM.GetAdjective]."
+ AFG_industrial_events.30.a: "Chiederemo negoziati con [AFG.GetNonIdeologyName] per lo sviluppo del fiume."
+ AFG_industrial_events.30.b: "Non possiamo rischiare una crisi diplomatica in questo momento."
+
+ AFG_industrial_events.31.t: "Il governo [FROM.GetAdjective] chiede negoziati sul fiume"
+ AFG_industrial_events.31.desc: "Il governo di [FROM.GetNameDefCap] ha chiesto negoziati riguardo alle nostre recenti modifiche al fiume Helmand. Sostengono che le nostre dighe e i nostri sistemi di irrigazione stanno riducendo il flusso del fiume oltre il confine a livelli pericolosi. Alcuni nel nostro gabinetto hanno suggerito di stabilire un trattato per regolare il flusso dell'acqua oltre il confine. Ciò comporterebbe probabilmente una riduzione dei benefici delle nostre attuali modifiche lungo il fiume, ma attenuerebbe anche l'impatto che stanno avendo sul popolo [FROM.GetAdjective] oltre confine."
+ AFG_industrial_events.31.a: "Forse possiamo stabilire un trattato sulle acque?"
+ AFG_industrial_events.31.b: "L'acqua è nostra e possiamo farne ciò che vogliamo."
+ AFG_industrial_events_31_tt: "§RQuesta linea d'azione potrebbe portare alla guerra con [FROM.GetNameDefCap]!§!"
+
+ AFG_industrial_events.32.t: "Il governo [FROM.GetAdjective] propone un trattato sulle acque"
+ AFG_industrial_events.32.desc: "Il governo di [FROM.GetNameDefCap] ha proposto l'istituzione di un trattato sulle acque tra le nostre nazioni per regolare la quantità di acqua che possono usare per i progetti di irrigazione, garantendo al contempo un flusso minimo verso di noi oltre il confine. Sebbene le proposte sembrino ragionevoli, è probabile che ciò ci costringa ad accettare una certa perdita di flusso rispetto a quanto abbiamo goduto storicamente."
+ AFG_industrial_events.32.a: "This seems reasonable."
+ AFG_industrial_events.32.b: "Solo il completo ripristino delle modifiche ci soddisferà."
+
+ AFG_industrial_events.33.t: "[FROM.GetNameDefCap] Refuses Further Negotiations"
+ AFG_industrial_events.33.desc: "Il governo di [FROM.GetNameDefCap] ha rifiutato ogni ulteriore negoziato sugli sviluppi lungo il fiume Helmand, sostenendo che qualsiasi acqua che attraversa il suo territorio è sua da usare come preferisce. Cedere ora potrebbe incoraggiarlo a tagliare completamente il flusso d'acqua in futuro. Tuttavia, ogni ulteriore escalation richiederebbe il ricorso al conflitto armato."
+ AFG_industrial_events.33.a: "Non abbiamo le risorse per affrontare un'escalation militare."
+ AFG_industrial_events.33.b: "Allora risolveremo la situazione con la forza."
+
+ AFG_industrial_events.34.t: "[FROM.GetNameDefCap] accetta il trattato sulle acque"
+ AFG_industrial_events.34.desc: "Il governo [FROM.GetAdjective] ha accettato un trattato sulle acque tra le nostre nazioni, a condizione che garantisca un flusso minimo accettabile d'acqua oltre il confine. Sebbene ciò ci costringa a non sfruttare pienamente le nostre dighe come abbiamo fatto finora, eviterà almeno ogni possibilità di conflitto sul fiume Helmand nel prossimo futuro."
+ AFG_industrial_events.34.a: "La crisi è stata scongiurata."
+
+ AFG_industrial_events.35.t: "[FROM.GetNameDefCap] Rejects Water Treaty"
+ AFG_industrial_events.35.desc: "[FROM.GetNameDefCap] ha rifiutato qualsiasi trattato e chiede invece l'annullamento completo di tutti i progetti lungo il fiume Helmand che ne riducono il flusso. Sembra pronto a imporre la propria volontà con la forza se rifiutiamo."
+ AFG_industrial_events.35.a: "Non possiamo permettere che la situazione si aggravi ulteriormente."
+ AFG_industrial_events.35.b: "Se non sono ragionevoli, non ha senso proseguire con i negoziati."
+
+ AFG_industrial_events.36.t: "[FROM.GetAdjective] accetta di annullare le modifiche all'Helmand"
+ AFG_industrial_events.36.desc: "Il governo [FROM.GetAdjective] ha accettato di annullare molte delle alterazioni apportate al fiume Helmand. Sebbene ciò abbia senza dubbio suscitato un grande risentimento nei nostri confronti, siamo riusciti per il momento a evitare uno scontro armato."
+ AFG_industrial_events.36.a: "About time."
+
+ AFG_industrial_events.37.t: "Le forze [FROM.GetAdjective] si preparano all'invasione"
+ AFG_industrial_events.37.desc: "Le forze armate [FROM.GetAdjective] lungo il nostro confine si starebbero mobilitando per un'invasione della valle del fiume Helmand, dopo il fallimento dei negoziati tra i nostri governi. Sembra che non abbiamo altra scelta che mobilitare a nostra volta le nostre forze."
+ AFG_industrial_events.37.a: "Che escalation assurda."
+
+ AFG_industrial_events.38.t: "Il governo [FROM.GetAdjective] tace sulle modifiche all'Helmand"
+ AFG_industrial_events.38.desc: "Nonostante settimane di accesi negoziati tra i nostri rispettivi governi, sembra che i [FROM.GetAdjective] abbiano rinunciato, per il momento, a ostacolare i nostri progetti di dighe e irrigazione. Solo il tempo dirà se torneranno a sollevare la questione."
+ AFG_industrial_events.38.a: "Sembra che le modifiche siano sicure, per ora."
+
+ AFG_industrial_events.40.t: "Un numero sempre maggiore di laureati si radicalizza"
+ AFG_industrial_events.40.desc: "I nostri sforzi per ampliare l'istruzione superiore hanno provocato una reazione dei nuovi laureati, che non riescono a trovare un impiego che sfrutti le loro competenze. Ne è derivata una disillusione tra i laureati, che ora si rivolgono alla politica radicale per sfogare le loro frustrazioni."
+ AFG_industrial_events.40.a: "A troubling development."
+
+ AFG_industrial_events.50.t: "La resistenza pashtun mette radici"
+ AFG_industrial_events.50.desc: "Sfruttando i legami transfrontalieri della nostra popolazione pashtun, siamo riusciti a spingere i loro parenti oltre confine a organizzare proteste contro il governo e a chiedere l'unificazione sotto il nostro dominio. "
+ AFG_industrial_events.50.a: "Presto saranno liberati!"
+
+ AFG_industrial_events.51.t: "Resistenza pashtun lungo il confine [AFG.GetAdjective]"
+ AFG_industrial_events.51.desc: "Agitatori di [FROM.GetNonIdeologyName] sembrano attraversare il confine per fomentare disordini tra la popolazione pashtun. Si parla di unificare i pashtun sotto il dominio [FROM.GetAdjective] invece che sotto il nostro."
+ AFG_industrial_events.51.a: "A troubling situation."
+
+ AFG_industrial_events.52.t: "Il governo [FROM.GetAdjective] suggerisce un trasferimento di territorio"
+ AFG_industrial_events.52.desc: "A causa delle tensioni in corso in alcuni dei nostri territori prevalentemente pashtun, il governo [FROM.GetAdjective] ha avuto l'audacia di proporci di prendere il controllo delle regioni turbolente. Si sospetta ampiamente che fosse dietro i recenti disordini fin dall'inizio."
+ AFG_industrial_events.52.a: "Il territorio è più un problema che un valore."
+ AFG_industrial_events.52.b: "Questo è il nostro territorio sovrano, a prescindere dalle loro pretese."
+
+ AFG_industrial_events.53.t: "[FROM.GetAdjective] Government Transfers Territory"
+ AFG_industrial_events.53.desc: "Distratto da problemi più urgenti altrove, il governo di [FROM.GetNameDef] ha accettato di cedere parte del suo territorio dove i disordini pashtun sono sfuggiti di mano. Tuttavia, potremmo aver danneggiato irreparabilmente i rapporti con i nostri vicini [FROM.GetAdjective] a causa della nostra ingerenza nei loro affari interni."
+ AFG_industrial_events.53.a: "Great"
+
+ AFG_industrial_events.54.t: "[FROM.GetNameDefCap] Rejects Territory Transfer"
+ AFG_industrial_events.54.desc: "Nonostante la nostra attenta manipolazione della situazione lungo il confine con [FROM.GetNameDef], il loro governo ha rifiutato di cedere a noi il controllo di qualsiasi territorio pashtun. Sembra che l'unica strada per prendere il territorio sia aggravare la situazione con la minaccia di un intervento militare."
+ AFG_industrial_events.54.a: "Non abbiamo alcun interesse ad aggravare la situazione."
+ AFG_industrial_events.54.b: "Non abbiamo paura di liberare il territorio con la forza."
+
+ AFG_industrial_events.55.t: "[FROM.GetNameDefCap] Threatens War"
+ AFG_industrial_events.55.desc: "Il governo [FROM.GetAdjective] ha emesso una dichiarazione in cui condanna la nostra occupazione di terre presumibilmente pashtun e ha indicato di essere pronto a liberare il territorio con la forza, se necessario. Potrebbero naturalmente bluffare, ma al momento non possiamo conoscere le loro reali intenzioni."
+ AFG_industrial_events.55.a: "Abbiamo poche opzioni se non placarli."
+ AFG_industrial_events.55.b: "Siamo pronti a difendere il nostro territorio a ogni costo."
+
+ AFG_industrial_events.56.t: "[FROM.GetNameDefCap] Rejects Ultimatum"
+ AFG_industrial_events.56.desc: "Come previsto, gli ostinati sciocchi di [FROM.Capital.GetCapitalVictoryPointName] hanno rifiutato di consegnarci il territorio che ci spetta lungo il confine. Dobbiamo quindi mettere in atto la nostra minaccia di incursione militare o rischiare di perdere la faccia sulla scena internazionale."
+ AFG_industrial_events.56.a: "È giunto il momento di mettere in pratica le nostre minacce."
+ AFG_industrial_events.56.b: "Dobbiamo fare marcia indietro."
+
+ AFG_industrial_events.57.t: "Il governo [FROM.GetAdjective] rinuncia alle sue pretese"
+ AFG_industrial_events.57.desc: "Il governo [FROM.GetAdjective] ha finalmente ragionato e ha deciso di disinnescare la situazione lungo il confine, revocando le rivendicazioni sul territorio di confine conteso, dove di recente le tensioni sono aumentate."
+ AFG_industrial_events.57.a: "Una vittoria per il diritto e l'ordine internazionale."
+
+ AFG_industrial_events.58.t: "[FROM.GetNameDefCap] Offers Peace Terms"
+ AFG_industrial_events.58.desc: "I diplomatici [FROM.GetAdjective] ci hanno avvicinato con un'offerta di pace a condizione che riconosciamo il loro controllo sul territorio pashtun conteso lungo il confine. Poiché attualmente occupano il territorio, non abbiamo alcuna garanzia di poterli cacciare in tempi brevi. Tuttavia, ciò creerebbe un precedente per cui [FROM.GetNameDef] può erodere i nostri confini pezzo per pezzo."
+ AFG_industrial_events.58.a: "Mettiamo fine a questo conflitto."
+ AFG_industrial_events.58.b: "Li cacceremo dalla nostra terra."
+
+ AFG_industrial_events.59.t: "[FROM.GetNameDefCap] Rejects Peace Terms"
+ AFG_industrial_events.59.desc: "Il governo di [FROM.GetNameDef] ha respinto la nostra recente offerta di pace. Chiaramente ritiene di avere ancora la capacità di cacciarci dal nostro legittimo territorio."
+ AFG_industrial_events.59.a: "Allora continueremo a difendere il nostro territorio."
+
+ AFG_political_events.01.t: "Central-Asian Unification Proposal"
+ AFG_political_events.01.desc: "I rappresentanti di [FROM.GetNameDef] ci hanno avanzato una proposta audace per la riorganizzazione dell'Asia centrale. Chiedono che consegniamo il controllo di diversi stati lungo il confine [FROM.GetAdjective] e la creazione di una nuova federazione socialista sotto l'amministrazione di [FROM.Capital.GetCapitalVictoryPointName]. Ciò potrebbe aiutarci a costruire nella regione un potente stato cuscinetto che si accolli parte dei nostri oneri difensivi, liberando il nostro esercito per impieghi altrove."
+ AFG_political_events.01.a: "An intriguing proposal."
+ AFG_political_events.01.b: "Abbiamo piani alternativi per la regione."
+
+ AFG_political_events.02.t: "[FROM.GetName] Accepts Proposal"
+ AFG_political_events.02.desc: "[FROM.GetNameDefCap] ha accettato la nostra proposta di unificare l'Asia centrale come un'unica entità politica sotto il nostro controllo. Sembra che, dopo decenni di instabilità, una nuova era si apra per il nostro popolo."
+ AFG_political_events.02.a: "Excellent!"
+
+ AFG_political_events.03.t: "[FROM.GetName] Rejects Proposal"
+ AFG_political_events.03.desc: "[FROM.GetNameDefCap] ha respinto la nostra proposta di unificare l'Asia centrale in un'unica entità politica sotto il nostro controllo. Anche se è un grave rovescio, il sogno non è ancora morto. Dobbiamo solo aspettare con pazienza che si presenti l'occasione giusta."
+ AFG_political_events.03.a: "Non potranno ostacolarci per sempre."
+
+
+ AFG_political_events.10.t: "[FROM.GetNameDefCap] Proposes Confederation"
+ AFG_political_events.10.desc: "Il governo di [FROM.GetNonIdeologyName] ha avanzato un'intrigante proposta per rafforzare le nostre due nazioni formando una confederazione. Ciò implicherebbe aprire reciprocamente i confini in un unico mercato economico e creare una politica estera comune sulla scena mondiale. Tuttavia, limiterebbe in ultima analisi la nostra libertà d'azione."
+ AFG_political_events.10.a: "Sosteniamo questa iniziativa."
+ AFG_political_events.10.b: "Ci siamo già liberati di un sovrano e non abbiamo bisogno di un altro."
+
+ AFG_political_events.11.t: "[FROM.GetName] Agrees to Confederation"
+ AFG_political_events.11.desc: "Il governo [FROM.GetAdjective] ha accettato la nostra proposta di confederazione. Possiamo ora avviare il processo di integrazione dei nostri due sistemi politici ed economici in uno solo. Ciò dovrebbe fungere da deterrente per qualsiasi avversario regionale nel prossimo futuro."
+ AFG_political_events.11.a: "Excellent!"
+
+ AFG_political_events.12.t: "[FROM.GetName] Rejects Confederation"
+ AFG_political_events.12.desc: "Il governo [FROM.GetAdjective] ha respinto la nostra proposta di formare una confederazione tra le nostre due nazioni. È un grave fallimento della nostra politica estera e ha suscitato allarme su come sarà in futuro il nostro rapporto a lungo termine con [FROM.GetNameDef]."
+ AFG_political_events.12.a: "A missed opportunity."
+
+ AFG_political_events.20.t: "[FROM.GetName] Seeks Investment"
+ AFG_political_events.20.desc: "I diplomatici di [FROM.GetNameDefCap] ci hanno avvicinato con una proposta economica per investire nella loro economia. Sostengono che, se sviluppassimo industrie lì per loro, ne trarremmo vantaggio dalle future esportazioni. Hanno inoltre chiarito che ciò irriterebbe senza dubbio i [SOU.GetAdjective] e gli [ENG.GetAdjective], che storicamente sono stati i principali attori in [FROM.GetNonIdeologyName]."
+ AFG_political_events.20.a: "Indebolire l'influenza nemica nel paese ci gioverà."
+ AFG_political_events.20.b: "Non abbiamo alcun interesse in [FROM.GetNonIdeologyName]"
+
+ AFG_political_events.21.t: "[FROM.GetName] accetta di investire nella nostra economia"
+ AFG_political_events.21.desc: "I diplomatici [FROM.GetAdjective] hanno annunciato che il loro governo sostiene la nostra proposta di investire in [ROOT.GetNonIdeologyName]. Ingegneri e imprenditori sono già in viaggio per avviare nuove industrie in tutto il paese."
+ AFG_political_events.21.a: "A generous contribution!"
+
+ AFG_political_events.22.t: "[FROM.GetName] rifiuta di investire nella nostra economia"
+ AFG_political_events.22.desc: "I diplomatici [FROM.GetAdjective] hanno annunciato che il loro governo rifiuta di investire in [ROOT.GetNonIdeologyName]. Sostengono che le nostre motivazioni a lungo termine non siano ancora chiare e che non vogliono offrire aiuti economici a una nazione che potrebbe finire nella sfera d'influenza dei loro nemici."
+ AFG_political_events.22.a: "Ricorderemo questo."
+
+ AFG_political_events.30.t: "The Future of [ROOT.GetNonIdeologyName]"
+ AFG_political_events.30.desc: "Dopo anni di riforme politiche e compromessi tra le varie fazioni del nostro paese, abbiamo ora l'opportunità di scrollarci di dosso una volta per tutte le catene della monarchia. Dobbiamo però ridefinire chi siamo come nazione."
+ AFG_political_events.30.a: "È un nuovo inizio e saremo la Repubblica [ROOT.GetAdjective]"
+ AFG_political_events.30.b: "Siamo innanzitutto la nazione dei pashtun"
+ AFG_political_events.30.c: "La fusione di democrazia e Islam è la strada da seguire"
+
+ AFG_political_events.40.t: "[FROM.GetNameDefCap] Issues Ultimatum"
+ AFG_political_events.40.desc: "I rappresentanti dell'ambasciata [FROM.GetAdjective] hanno lanciato un ultimatum al nostro governo. Chiedono che limitiamo l'influenza straniera nel nostro paese che potrebbe mettere a rischio gli interessi [FROM.GetAdjective], altrimenti rischiamo un possibile intervento militare per sostituire il nostro governo."
+ AFG_political_events.40.a: "Non siamo in condizione di discutere."
+ AFG_political_events.40.b: "È una minaccia vana e non ci lasceremo intimidire."
+
+ AFG_political_events.41.t: "[FROM.GetNameDefCap] Concedes to Demands"
+ AFG_political_events.41.desc: "Il governo [FROM.GetAdjective] ha accettato le nostre richieste di porre fine all'ingerenza straniera nel loro paese, che potrebbe mettere a repentaglio i nostri interessi nella regione. Sebbene siano certamente scontenti del nostro intervento, sembra che nel prossimo futuro abbiano poca voglia di combattere. "
+ AFG_political_events.41.a: "Continueremo a osservarli attentamente."
+
+ AFG_political_events.42.t: "[FROM.GetNameDefCap] Rejects Demands"
+ AFG_political_events.42.desc: "Il governo [FROM.GetAdjective] ha respinto le nostre richieste di porre fine all'ingerenza straniera nel loro paese. Sostengono di non avere alcun diritto di interferire negli affari interni e negli accordi che hanno negoziato con altre nazioni."
+ AFG_political_events.42.a: "Dovremo usare altri mezzi per allinearli."
+ AFG_political_events.42.b: "Ci lasciano senza scelta."
+
+ AFG_political_events.43.t: "Foreign Meddling in [FROM.GetNameDefCap]"
+ AFG_political_events.43.desc: "Il nostro ambasciatore presso [FROM.GetNameDefCap] ci ha informati che di recente è stato firmato un accordo di qualche tipo con rappresentanti di un altro paese a [FROM.Capital.GetCapitalVictoryPointName]. Anche se i dettagli non sono chiari, non ci sono dubbi che il governo [FROM.GetAdjective] sia influenzato da nazioni che potrebbero voler minare i nostri interessi nella regione."
+ AFG_political_events.43.a: "Terremo d'occhio la situazione."
+
+ AFG_political_events.51.t: "$AFG_amunullah_khan$ of [AFG.GetNonIdeologyName] Requests Aid"
+ AFG_political_events.51.desc: "In un messaggio riservato, $AFG_amunullah_khan$, l'ex sovrano di [FROM.GetNonIdeologyName], ha contattato il nostro governo chiedendo sostegno per la sua restaurazione sul trono. Promette che, con l'appoggio tedesco, instaurerà una nazione forte e modernizzata allineata ai nostri interessi."
+ AFG_political_events.51.a: "Potremmo avere bisogno di più alleati nella regione."
+ AFG_political_events.51.b: "Perché intromettersi in terre così lontane?"
+
+ AFG_political_events.52.t: "[FROM.GetNameDefCap] Rejects Plan"
+ AFG_political_events.52.desc: "Il governo [FROM.GetAdjective] ha risposto alla nostra richiesta e rifiuta con rammarico di fornire sostegno alla restaurazione di $AFG_amunullah_khan$ sul trono. Citando preoccupazioni su possibili coinvolgimenti e sul clima geopolitico attuale, [FROM.GetAdjective] ha deciso di concentrarsi su altre priorità strategiche."
+ AFG_political_events.52.a: "Come osano tradirci!"
+
+ AFG_political_events.53.t: "[FROM.GetNameDefCap] accetta di sostenerci"
+ AFG_political_events.53.desc: "In risposta alla nostra richiesta, il governo di [FROM.GetName] ha accettato di sostenere la restaurazione di $AFG_amunullah_khan$ sul trono di [ROOT.GetNonIdeologyName]. Questo sostegno comprenderà aiuti militari ed equipaggiamento per garantire il successo della nostra impresa."
+ AFG_political_events.53.a: "Il futuro di [AFG.GetNonIdeologyName] appartiene a noi!"
+
+ AFG_political_events.54.t: "[GER.GetAdjective] Support Arrives"
+ AFG_political_events.54.desc: "Come concordato, l'equipaggiamento [FROM.GetAdjective] è stato messo a nostra disposizione dall'inizio della guerra civile. I loro agenti a [ROOT.Capital.GetCapitalVictoryPointName] ci hanno anche assicurato che truppe [FROM.GetAdjective] in incognito arriveranno presto nel paese per aiutarci nella lotta."
+ AFG_political_events.54.a: "Excellent!"
+
+ AFG_political_events.60.t: "$AFG_turko_persian_union$ Invite"
+ AFG_political_events.60.desc: "Il governo di [FROM.GetNameDef] sta creando una nuova entità politica che chiama Unione Turco-Persiana. Sembra un'arma ricavata dalla loro eredità turca e persiana per unire tutti i nostri popoli sotto un unico governo. Il primo passo è la creazione di un'alleanza militare tra noi. Se accettiamo, non c'è dubbio che in futuro spingeranno per una maggiore integrazione sotto la loro guida."
+ AFG_political_events.60.a: "Accettiamo il nostro destino comune!"
+ AFG_political_events.60.b: "Chi sono loro per parlare a nome del popolo [ROOT.GetAdjective]?"
+
+ AFG_political_events.61.t: "[FROM.GetNonIdeologyName] Joins $AFG_turko_persian_union$"
+ AFG_political_events.61.desc: "[FROM.GetNameDefCap] ha accettato di unirsi alla nostra Unione Turco-Persiana. Insieme, i nostri eserciti potranno scoraggiare meglio le aggressioni dei nostri comuni avversari. Ma soprattutto, abbiamo una base da cui erodere, col tempo, la loro indipendenza."
+ AFG_political_events.61.a: "Great!"
+
+ AFG_political_events.62.t: "[FROM.GetNonIdeologyName] Rejects $AFG_turko_persian_union$"
+ AFG_political_events.62.desc: "[FROM.GetNameDefCap] ha rifiutato di aderire all'Unione Turco-Persiana. Sono furiosi per la nostra presunta arroganza nel pretendere di parlare a nome di tutti i popoli [TUR.GetAdjective] e [PER.GetAdjective]."
+ AFG_political_events.62.a: "Col tempo vedranno l'errore del loro modo di pensare."
+ AFG_political_events.62.b: "Chi non è con noi è nostro nemico!"
+
+ AFG_political_influence_major_warning_tt: "Se [FROM.GetNameDefCap] acquisisce oltre il §R40%§! di sostegno per un'ideologia non allineata con la nostra, potremo intervenire e forse invadere il paese tramite le decisioni in §Y$AFG_foreign_intervention_category$§!"
+ AFG_political_events_51_tt: "Quando inizia la guerra civile di [AFG.GetNonIdeologyName]: "
+
+ AFG_political_events.70.t: "[FROM.GetNonIdeologyName] rifiuta la linea Durand"
+ AFG_political_events.70.desc: "La Linea Durand, stabilita nel 1893 come confine tra l'India britannica e [FROM.GetNonIdeologyName], è da lungo tempo fonte di contesa. Con l'ascesa del nazionalismo [FROM.GetAdjective] e il desiderio di unire le tribù pashtun su entrambi i lati del confine, il governo di [FROM.GetLeader] ha ufficialmente respinto la Linea Durand. [FROM.Capital.GetCapitalVictoryPointName] ora chiede la rinegoziazione dei confini, citando torti storici e l'ingiusta divisione delle terre pashtun. Sono arrivati a minacciare la guerra se non raggiungeremo un accordo."
+ AFG_political_events.70.a: "Non possiamo permetterci un conflitto in questo momento."
+ AFG_political_events.70.b: "Non possiamo permetterci una guerra, ma abbiamo bisogno dell'approvazione di [ROOT.OVERLORD.capital.GetCapitalVictoryPointName]."
+ AFG_political_events.70.c: "I confini sono una questione chiusa e non saranno discussi oltre. "
+
+ AFG_political_events.71.t: "[FROM.GetNameDefCap] accetta di rinegoziare i confini"
+ AFG_political_events.71.desc: "Contro ogni previsione, [FROM.GetNameDef] ha ceduto alle nostre richieste di rinegoziare la Linea Durand. Sotto enorme pressione e riluttanti a rischiare un conflitto prolungato nella regione, i [FROM.GetAdjective] hanno accettato di ridisegnare i confini, riconoscendo il nostro legittimo diritto sulle terre pashtun. Questa vittoria diplomatica non solo unisce il nostro popolo, ma rafforza anche la legittimità del governo di [ROOT.GetLeader]. [ROOT.GetNameDef] è più unita e forte che mai."
+ AFG_political_events.71.a: "Una gloriosa vittoria per l'Afghanistan!"
+
+ AFG_political_events.72.t: "[FROM.GetNameDef] Proposes Territorial Concession"
+ AFG_political_events.72.desc: "La situazione politica in [AFG.GetNameDef] ha raggiunto un punto critico. Il loro governo ha ufficialmente respinto la Linea Durand, chiedendo la rinegoziazione dei confini per unire le tribù pashtun. Il governo [AFG.GetAdjective] ha chiarito che il mancato accoglimento di tali richieste comporterà una dichiarazione di guerra. Di fronte alla prospettiva di un conflitto costoso e prolungato, [FROM.GetNameDef] ha proposto di cedere il territorio conteso a [AFG.GetNameDef], nel tentativo di mantenere la stabilità regionale ed evitare ulteriori escalation."
+ AFG_political_events.72.a: "Dobbiamo evitare di restare coinvolti in un altro conflitto."
+ AFG_political_events.72.b: "Non ci lasceremo minacciare fino a fare concessioni territoriali."
+
+ AFG_political_events.73.t: "[FROM.GetNameDefCap] Accepts Territorial Concession"
+ AFG_political_events.73.desc: "Date le attuali tensioni globali e il potenziale di un conflitto costoso nella regione, [FROM.Capital.GetCapitalVictoryPointName] ha deciso che è nel loro interesse cedere il territorio conteso a [AFG.GetNonIdeologyName]. Ci è stato ordinato di conformarci a questa direttiva per preservare la stabilità ed evitare una guerra inutile."
+ AFG_political_events.73.a: "A pragmatic resolution."
+
+ AFG_political_events.74.t: "[FROM.GetNameDefCap] Rejects Territorial Concession"
+ AFG_political_events.74.desc: "Le richieste di [AFG.GetNonIdeologyName] di rinegoziare la Linea Durand e cedere i territori pashtun hanno incontrato una ferma resistenza da parte di [FROM.Capital.GetCapitalVictoryPointName]. Nonostante il rischio di un conflitto, il governo [FROM.GetAdjective] ha deciso che cedere quei territori creerebbe un precedente pericoloso e indebolirebbe la sua posizione nella regione. Ci è stato ordinato di respingere le richieste di [AFG.GetNonIdeologyName] e di prepararci a difendere il confine, se necessario."
+ AFG_political_events.74.a: "Faremo ciò che dobbiamo."
+
+ AFG_political_events.75.t: "Rejects Border Renegotiation"
+ AFG_political_events.75.desc: "Nonostante le nostre rivendicazioni e il chiaro desiderio di unità del popolo pashtun, [FROM.GetNameDef] si è rifiutato del tutto di rinegoziare i confini. La loro risposta è risoluta: respinge ogni ipotesi di cessione di territorio e mette in guardia contro ulteriori escalation. Sembra che l'unica via per liberare quei territori sia il conflitto."
+ AFG_political_events.75.a: "Allora dobbiamo prepararci alla guerra."
+
+ AFG_political_events.80.t: "[FROM.GetNameDefCap] chiede l'allineamento della politica estera"
+ AFG_political_events.80.desc: "In una mossa audace per affermare il proprio predominio nel mondo islamico, [FROM.GetNameDef] ha lanciato un ultimatum. Chiedono che entriamo nella loro alleanza in espansione, mirata a unire e rafforzare le nazioni islamiche sotto la guida [FROM.GetAdjective]. Il mancato adempimento di questa richiesta comporterà, a quanto pare, un'invasione su vasta scala."
+ AFG_political_events.80.a: "Questo è nel nostro interesse."
+ AFG_political_events.80.b: "Non hanno alcun diritto di dettare la nostra politica."
+
+ AFG_political_events.81.t: "[FROM.GetNameDefCap] Agrees to Join"
+ AFG_political_events.81.desc: "In risposta al nostro ultimatum, [FROM.GetNameDef] ha deciso di accettare le nostre richieste. Hanno accettato di entrare nella nostra alleanza, riconoscendo la forza e la leadership di [ROOT.GetNameDef] nell'unire il mondo islamico. Questa mossa strategica non solo amplia la nostra influenza, ma consolida la nostra posizione di potenza dominante nella regione. Con loro dalla nostra parte, la nostra visione di un fronte islamico unito si avvicina sempre di più alla realtà."
+ AFG_political_events.81.a: "Non avevano davvero scelta."
+
+ AFG_political_events.82.t: "[FROM.GetNameDefCap] Refuses to Join"
+ AFG_political_events.82.desc: "In sfida al nostro ultimatum, [FROM.GetNameDef] ha respinto la nostra richiesta di unirsi alla nostra alleanza. Il governo iracheno resta fermo nella sua indipendenza e non intende sottomettersi alla nostra autorità."
+ AFG_political_events.82.a: "Allora saranno distrutti."
+
+ AFG_political_events.85.t: "[FROM.GetNameDefCap] Requests Protection"
+ AFG_political_events.85.desc: "In una comunicazione riservata, il governo [FROM.GetAdjective] ci ha proposto un patto di difesa. Cerca un accordo reciproco di difesa in caso di guerra, riconoscendo i vantaggi strategici di una partnership con noi contro i nostri nemici. L'ambizione dell'Afghanistan di diventare una potenza dominante nel mondo islamico potrebbe allinearsi con i nostri più ampi interessi geopolitici."
+ AFG_political_events.85.a: "Potrebbe essere a nostro vantaggio."
+ AFG_political_events.85.b: "Non ci lasceremo coinvolgere nella politica [FROM.GetAdjective]."
+
+ AFG_political_events.86.t: "[FROM.GetNameDefCap] Agrees to Pact"
+ AFG_political_events.86.desc: "[FROM.GetNameDefCap] ha accettato la nostra proposta di patto di difesa. Questo patto assicura che le nostre due nazioni si sosterranno a vicenda in caso di guerra, rafforzando la nostra posizione strategica. Con la forza militare di [FROM.GetNameDef] a sostegno, le nostre ambizioni di diventare una potenza dominante nel mondo islamico sono ora più raggiungibili. "
+ AFG_political_events.86.a: "Allora inizieremo la nostra espansione nella regione."
+
+ AFG_political_events.87.t: "[FROM.GetNameDefCap] Rejects Pact"
+ AFG_political_events.87.desc: "In una risposta attentamente formulata, [FROM.GetNameDef] ha declinato la nostra proposta di patto di difesa. Pur riconoscendo i potenziali vantaggi strategici, hanno scelto di dare priorità ad altre partnership e restano cauti nell'impegnarsi in un accordo del genere con noi in questo momento."
+ AFG_political_events.87.a: "Ci vorrà tempo, ma raggiungeremo i nostri obiettivi da soli."
+
+ AFG_political_events.90.t: "[AFG.GetNameDefCap] sostiene i reazionari in Asia centrale."
+ AFG_political_events.90.desc: "Sono emerse notizie secondo cui [AFG.GetNameDef], sotto il governo di [AFG.GetLeader], sta promuovendo attività reazionarie nelle nostre repubbliche dell'Asia centrale. Si ritiene che agenti [AFG.GetAdjective] stiano fomentando disordini e incoraggiando sentimenti anti-[ROOT.GetAdjective] tra le popolazioni locali. Questo comportamento sovversivo è una sfida diretta alla nostra autorità nella regione e minaccia la stabilità dei nostri territori dell'Asia centrale. Dobbiamo contrastare questa interferenza straniera e mantenere il controllo sulle nostre repubbliche."
+ AFG_political_events.90.a: "Dobbiamo schierare forze di sicurezza aggiuntive per reprimere i disordini."
+ AFG_political_events_90_tt: "Sblocca le decisioni §Y[AFG_get_turkik_people_name_key]§! per rimuovere le cellule di resistenza negli stati dell'Asia centrale. §RSe non rimuoviamo le cellule di resistenza e siamo in guerra con [FROM.GetNameDef], gli stati si ribelleranno contro di noi!§!"
+
+ AFG_political_events.91.t: "Central-Asian Republics Revolt"
+ AFG_political_events.91.desc: "Con lo scoppio della guerra con [AFG.GetNameDef], la situazione nelle nostre repubbliche dell'Asia centrale ha raggiunto un punto critico. Ispirate dall'interferenza [AFG.GetAdjective] e incoraggiate dal conflitto in corso, diverse repubbliche si sono ribellate, dichiarando la loro indipendenza da [ROOT.GetNameDef]. Questa rivolta diffusa minaccia di destabilizzare l'intera regione e di mettere ancor più sotto pressione le nostre risorse militari. Dobbiamo agire rapidamente per sedare le sollevazioni e ristabilire l'ordine, o rischiamo di perdere il controllo sull'Asia centrale."
+ AFG_political_events.91.a: "Dobbiamo reprimere le rivolte e ristabilire la nostra autorità."
+
+ AFG_political_events.95.t: "[GER.GetAdjective] Troops Active in [FROM.GetNonIdeologyName] "
+ AFG_political_events.95.desc: "La recente guerra civile che ha travolto la martoriata nazione di [AFG.GetNonIdeologyName] ha suscitato allarme a [ROOT.Capital.GetCapitalVictoryPointName]. La situazione ha però assunto un carattere urgente, dato che fonti dalla regione indicano che truppe [GER.GetAdjective] stanno aiutando le forze di [AFG.GetLeader] a rovesciare il governo legittimo. Dobbiamo supporre che ciò indichi un'alleanza di [AFG.GetLeader] con [GER.GetNameDef], il che costituirebbe una grave minaccia per i nostri interessi nella zona. Per questo, membri delle forze armate hanno redatto piani da sottoporre alla nostra approvazione, che ci permetterebbero di sostenere in segreto il governo legittimo e impedire una presa di potere fascista nel paese."
+ AFG_political_events.95.a: "Questo è essenziale per la sicurezza regionale, approvato."
+ AFG_political_events.95.b: "[AFG.GetNonIdeologyName] non ci riguarda."
+
+ AFG_political_events.100.t: "Khorasan Buffer State"
+ AFG_political_events.100.desc: "Il governo di [FROM.GetNameDef] ha riconosciuto la necessità strategica di creare uno stato cuscinetto nell'Est di [PER.GetNonIdeologyName]. A tal fine, ha formalmente chiesto il trasferimento del controllo di diversi territori dell'Iran orientale per facilitare la creazione dello stato del Khorasan. Sostengono che questo nuovo stato cuscinetto servirà da forza stabilizzatrice nella regione. "
+ AFG_political_events.100.a: "Se porterà a una pace duratura, chi siamo noi per obiettare?"
+ AFG_political_events.100.b: "Non faremo nulla del genere."
+
+ AFG_political_events.101.t: "[FROM.GetNameDefCap] accetta di istituire uno Stato cuscinetto"
+ AFG_political_events.101.desc: "Il governo di [FROM.GetNameDef] ha accettato di trasferire il controllo dei territori designati nell'Est di [PER.GetNonIdeologyName]. Questo trasferimento ci permetterà di istituire come previsto lo stato cuscinetto del Khorasan. "
+ AFG_political_events.101.a: "Il nostro fianco occidentale è finalmente al sicuro."
+
+ AFG_political_events.102.t: "[FROM.GetNameDefCap] rifiuta la proposta di Stato cuscinetto"
+ AFG_political_events.102.desc: "Il governo di [FROM.GetNameDef] ha purtroppo respinto la nostra proposta di trasferire il controllo dei territori richiesti nell'Est di [PER.GetNonIdeologyName]. Hanno espresso preoccupazione per le implicazioni di un simile trasferimento e per il possibile impatto sulla stabilità regionale."
+ AFG_political_events.102.a: "Perseguiremo i nostri obiettivi con altri mezzi."
+
+ AFG_political_events.110.t: "[FROM.GetNameDefCap] Requests Territory"
+ AFG_political_events_110_desc_balochistan: "Il governo di [FROM.GetNameDef] ha richiesto i territori del Belucistan. Sostengono che queste terre dovrebbero appartenere di diritto a loro e affermano che gli attuali confini dividono ingiustamente il loro popolo e il loro territorio."
+ AFG_political_events_110_desc_durand: "Il governo di [FROM.GetNameDef] ha richiesto una serie di nostri territori lungo il confine. Sostengono che queste terre dovrebbero appartenere di diritto a loro e affermano che gli attuali confini dividono ingiustamente il loro popolo e il loro territorio."
+ AFG_political_events.110.a: "Se questo li terrà lontani da noi."
+ AFG_political_events.110.b: "Non cederemo di un millimetro."
+
+ AFG_political_events.111.t: "[FROM.GetNameDefCap] accetta di cedere territorio"
+ AFG_political_events.111.desc: "[FROM.GetNameDefCap] ha accettato di trasferirci gli stati che abbiamo richiesto. Dopo decenni di controversie, possiamo finalmente riaccogliere il nostro popolo, perduto da tempo, nel nostro seno."
+ AFG_political_events.111.a: "Excellent!"
+
+ AFG_political_events.112.t: "[FROM.GetNameDefCap] rifiuta di cedere territorio"
+ AFG_political_events.112.desc: "[FROM.GetNameDefCap] ha rifiutato di trasferirci gli stati che abbiamo richiesto. Sembra che dovremo trovare altri mezzi per riconquistare in futuro il nostro legittimo territorio."
+ AFG_political_events.112.a: "Valeva la pena tentare."
+ AFG_political_events.112.b: "Allora lo prenderemo con la forza."
+
+ AFG_political_events.120.t: "[FROM.GetNameDefCap] Requests Support"
+ AFG_political_events.120.desc: "I rappresentanti del movimento comunista in [AFG.GetNonIdeologyName] ci hanno contattato per chiedere sostegno alla loro rivoluzione nascente. Sebbene sia discutibile che la nazione martoriata sia in grado di sostenere un'economia socialista, non possiamo ignorare l'importanza di spingere le frontiere del socialismo più in profondità nell'Asia centrale e oltre."
+ AFG_political_events.120.a: "Questo è in linea con i nostri obiettivi strategici nella regione."
+ AFG_political_events.120.b: "Il sangue [SOU.GetAdjective] non sarà mai versato in [FROM.GetNonIdeologyName]!"
+
+ AFG_political_events.121.t: "[FROM.GetNameDefCap] accetta di venire in nostro aiuto"
+ AFG_political_events.121.desc: "In segno del loro impegno verso gli ideali di solidarietà internazionale, [FROM.GetNameDefCap] ha accettato di aiutarci nella nostra lotta. Ci informano che volontari pienamente equipaggiati delle loro forze armate saranno presto in viaggio verso di noi."
+ AFG_political_events.121.a: "Thank you comrades!"
+
+ AFG_political_events.122.t: "[FROM.GetNameDefCap] Withholds Support"
+ AFG_political_events.122.desc: "[FROM.GetNameDefCap] ha respinto la nostra richiesta di aiuto. Sostengono che la nostra rivoluzione è prematura e destinata al fallimento. È probabile che il nostro popolo nutra profondi risentimenti verso [FROM.GetNameDef] per il futuro prevedibile."
+ AFG_political_events.122.a: "Un tradimento degli ideali socialisti."
+
+ AFG_political_events.130.t: "[FROM.GetNameDefCap] Requests Territory"
+ AFG_political_events.130.desc: "Il governo di [FROM.GetNonIdeologyName] ci ha consultati su una proposta per rafforzare la propria nazione formando una confederazione con parte del nostro territorio lungo il confine [ROOT.GetAdjective]. Ciò comporterebbe una modifica dei nostri confini, ma potrebbe contribuire a creare un alleato forte nella regione."
+ AFG_political_events.130.a: "Sosteniamo questa iniziativa."
+ AFG_political_events.130.b: "Sono pazzi anche solo a consultarci su questo."
+
+ AFG_political_events.131.t: "[FROM.GetName] Agrees to Confederation"
+ AFG_political_events.131.desc: "Il governo [FROM.GetAdjective] ha accettato la nostra proposta di confederazione. Possiamo ora avviare il processo di integrazione del nostro nuovo territorio nel nostro sistema politico ed economico. Ciò dovrebbe fungere da deterrente per qualsiasi avversario regionale nel prossimo futuro."
+ AFG_political_events.131.a: "Excellent!"
+
+ AFG_political_events.132.t: "[FROM.GetName] Rejects Confederation"
+ AFG_political_events.132.desc: "Il governo [FROM.GetAdjective] ha respinto la nostra proposta di formare una confederazione. È un grave fallimento della nostra politica estera e ha suscitato allarme su come sarà in futuro il nostro rapporto a lungo termine con [FROM.GetNameDef]."
+ AFG_political_events.132.a: "A missed opportunity."
+
+ AFG_political_events.140.t: "Election Results"
+ AFG_political_events.140.desc: "Queste elezioni sono state piuttosto caotiche, data l'assenza di esperienza precedente della nazione con eventi del genere. Tuttavia, alcuni candidati con programmi ampi sono emersi come favoriti. Ma con la chiusura dei seggi sembra che l'elettorato sia stato influenzato da:"
+ AFG_political_events.140.a: "Il fascino giovanile di Mohammad Daoud Khan."
+ AFG_political_events.140.b: "Il sempre coerente Sardar Shah Mahmud Khan."
+ AFG_political_events.140.c: "Il fermamente tradizionalista Muhammad Ibrahim Khan."
+
+ AFG_political_events.150.t: "[FROM.GetNameDefCap] chiede un trattato di difesa"
+ AFG_political_events.150.desc: "Il governo di [FROM.GetNonIdeologyName] si è rivolto a noi con una proposta per rafforzare entrambe le nazioni integrando in misura limitata le nostre economie militari. Ciò significherebbe che dovremmo aiutarci a vicenda in caso di guerra, ma forse è un prezzo accettabile per una cooperazione più stretta?"
+ AFG_political_events.150.a: "Ci rafforzerà soltanto"
+ AFG_political_events.150.b: "Sono pazzi anche solo a rivolgersi a noi su questo"
+
+ AFG_political_events.151.t: "[FROM.GetName] accetta di estendere il trattato"
+ AFG_political_events.151.desc: "Il governo [FROM.GetAdjective] ha accettato la nostra proposta di difesa. Possiamo ora avviare il processo di integrazione dei nostri complessi militari. Ciò dovrebbe fungere da deterrente per qualsiasi avversario regionale nel prossimo futuro."
+ AFG_political_events.151.a: "Excellent!"
+
+ AFG_political_events.152.t: "[FROM.GetName] Rejects the Treaty"
+ AFG_political_events.152.desc: "Il governo [FROM.GetAdjective] ha respinto la nostra proposta di coordinare le nostre industrie della difesa, e così i nostri sogni di amicizia con [FROM.GetLeader] giungono a una brusca fine."
+ AFG_political_events.152.a: "A missed opportunity."
+
+ AFG_political_events.153.t: "Il $AFG_faqir_of_ipi$ di [AFG.GetNonIdeologyName] chiede aiuto"
+ AFG_political_events.153.desc: "In un messaggio riservato, $AFG_faqir_of_ipi$, un capo tribale tradizionalista in [FROM.GetNonIdeologyName], ha contattato il nostro governo chiedendo sostegno per la sua ascesa al trono. Promette che, con il nostro appoggio, instaurerà una nazione forte allineata ai nostri interessi."
+ AFG_political_events.153.a: "Potremmo avere bisogno di più alleati nella regione."
+ AFG_political_events.153.b: "Perché intromettersi in terre così lontane?"
+ AFG_political_events_153_tt: "§Y[JAP.GetNonIdeologyName] ci fornirà armi e invierà volontari per aiutarci quando inizierà la guerra civile.§!"
+
+ AFG_political_events.154.t: "[FROM.GetNameDefCap] Rejects Plan"
+ AFG_political_events.154.desc: "Il governo [FROM.GetAdjective] ha risposto alla nostra richiesta e rifiuta con rammarico di fornire sostegno all'ascesa di $AFG_faqir_of_ipi$ al trono. Citando preoccupazioni su possibili coinvolgimenti e sul clima geopolitico attuale, [FROM.GetAdjective] ha deciso di concentrarsi su altre priorità strategiche."
+ AFG_political_events.154.a: "Come osano tradirci!"
+
+ AFG_political_events.155.t: "[FROM.GetNameDefCap] accetta di sostenerci"
+ AFG_political_events.155.desc: "In risposta alla nostra richiesta, il governo di [FROM.GetName] ha accettato di sostenere l'ascesa di $AFG_faqir_of_ipi$ al trono di [ROOT.GetNonIdeologyName]. Questo sostegno comprenderà aiuti militari ed equipaggiamento per garantire il successo della nostra impresa."
+ AFG_political_events.155.a: "Il futuro di [AFG.GetNonIdeologyName] appartiene a noi!"
+
+ AFG_political_events.156.t: "[JAP.GetAdjective] Support Arrives"
+ AFG_political_events.156.desc: "Come concordato, l'equipaggiamento [FROM.GetAdjective] è stato messo a nostra disposizione dall'inizio della guerra civile. I loro agenti a [ROOT.Capital.GetCapitalVictoryPointName] ci hanno anche assicurato che truppe [FROM.GetAdjective] in incognito arriveranno presto nel paese per aiutarci nella lotta."
+ AFG_political_events.156.a: "Excellent!"
+
+ AFG_political_events.157.t: "[GER.GetAdjective] Support Arrives"
+ AFG_political_events.157.desc: "Come concordato, l'equipaggiamento [FROM.GetAdjective] è stato messo a nostra disposizione dall'inizio della guerra civile. I loro agenti a [ROOT.Capital.GetCapitalVictoryPointName] ci hanno anche assicurato che truppe [FROM.GetAdjective] in incognito arriveranno presto nel paese per aiutarci nella lotta."
+ AFG_political_events.157.a: "Excellent!"
+
+ AFG_political_events.158.t: "Il $AFG_faqir_of_ipi$ di [AFG.GetNonIdeologyName] chiede aiuto"
+ AFG_political_events.158.desc: "In un messaggio riservato, $AFG_faqir_of_ipi$, un capo tribale tradizionalista in [FROM.GetNonIdeologyName], ha contattato il nostro governo chiedendo sostegno per la sua ascesa al trono. Promette che, con il nostro appoggio, instaurerà una nazione forte allineata ai nostri interessi."
+ AFG_political_events.158.a: "Potremmo avere bisogno di più alleati nella regione."
+ AFG_political_events.158.b: "Perché intromettersi in terre così lontane?"
+
+ AFG_political_events.159.t: "[FROM.GetNameDefCap] Rejects Plan"
+ AFG_political_events.159.desc: "Il governo [FROM.GetAdjective] ha risposto alla nostra richiesta e rifiuta con rammarico di fornire sostegno all'ascesa di $AFG_faqir_of_ipi$ al trono. Citando preoccupazioni su possibili coinvolgimenti e sul clima geopolitico attuale, [FROM.GetAdjective] ha deciso di concentrarsi su altre priorità strategiche."
+ AFG_political_events.159.a: "Come osano tradirci!"
+
+ AFG_political_events.160.t: "[FROM.GetNameDefCap] accetta di sostenerci"
+ AFG_political_events.160.desc: "In risposta alla nostra richiesta, il governo di [FROM.GetName] ha accettato di sostenere l'ascesa di $AFG_faqir_of_ipi$ al trono di [ROOT.GetNonIdeologyName]. Questo sostegno comprenderà aiuti militari ed equipaggiamento per garantire il successo della nostra impresa."
+ AFG_political_events.160.a: "Il futuro di [AFG.GetNonIdeologyName] appartiene a noi!"
+
+ AFG_political_events.170.t: "Incoronazione del principe moghul"
+ AFG_political_events.170.desc: "Mirza Khurshid Jah Bahadur è arrivato nella nostra nazione solo pochi giorni fa, e si sta svolgendo una grande cerimonia in cui vengono riconosciute le sue pretese agli imperi Moghul e timuride, mentre viene incoronato nuovo emiro d'Afghanistan. A tempo debito, forse potremo reclamare la gloria di quegli imperi di un tempo."
+ AFG_political_events.170.a: "Lunga vita al nuovo emiro!"
+
+ AFG_political_events.171.t: "Incoronazione dell'emiro di Bukhara"
+ AFG_political_events.171.desc: "Sayyid Mir Muhammad Alim Khan si trova a Kabul da quando è stato esiliato da Bukhara dai sovietici. Con la sua incoronazione a nuovo emiro d'Afghanistan, forse potremo usare le sue pretese per riconquistare l'Asia centrale dalla minaccia [SOV.GetAdjective]."
+ AFG_political_events.171.a: "Lunga vita al nuovo emiro!"
+
+ AFG_political_events.172.t: "[FROM.GetNameDefCap] occupies Waziristan!"
+ AFG_political_events.172.desc: "\nAll'inizio di questa settimana, forze appartenenti a [FROM.GetNameDef] sono entrate e hanno occupato il nostro territorio del Waziristan, dichiarando di essere in missione per proteggere la regione da una possibile occupazione da parte dei loro nemici. Si tratta chiaramente di un atto di guerra, ma è uno a cui potremmo scegliere di non rispondere, dato che probabilmente non cercano lo scontro con noi, ma piuttosto mirano a riunificare il popolo pashtun disperso."
+ AFG_political_events.172.a: "Non vale la pena combattere per questo"
+ AFG_political_events.172.b: "Chi credono di essere?"
+
+
+
+ #RAJ
+ #India wants to invade Bhutan
+ GOE_RAJ.1.t: "[FROM.GetName] chiede il permesso di invadere [BHU.GetName]"
+ GOE_RAJ.1.desc: "Il nostro soggetto [FROM.GetNameDef] ha colto l'occasione per estendere la nostra influenza nel subcontinente indiano, soggiogando il regno eremitico [BHU.GetAdjective]. Ciò potrebbe aprire una porta verso l'Asia interna vera e propria."
+ GOE_RAJ.1.a: "A great idea"
+ GOE_RAJ.1.b: "Sarebbe troppo aggressivo"
+
+ GOE_RAJ.2.t: "[FROM.GetName] Approves"
+ GOE_RAJ.2.desc: "[FROM.GetName] ha approvato la nostra richiesta di espansione territoriale. Dovrebbe incontrare poca resistenza sulla nostra strada."
+ GOE_RAJ.2.a: "Great"
+
+ GOE_RAJ.3.t: "[FROM.GetName] Rejects"
+ GOE_RAJ.3.desc: "[FROM.GetName] ha respinto le nostre richieste di espansione territoriale, sostenendo che non è nell'interesse della Corona destabilizzare il subcontinente in questo momento."
+ GOE_RAJ.3.a: "A shame"
+
+ #India demands Bhutan protectorate
+ GOE_RAJ.4.t: "[FROM.GetName] Demands Subjugation"
+ GOE_RAJ.4.desc: "Poiché la situazione della sicurezza sul continente si sta rapidamente deteriorando, [FROM.GetNameDef] ha chiesto che il nostro regno sia integrato saldamente nella sua sfera d'influenza.\nIl governo [FROM.GetAdjective] ha sottolineato che conserveremmo una certa indipendenza, ma che non può più accettare potenziali rischi per la sicurezza dello stato."
+ GOE_RAJ.4.a: "Unacceptable terms"
+ GOE_RAJ.4.b: "Dobbiamo cedere"
+
+ GOE_RAJ.5.t: "[FROM.GetName] Refuses"
+ GOE_RAJ.5.desc: "[FROM.GetName] has refused out demands, stressing that it is an independent Kingdom with their own rules and concerns."
+ GOE_RAJ.5.a: "Unacceptable"
+ 
+ GOE_RAJ.6.t: "[FROM.GetName] Folds"
+ GOE_RAJ.6.desc: "[FROM.GetName] ha accettato le nostre richieste, trasformando di fatto il proprio paese in uno stato vassallo."
+ GOE_RAJ.6.a: "Great!"
+
+ GOE_RAJ.7.t: "Subhas Chandra Bose propone di rovesciare il governo [GetRajAdjective]."
+ GOE_RAJ.7.desc: "Nel suo sforzo per ottenere l'indipendenza per [GetRajName], il leader nazionalista Chandra Bose ci ha avvicinati con una proposta per destabilizzare il continente [GetRajAdjective]. Se accettassimo, saremmo chiamati ad aiutare a rovesciare l'occupazione imperiale di [GetRajAdjective] quando sarà il momento."
+ GOE_RAJ.7.a: "Lo sosterremo."
+ GOE_RAJ.7.a_tt: "§YSaremo chiamati a dichiarare guerra a [RAJ.GetName] quando Chandra Bose lancerà la sua rivoluzione§!"
+ GOE_RAJ.7.b: "Abbiamo altri piani"
+
+ GOE_RAJ.8.t: "[FROM.GetName] accetta di aiutarci"
+ GOE_RAJ.8.desc: "[FROM.GetName] ha segnalato che ci sosterrà nella nostra lotta per l'indipendenza."
+ GOE_RAJ.8.a: "Un passo più vicino all'indipendenza"
+ 
+ GOE_RAJ.9.t: "[FROM.GetName] rifiuta di aiutarci"
+ GOE_RAJ.9.desc: "[FROM.GetName] ha dichiarato di avere piani che verrebbero compromessi se si coinvolgesse in una guerra contro gli [ENG.GetAdjective], e pertanto si asterrà dal sostenerci."
+ GOE_RAJ.9.a: "Comunque non ci serve aiuto" 
+ 
+ GOE_RAJ.10.t: "[FROM.GetName] chiama [JAP.GetName] a onorare il suo giuramento."
+ GOE_RAJ.10.desc: "Subhas Chandra Bose ha lanciato la sua rivoluzione. È arrivato un telegramma che dice che, se intendiamo onorare la nostra promessa, il momento è adesso. \nQuesto ha la possibilità di eliminare completamente un avversario importante nella sfera asiatica."
+ GOE_RAJ.10.a: "We fight"
+ GOE_RAJ.10.b: "Dobbiamo infrangere il nostro giuramento"
+ 
+ GOE_RAJ.11.t: "[FROM.GetName] Honors Their Pledge"
+ GOE_RAJ.11.desc: "[FROM.GetName] si sta mobilitando completamente e si dice pronto ad aiutarci nella nostra lotta"
+ GOE_RAJ.11.a: "Blood and Freedom!"
+ 
+ GOE_RAJ.12.t: "[FROM.GetName] Breaks Their Pledge"
+ GOE_RAJ.12.desc: "Nessun soldato [FROM.GetAdjective] è pronto ad aiutarci. L'aiuto promesso è introvabile e Tokyo tace. Possiamo solo supporre di essere soli."
+ GOE_RAJ.12.a: "Oath-breakers!"
+  
+ GOE_RAJ.13.t: "Consegnare le isole Andaman a [GetRajName]?"
+ GOE_RAJ.13.desc: "Il governo Azad Hind potrebbe avere bisogno di una capitale dedicata a scopi amministrativi, lontana dal fronte, finché la vittoria non sarà consolidata.\nLe isole Andamane, appena conquistate, potrebbero essere perfette per questo." 
+ GOE_RAJ.13.a: "Hand them over"
+ GOE_RAJ.13.b: "In realtà ne abbiamo bisogno"
+ 
+ GOE_RAJ.14.t: "[JAP.GetName] consegna le Andaman"
+ GOE_RAJ.14.desc: "Il [JAP.GetAdjective] ha invaso con successo le isole Andamane. Hanno deciso di trasferirne il controllo a noi, affinché possiamo istituirvi un governo adeguato." 
+ GOE_RAJ.14.a: "Great"
+ GOE_RAJ.14.tt: "Possiamo trasferire la nostra capitale alle Andamane completando il focus §Y$RAJ_shaheed_and_swara$j§!."
+ 
+ GOE_RAJ.15.t: "[RAJ.GetNameDefCap] retains control over [992.GetName]"
+ GOE_RAJ.15.desc: "[RAJ.GetNameDefCap] ci ha informati che intende mantenere sotto il proprio controllo il porto di Aden, nonostante i precedenti piani di cederne il controllo alla Corona.\nCome c'era da aspettarsi, ciò ha suscitato un certo trambusto in parlamento, in particolare da parte di Winston Churchill, ma al momento non sono previste sanzioni disciplinari."
+ GOE_RAJ.15.a: "Cosa stanno pianificando?"
+ 
+ GOE_RAJ.16.t: "[FROM.GetNameDefCap] hands over [992.GetName]" 
+ GOE_RAJ.16.desc: "Come previsto dal Government of India Act del 1935, l'amministrazione [GetRajAdjective] ci ha trasferito le responsabilità amministrative di [992.GetName]."
+ GOE_RAJ.16.a: "Less administrative overhead."
+ 
+ GOE_RAJ.17.t: "[RAJ.GetName] moves against [TIB.GetName]"
+ GOE_RAJ.17.desc: "In una mossa aggressiva [RAJ.GetName] si è posizionata al confine con [TIB.GetName], dichiarando l'intenzione di estendere la propria zona di sicurezza per proteggere il suo cuore nazionale. Ciò va categoricamente contro i nostri interessi nella regione."
+ GOE_RAJ.17.a: "Offer [TIB.GetName] guarantees"
+ GOE_RAJ.17.b: "Non possiamo permetterci di aprire un altro fronte."
+ 
+ GOE_RAJ.18.t: "[RAJ.GetLeader] chiede la restituzione dei possedimenti coloniali"
+ GOE_RAJ.18.desc: "Mentre [RAJ.GetNameDefCap] si libera dal giogo del suo passato, il suo [RAJ.GetLeader] è diventato abbastanza audace da chiedere la restituzione dei nostri possedimenti coloniali nella zona. Unire il subcontinente in un unico stato forte sembra della massima importanza per il nuovo paese."
+ GOE_RAJ.18.a: "Dovranno prenderli con la forza"
+ GOE_RAJ.18.b: "Non possiamo permetterci una guerra così lontana da casa"
+ 
+ GOE_RAJ.19.t: "[FROM.GetName] rifiuta di consegnare le colonie"
+ GOE_RAJ.19.desc: "Il governo [FROM.GetAdjective] si è ostinatamente rifiutato di consegnare la legittima terra [GetRajAdjective], nonostante i ripetuti avvertimenti che lo status quo è inaccettabile"
+ GOE_RAJ.19.a: "Allora dovremo prenderla con la forza"
+ 
+ GOE_RAJ.20.t: "[FROM.GetName] hands over colonies"
+ GOE_RAJ.20.desc: "[FROM.GetName] ha accettato le nostre richieste di malavoglia. Tengono però a chiarire che questo tipo di politica dal pugno di ferro non potrà reggere a lungo, ed è resa accettabile solo come piccola ricompensa."
+ GOE_RAJ.20.a: "Justice made right"
+ 
+ GOE_RAJ.21.t: "La catena che si è spezzata"
+ GOE_RAJ.21.desc: "Il vecchio governo, sotto il giogo dell'Inghilterra imperialista, si è arreso e il suo governo è fuggito dal paese. Mentre consolidiamo il controllo del subcontinente dobbiamo decidere come trattare i nostri vecchi padroni"
+ GOE_RAJ.21.a: "Offer them peace"
+ GOE_RAJ.21.b: "Non ci potrà essere pace per gli imperialisti"
+ 
+ GOE_RAJ.22.t: "Il Raj britannico è caduto"
+ GOE_RAJ.22.desc: "Un telegramma concitato di Lord Linlithgow ci informa che i ribelli guidati da [RAJ.GetLeader] hanno preso il controllo del paese.\nLinlithgow è in arrivo nel paese con un'offerta di pace bianca da parte di [RAJ.GetLeader], a condizione che rinunciamo a ogni pretesa sull'India."
+ GOE_RAJ.22.a: "No compromise"
+ GOE_RAJ.22.b: "L'Oriente è caduto"
+ 
+ GOE_RAJ.23.t: "[ENG.GetName] rejects peace offer"
+ GOE_RAJ.23.desc: "[ENG.GetName] ha respinto la nostra offerta di pace. Gli [ENG.GetAdjective] intendono proseguire questa guerra finché non avranno riconquistato il loro gioiello."
+ GOE_RAJ.23.a: "So be it."
+
+ GOE_RAJ.24.t: "[ENG.GetName] accepts peace offer"
+ GOE_RAJ.24.desc: "[ENG.GetName] ha accettato di malavoglia la nostra offerta di pace. [GetRajName] è libera di forgiare il proprio destino"
+ GOE_RAJ.24.a: "Blood was given"
+ 
+ GOE_RAJ.25.t: "[RAJ.GetName] White Peace with [ENG.GetName]"
+ GOE_RAJ.25.desc: "The [RAJ.GetAdjective] has signed a peace with their former overlords, at last gaining full independent from imperial rule. We now have the option of doing the same, walking away with a big morale victory in the process."
+ GOE_RAJ.25.a: "Sign the Peace"
+ GOE_RAJ.25.b: "Non abbiamo ancora finito"
+
+ GOE_RAJ.26.t: "Subhas Chandra Bose liberato di prigione"
+ GOE_RAJ.26.desc: "Abbiamo liberato con successo il nostro leader dalla prigione. Un grande vantaggio che darà struttura alla nostra causa."
+ GOE_RAJ.26.a: "Great!"
+
+ GOE_RAJ.27.t: "[RAJ.GetNameDefCap] chiede una pace bianca"
+ GOE_RAJ.27.desc: "Having broken free form the chains of their oppressors, [RAJ.GetNameDefCap] no longer wishes for our countries to engage in a fruitless war." 
+ GOE_RAJ.27.a: "No, la guerra deve continuare"
+ GOE_RAJ.27.b: "Sembra un accordo"
+
+ GOE_RAJ.28.t: "[FROM.GetName] rifiuta una pace bianca"
+ GOE_RAJ.28.desc: "[FROM.GetName] ha respinto il nostro tentativo di uscire dal conflitto. Sarà la nostra rovina, o la loro?" 
+ GOE_RAJ.28.a: "Ominous"
+
+ GOE_RAJ.29.t: "New Viceroy for [RAJ.GetName]"
+ GOE_RAJ.29.desc: "Con la fine del mandato di Freeman-Freeman Thomas come Viceré per l'India, dobbiamo decidere se sostituirlo con un candidato adatto o se prolungare il mandato del Marchese di Willingdon."
+ GOE_RAJ.29.a: "Victor Hope sostituirà il conte"
+ GOE_RAJ.29.b: "Keep Freeman-Freeman"
+
+ GOE_RAJ.30.t: "L'amministrazione del Raj britannico cade"
+ GOE_RAJ.30.desc: "Dopo secoli di dominio, l'amministrazione [ENG.GetAdjective] sta finalmente lasciando l'India. I funzionari fanno le valigie, gli amministratori coloniali redigono i rapporti finali e l'Union Jack viene ammainato dagli edifici governativi. Tuttavia la transizione è tutt'altro che fluida: questioni di confini e controllo militare restano irrisolte, causando qualche ritardo nell'indipendenza definitiva."
+ GOE_RAJ.30.a: "Finalmente saremo liberi."
+ GOE_RAJ.30.b: "Nah, we like it here"
+ GOE_RAJ.30_we_are_leaving_tt: "§Y[RAJ.GetName]§! will temporarily remain under our control while we let them sort their administration out. However they will eventually break free."
+
+ GOE_RAJ.31.t: "Price chaos in [RAJ.GetName]"
+ GOE_RAJ.31.desc: "Mentre [RAJ.GetName] cerca di riprendersi dalla Grande Depressione, il suo controllo dei prezzi sembra aver destabilizzato il paese. Legare la rupia alla sterlina rischia di gettare entrambi i nostri paesi nel caos economico.\nUn consorzio di privati ci ha proposto di dividere il Raj in due parti, alleggerendo il peso finanziario dello stato. Una parte sotto controllo privato, l'altra ancora sotto il controllo della Corona.\nNon fare nulla potrebbe portare a un esito ancora peggiore."
+ GOE_RAJ.31.a: "We must"
+ GOE_RAJ.31.a_tt: "Si formerà la Compagnia delle Indie Orientali, che prenderà il controllo di parti dell'India"
+ GOE_RAJ.31.b: "Never"
+
+ GOE_RAJ.32.t: "La questione di Aden"
+ GOE_RAJ.32.desc: "Come previsto dal governo [ENG.GetAdjective], dobbiamo cedere a loro la Provincia di Aden, ma potremmo probabilmente insistere per mantenerla, se lo desideriamo."
+ GOE_RAJ.32.a: "Hand it over"
+ GOE_RAJ.32.b: "Keep it"
+ GOE_RAJ.32.b_tt: "Manterremo il controllo sulla §YProvincia di Aden§!, permettendoci di completare il focus §YPorto Commerciale§!"
+
+ GOE_RAJ.33.t: "Insurrezione nel nord-ovest dell'India!"
+ GOE_RAJ.33.desc: "Un gruppo che si proclama legittimo erede di un impero da tempo scomparso ha dichiarato guerra per l'indipendenza nel lontano Nord-Ovest, radunando sotto la propria bandiera le fazioni scontente. Mentre gran parte dell'India resta sotto controllo, questa ribellione minaccia la stabilità. Sarà una nota a piè di pagina della storia o il ritorno di un impero?"
+ GOE_RAJ.33.a: "Non lo tollereremo"
+ GOE_RAJ.33.b_tt: "Perdere il controllo di Gujarat e Delhi costringerà a una pace bianca"
+ GOE_RAJ.33.b: "Abbiamo altre preoccupazioni"
+ GOE_RAJ.33.c: "To victory!"
+ GOE_RAJ_33_c_tt: "§RDobbiamo sopravvivere per 255 giorni prima che venga offerto un cessate il fuoco. Se al momento del cessate il fuoco occupiamo tutti gli stati dell'India occidentale, orientale, centrale, meridionale o settentrionale, otterremo maggiori concessioni territoriali!§!"
+
+ GOE_RAJ.34.t: "[UK_INDIA.GetName] Administration Collapses"
+ GOE_RAJ.34.desc: "Disastro nel [UK_INDIA.GetName]! L'amministrazione locale è crollata a causa della lunga guerra in occidente. Per mantenere il controllo del paese, hanno offerto un compromesso territoriale ai ribelli. Non riconosciamo questi ribelli, ma per ora la guerra è persa."
+ GOE_RAJ.34.a: "Disaster!"
+
+ GOE_RAJ.35.t: "[ENG.GetName] lets us go"
+ GOE_RAJ.35.desc: "Senza sparare un colpo, il Raj non esiste più. Abbiamo consolidato il controllo sull'India, e il Governo di Sua Maestà, stanco dei gravami dell'impero, ha scelto di non intervenire."
+ GOE_RAJ.35.a: "That was unexpected"
+
+ GOE_RAJ.37.t: "Un avvertimento da Whitehall"
+ GOE_RAJ.37.desc: "Le nostre ultime politiche di occupazione hanno portato, come previsto, a un'impennata dell'attività di resistenza. Ciò sembra aver attirato l'attenzione del Governo di Sua Maestà. È arrivata una lettera dal tono severo, che rende ben chiaro che Londra disapprova il nostro approccio sconsiderato al governo. Il messaggio è pieno di parole scelte con cura che riescono comunque a trasudare minaccia. Senza mezzi termini, ci viene consigliato di riconsiderare la nostra posizione, per evitare di ritrovarci costretti ad assistere al ripristino dell'ordine in un modo che potremmo non gradire."
+ GOE_RAJ.37.a: "Dobbiamo bluffare?"
+
+ GOE_RAJ.38.t: "L'Impero contrattacca"
+ GOE_RAJ.38.desc: "Sembra che il governo [ENG.GetAdjective] abbia avuto più che abbastanza del nostro approccio al governo locale. Le forze britanniche sono arrivate in forze con la scusa di operazioni di stabilizzazione.. Le reti della resistenza sono state sradicate, gli elementi problematici pacificati e la nostra influenza è stata accantonata con cura.\nIl Regno Unito insiste che si tratta di una situazione temporanea, un intervento necessario per proteggere l'integrità della regione. Il messaggio però è chiaro: sono loro a comandare qui e, se vogliamo governare, dobbiamo farlo alle loro condizioni."
+ GOE_RAJ.38.a: "Per ora ci comporteremo bene."
+
+ GOE_RAJ.39.t: "Negoziati con i sindacati"
+ GOE_RAJ.39.desc: "In una cantina poco illuminata, i leader sindacali hanno accettato di incontrarci, lontano dagli occhi indiscreti del governo. Esercitano influenza sugli agricoltori, sugli operai delle fabbriche e sui pescivendoli, sull'uomo comune. Sarebbero disposti a sostenerci nei nostri sforzi per rovesciare il governo attuale, ma chiedono alcune concessioni in cambio.."
+ GOE_RAJ.39.a: "Guarantee Worker Safety"
+ GOE_RAJ.39.a_tt: "Quando prenderemo il potere saremo obbligati ad aumentare la sicurezza dei lavoratori entro §Y6 mesi§!. Non farlo scontenterà i sindacati. La maggiore sicurezza dei lavoratori produce: "
+ GOE_RAJ.39.b: "Guarantee minimum wage"
+ GOE_RAJ.39.b_tt:  "Quando prenderemo il potere saremo obbligati a garantire un salario minimo entro §Y6 mesi§!. Non farlo scontenterà i sindacati. Il salario minimo garantito produce: "
+ GOE_RAJ.39.c: "End the meeting" 
+ GOE_RAJ.39.c_tt: "Potremo incontrarli di nuovo fino a completare §Y$RAJ_royal_indian_navy_mutiny$§!"
+
+ GOE_RAJ.40.t: "Scontro di frontiera a nord di Delhi"
+ GOE_RAJ.40.desc: "Le truppe indiane hanno varcato i territori contesi vicino a [986.GetName]. Scontri scoppiano sulle colline e sulle pianure appena a nord di Delhi. Rivendicano la terra per diritto storico della rivoluzione. In un discorso radiofonico, il Premier ha definito il Pakistan un relitto della divisione coloniale. Le tensioni crescono e uno scontro sembra imminente."
+ GOE_RAJ.40.a: "How dare they?"
+
+ GOE_RAJ.41.t: "[RAJ.GetName] seizes [986.GetName]"
+ GOE_RAJ.41.desc: "Le truppe indiane hanno preso le terre di confine. Le forze pakistane si sono ritirate dopo duri combattimenti e ora le bandiere comuniste sventolano sulla regione. Le trasmissioni indiane la definiscono un trionfo del popolo."
+ GOE_RAJ.41.a: "La rivoluzione va avanti."
+ GOE_RAJ.41.b: "A bitter loss"
+
+ GOE_RAJ.42.t: "Border Clash in [431.GetName]"
+ GOE_RAJ.42.desc: "Le truppe indiane hanno varcato i territori contesi vicino a [431.GetName]. Scontri scoppiano sulle pianure appena a nord di Calcutta. Rivendicano la terra per diritto storico della rivoluzione. In un discorso radiofonico, il Premier ha definito il Pakistan un relitto della divisione coloniale. Le tensioni crescono e uno scontro sembra imminente."
+ GOE_RAJ.42.a: "How dare they?"
+
+ GOE_RAJ.43.t: "[RAJ.GetName] seizes [431.GetName]"
+ GOE_RAJ.43.desc: "Le truppe indiane hanno preso Calcutta. Le forze pakistane si sono ritirate dopo duri combattimenti e ora le bandiere comuniste sventolano sulla regione. Le trasmissioni indiane la definiscono un trionfo del popolo."
+ GOE_RAJ.43.a: "La rivoluzione va avanti."
+ GOE_RAJ.43.b: "A bitter loss"
+
+ GOE_RAJ.44.t: "Border Clash in [433.GetName]"
+ GOE_RAJ.44.desc: "Le truppe indiane hanno varcato i territori contesi vicino a [433.GetName]. Le truppe indiane hanno conquistato il Taj Mahal. Rivendicano la terra per diritto storico della rivoluzione. In un discorso radiofonico, il Premier ha definito il Pakistan un relitto della divisione coloniale. Le tensioni crescono e uno scontro sembra imminente."
+ GOE_RAJ.44.a: "How dare they?"
+
+ GOE_RAJ.45.t: "[RAJ.GetName] seizes [433.GetName]"
+ GOE_RAJ.45.desc: "Le truppe indiane hanno preso [433.GetName]. Le forze pakistane si sono ritirate dopo duri combattimenti e ora le bandiere comuniste sventolano sulla regione. Le trasmissioni indiane la definiscono un trionfo del popolo."
+ GOE_RAJ.45.a: "La rivoluzione va avanti."
+ GOE_RAJ.45.b: "A bitter loss"
+
+ GOE_RAJ.46.t: "The Peoples Uprising"
+ GOE_RAJ.46.desc: "Il malcontento è esploso nelle campagne, dove agitatori comunisti, a lungo attivi nell'ombra, hanno chiamato il popolo alle armi. I villaggi si sono rivoltati contro i loro proprietari terrieri e sui municipi sventolano bandiere con falce e martello.\n\nLa rivolta porta l'impronta di [FROM.GetName], che ne usa slogan e armi.\n\n Ha inizio una nuova guerra per il cuore e l'anima della nostra nazione."
+ GOE_RAJ.46.a: "Cacciate i rossi!"
+ GOE_RAJ.46.b: "Non riusciamo a sostenere la pressione"
+ GOE_RAJ.46.c: "Siamo già sulla strada verso il comunismo!"
+
+ GOE_RAJ.47.t: "Indian Influence Grows"
+ GOE_RAJ.47.desc: "La Repubblica Popolare dell'India ha cominciato a estendere la sua portata ideologica oltre i propri confini.\n\nNelle ultime settimane le voci filo-indiane si sono fatte più forti nella nostra sfera politica. Le pubblicazioni lodano il loro modello di socialismo decentrato, la loro resistenza all'influenza straniera e il loro apparente successo nel trasformare uno stato postcoloniale.\n\nNon è chiaro se si tratti di uno sforzo coordinato da parte di [From.GetNameDef] per spostare la nostra politica interna, ma la sua presenza si fa sentire."
+ GOE_RAJ.47.a: "Li terremo d'occhio."
+
+ GOE_RAJ.48.t: "Influenza rivoluzionaria indiana in [This.GetNameDef]"
+ GOE_RAJ.48.desc: "In seguito a una serie di pubblicazioni e trasmissioni ispirate al [RAJ.GetNameDef], una fetta crescente della società [This.GetAdjective] si sta volgendo verso il modello indiano di socialismo agrario. Il messaggio di riforma agraria, autogoverno e unità antimperialista sta trovando risonanza tra operai e contadini.\n\nSebbene resti un movimento marginale, molti nella leadership [This.GetAdjective] temono che, senza una risposta forte, questi sentimenti possano evolvere in scioperi di massa o, peggio, in un'agitazione armata allineata con gli obiettivi rivoluzionari di [From.GetNameDef]."
+ GOE_RAJ.48.a: "Concerning"
+
+
+
+ GOE_RAJ.51.t: "[PAK.GetName] retains control over [986.GetName]"
+ GOE_RAJ.51.desc: "Le truppe pakistane mantengono il controllo delle terre di confine. Le forze indiane si sono ritirate dopo duri combattimenti e il Pakistan continua a tenere la regione. Le trasmissioni indiane censurano il fallimento per evitare l'imbarazzo nazionale."
+ GOE_RAJ.51.a: "A bitter loss"
+ GOE_RAJ.51.b: "[986.GetName] is rightfully ours."
+
+ GOE_RAJ.49.t: "[PAK.GetName] retains control over [431.GetName]"
+ GOE_RAJ.49.desc: "Le truppe pakistane mantengono il controllo di Calcutta. Le forze indiane si sono ritirate dopo duri combattimenti e il Pakistan continua a tenere la regione. Le trasmissioni indiane censurano il fallimento per evitare l'imbarazzo nazionale."
+ GOE_RAJ.49.a: "A bitter loss"
+ GOE_RAJ.49.b: "[431.GetName] is rightfully ours."
+
+ GOE_RAJ.50.t: "[PAK.GetName] retains control over [433.GetName]"
+ GOE_RAJ.50.desc: "Le truppe pakistane mantengono il controllo di [433.GetName]. Le forze indiane si sono ritirate dopo duri combattimenti e il Pakistan continua a tenere la regione. Le trasmissioni indiane censurano il fallimento per evitare l'imbarazzo nazionale."
+ GOE_RAJ.50.a: "A bitter loss"
+ GOE_RAJ.50.b: "[433.GetName] is rightfully ours."
+
+ GOE_RAJ_famine.1.t: "Epidemia della malattia della macchia bruna in [?global.famine_state.GetName]"
+ GOE_RAJ_famine.1.desc: "È stata segnalata la malattia della macchia bruna in [?global.famine_state.GetName]. I funzionari temono che questa malattia fungina possa diffondersi ulteriormente e compromettere il raccolto invernale."
+ GOE_RAJ_famine.1.a: "Uh oh"
+ 
+ GOE_RAJ_famine.2.t: "Cyclone hits [?global.famine_state.GetName]"
+ GOE_RAJ_famine.2.desc: "Un grande ciclone seguito da diverse tempeste ha colpito [?global.famine_state.GetName]. Sebbene i danni siano ingenti, ha anche l'effetto aggiuntivo di diffondere la malattia della macchia bruna su un'area più vasta, aggravando ulteriormente gli effetti del fungo."
+ GOE_RAJ_famine.2.a: "Sicuramente è la fine"
+ 
+ GOE_RAJ_famine.3.t: "Unreliable Crop Forecasts"
+ GOE_RAJ_famine.3.desc: "Le previsioni ufficiali sulla resa dei raccolti di quest'anno indicano una carenza significativa. È però noto che tali previsioni si sono rivelate sbagliate in passato."
+ GOE_RAJ_famine.3.a: "Speriamo che si sbaglino ancora."
+ 
+ GOE_RAJ_famine.4.t: "Provincial Trade Barriers"
+ GOE_RAJ_famine.4.desc: "Le province indiane e gli Stati principeschi hanno iniziato a imporre barriere commerciali interprovinciali per timore dell'aumento dei prezzi alimentari. Queste barriere rischiano di far salire ulteriormente il prezzo del cibo, poiché le province diventano sempre più isolate."
+ GOE_RAJ_famine.4.a: "La rete di distribuzione alimentare viene strangolata"
+ 
+ GOE_RAJ_famine.5.t: "Price Chaos in [?global.famine_state.GetName]"
+ GOE_RAJ_famine.5.desc: "Con l'aumento del prezzo dei cereali, il governo locale ha cercato di introdurre controlli sui prezzi per aiutare la popolazione. Purtroppo ciò ha solo fatto sì che grandi quantità di grano sparissero nel mercato nero o venissero stoccate in grandi magazzini.\nIl governo locale ha già allentato le misure, ma resta diffusa la convinzione di una grave carenza di grano, che genera un'inflazione dilagante."
+ GOE_RAJ_famine.5.a: "La situazione si fa brutta"
+ 
+ GOE_RAJ_famine.6.t: "Prioritized Distribution in [?global.famine_state.GetName]"
+ GOE_RAJ_famine.6.desc: "Il governo locale ha approvato un piano per dare priorità alle forniture di base alle classi superiori e medie della popolazione, importanti per l'industria pesante dello stato e favorevoli ai valori occidentali e alla modernizzazione. Ciò ha ulteriormente fatto salire i prezzi dei generi alimentari."
+ GOE_RAJ_famine.6.a: "..."
+ 
+ 
+ GOE_RAJ_famine.7.t: "Stato di carestia in [?global.famine_state.GetName]"
+ GOE_RAJ_famine.7.desc: "Ha avuto inizio una grave agitazione civile in [?global.famine_state.GetName]. La mancanza di beni di prima necessità ha costretto la grande popolazione rurale a riversarsi nelle città sovraffollate in cerca di aiuti.\nLa situazione è rapidamente sfuggita di mano, con folle che si formano e si scontrano tra loro."
+ GOE_RAJ_famine.7.a: "This isn't good"
+ GOE_RAJ_famine.7.tt: "§YLa carestia potrebbe diffondersi ogni mese agli stati adiacenti se non vengono adottate misure preventive\nSblocca la categoria di decisioni sulla Carestia§!"
+ 
+ GOE_RAJ_famine.9.t: "[FROM.Getname] chiede aiuti per la carestia"
+ GOE_RAJ_famine.9.tt: "Activates §YFamine§! Decisions"
+ GOE_RAJ_famine.9.desc: "[FROM.Getname] sta affrontando una situazione in peggioramento, con una parte del suo paese in stato di carestia. Il suo governo ha chiesto qualsiasi aiuto che la comunità internazionale possa concedere per alleviare la sofferenza e porre fine all'emergenza."
+ GOE_RAJ_famine.9.a: "Mi dispiace, vecchio mio. Non possiamo risparmiare nulla."
+ GOE_RAJ_famine.9.b: "Invieremo una grande quantità di aiuti"
+ GOE_RAJ_famine.9.c: "Invieremo una piccola quantità di aiuti"
+ 
+ GOE_RAJ_famine.10.t: "[FROM.GetName] rifiuta di aiutarci"
+ GOE_RAJ_famine.10.desc: "[FROM.GetName] ci ha informati che non ci fornirà alcun aiuto, affermando di non riconoscere alcun obbligo nei confronti del nostro stato durante una crisi mondiale così grave."
+ GOE_RAJ_famine.10.a: "Cold-Hearted Fools"
+ 
+ GOE_RAJ_famine.11.t: "[FROM.GetName] fornisce un ampio pacchetto di aiuti"
+ GOE_RAJ_famine.11.desc: "[FROM.GetName] ci ha generosamente fornito un ampio pacchetto di aiuti, contribuendo ad alleviare la carestia e a impedirne l'ulteriore diffusione agli stati vicini."
+ GOE_RAJ_famine.11.a: "Great!"
+ 
+ GOE_RAJ_famine.12.t: "[FROM.GetName] fornisce un piccolo pacchetto di aiuti"
+ GOE_RAJ_famine.12.desc: "[FROM.GetName] ci ha fornito un piccolo pacchetto di aiuti, contribuendo ad alleviare la carestia e a impedirne l'ulteriore diffusione agli stati vicini. Anche se avrebbero potuto fare di più, è meglio di niente."
+ GOE_RAJ_famine.12.a: "Good!"
+ 
+ GOE_RAJ_famine.13.t: "La carestia di [?global.famine_state.GetName] si esaurisce"
+ GOE_RAJ_famine.13.desc: "Il peggio della carestia sembra essere passato. Un buon raccolto ha alleviato le sofferenze più gravi e i prezzi dei generi alimentari stanno calando. Ci vorrà del tempo per ripristinare un senso di normalità, ma è un primo passo nella guarigione della regione.\nDi fronte alla grande tragedia che si è abbattuta su di noi, dobbiamo chiederci quale sia il vero prezzo della vittoria?"
+ GOE_RAJ_famine.13.a: "Miles ha vinto con il dolore della gente comune."
+ 
+ goe_japan.1.t: "Bose offre sostegno alla campagna in Birmania"
+ goe_japan.1.desc: "Subhas Chandra Bose, leader dell'Esercito Nazionale Indiano, ci ha avvicinati con un'offerta: le sue forze sono pronte ad appoggiare la nostra avanzata in [BRM.GetName]. Egli la vede come il primo passo verso la liberazione dell'India dal dominio [ENG.GetAdjective] e ritiene che colpendo la Birmania si possa indebolire il Raj britannico. I suoi uomini sono nazionalisti temprati e la loro conoscenza del terreno potrebbe rivelarsi preziosa. Accettiamo?"
+ goe_japan.1.a: "Of course"
+ goe_japan.1.b: "No"
+ #FAMINE
+ RAJ_famine_scripted_timeframe_reveal: "[GetFamineTimeframe]\n$RAJ_famine_prevention_stats$"
+ RAJ_famine_scripted_timeframe_reveal_desc: "Abbiamo stabilito che la carestia durerà ancora per §Y[?RAJ_famine_spread_times]§! mesi."
+ RAJ_famine_scripted_timeframe_non_reveal_desc: "Ci aspettiamo che la carestia duri ancora da §Y[?RAJ_famine_spread_times_min]§! a §Y[?RAJ_famine_spread_times_max]§! mesi."
+ RAJ_famine_risk_scripted_gui_desc: "Probabilità che le misure preventive impediscano la diffusione della carestia agli stati adiacenti: §G[?RAJ_famine_shield]%§!\nRischio di diffusione della carestia: §R[?RAJ_famine_spreads]%§!"
+ RAJ_famine_prevention_stats: "Le nostre misure preventive hanno\n-Impedito la diffusione della Carestia: §Y[?RAJ_times_shield_has_blocked_spread]§! volte\n-Ridotto la durata della Carestia di: §Y[?RAJ_famine_reduction_from_shield]§! mesi"
+ RAJ_famine_shield_tt: "Probabilità che le misure preventive impediscano la diffusione della carestia: §G+$RIGHT|0$%§!"
+ 
+ #Raj Partition 
+ RAJ_partition_1.t: "La protesta in [FROM.GetName] degenera in violenza."
+ RAJ_partition_1.desc: "Quella che era iniziata come una protesta civile è degenerata in violenza quando le forze di polizia locali hanno affrontato la popolazione privata di diritti. La polizia [ENG.GetAdjective] sostiene di aver agito sotto minaccia di violenza, mentre i manifestanti insistono di aver rispettato rigorosamente la nonviolenza.\nNessuno è morto, ma 2 agenti locali hanno riportato lievi ferite e 1 manifestante è stato trasferito in ospedale dopo una commozione cerebrale."
+ RAJ_partition_1.a: "Unacceptable."
+ 
+ GOE_RAJ_partition.2.t: "Widespread protests in [?unrest_target_state.GetName]"
+ GOE_RAJ_partition.2.desc: "Sono scoppiate proteste contro il dominio [ENG.GetAdjective] in [?unrest_target_state.GetName], e le forze dell'ordine locali segnalano scontri violenti sempre più intensi tra manifestanti e autorità."
+ GOE_RAJ_partition.2.a: "La polizia deve ritirarsi."
+ GOE_RAJ_partition.2.b: "Disperse the crowd."
+ 
+ GOE_RAJ_partition.3.t: "Riots in [?unrest_target_state.GetName]"
+ GOE_RAJ_partition.3.desc: "Le tensioni in [?unrest_target_state.GetName] hanno raggiunto un livello critico, mentre la polizia locale fatica a contenere folle sempre più irrequiete. Le fabbriche legate al governo sono diventate obiettivi principali per gli agitatori, con frequenti atti di sabotaggio nel contesto della crescente agitazione."
+ GOE_RAJ_partition.3.a: "Schierare la guardia nazionale"
+ GOE_RAJ_partition.3.b: "Cercare di mediare con gli agitatori"
+ 
+ GOE_RAJ_partition.4.t: "Religious Violence"
+ GOE_RAJ_partition.4.desc: "Mentre la spinta verso l'indipendenza guadagna slancio, si va formando una profonda e crescente frattura. Gli indù, determinati a preservare un'India unita, sono sempre più in contrasto con i musulmani, i quali, temendo di essere emarginati in uno stato a maggioranza indù, chiedono la creazione di una patria separata. Questa tensione crescente ha innescato scontri violenti tra fazioni estremiste di entrambe le comunità, mettendo seriamente a rischio la stabilità del paese."
+ GOE_RAJ_partition.4.a: "È colpa nostra?"
+ GOE_RAJ_partition.4.b: "Campagna per ridurre le tensioni" 
+ GOE_RAJ_partition.4.c: "Imprison the agitators"
+ GOE_RAJ_partition_become_free_to_stop_the_chaos_tt: "Possiamo aspettarci che l'instabilità continui fino a quando non otterremo l'indipendenza"
+ 
+ GOE_RAJ_partition.5.t: "Scontri tra indù e musulmani"
+ GOE_RAJ_partition.5.desc: "Mentre le voci dei musulmani in [GetRajName] chiedono sempre più una patria separata dall'India, i nazionalisti indù sono scesi in piazza per contro-protestare contro la crescente influenza dei musulmani nel paese, spesso sfociando in scontri violenti."
+ GOE_RAJ_partition.5.a: "La situazione si sta evolvendo ..."
+ GOE_RAJ_partition.5.b: "Increase Policing Efforts"
+ 
+ GOE_RAJ_partition.6.t: "Tryst with Destiny"
+ GOE_RAJ_partition.6.desc: "Molti anni fa abbiamo stretto un patto con il destino, e ora giunge il momento in cui onoreremo la nostra promessa, non interamente né in tutto, ma in misura molto sostanziale. Allo scoccare della mezzanotte, mentre il mondo dorme, l'India si risveglierà alla vita e alla libertà. Arriva un momento, che raramente si presenta nella storia, in cui passiamo dal vecchio al nuovo, quando un'epoca finisce e l'anima di una nazione, a lungo oppressa, trova la sua voce"
+ GOE_RAJ_partition.6.a: "Tutti noi, a qualunque religione apparteniamo, siamo ugualmente figli dell'India."
+ 
+ GOE_RAJ_partition.7.t: "Una questione di leadership"
+ GOE_RAJ_partition.7.desc: "Mentre la nostra nazione chiude un capitolo dominato dalla sottomissione, se ne apre uno nuovo di autodeterminazione "
+ GOE_RAJ_partition.7.a: "Nehru è la scelta giusta"
+ GOE_RAJ_partition.7.b: "L'uomo che tanto ha sacrificato, Gandhi"
+ GOE_RAJ_partition.7.c: "Jinnah merita una possibilità"
+ GOE_RAJ_partition.7.d: "Louis Mountbatten, abbiamo ancora bisogno del loro aiuto"
+
+ GOE_RAJ_partition.8.t: "Gandhi sopravvive a un tentativo di assassinio."
+ GOE_RAJ_partition.8.desc: "Un uomo identificato come Nathuram Godse ha tentato di assassinare il Mahatma Gandhi durante una preghiera interreligiosa, ma è stato arrestato dai membri della scorta del presidente prima che potesse sparare.\nGandhi è stato confermato illeso e condotto in un luogo sicuro; i portavoce hanno dichiarato che l'episodio lo ha profondamente scosso e che sembra essersi immerso in una profonda riflessione sul futuro del mondo e sul proprio posto in esso."
+ GOE_RAJ_partition.8.a: "Che cosa avrà visto nell'abisso oscuro?"
+
+ GOE_RAJ_partition.9.t: "[ENG.GetName] si prepara a intervenire"
+ GOE_RAJ_partition.9.desc: "[ENG.GetName] ha espresso profonda preoccupazione per le ostilità nel subcontinente indiano. Il suo governo ci ha fatto sapere che non intende assistere a una sanguinosa guerra tra i due paesi, e interverrà, con la forza se necessario, per porvi fine."
+ GOE_RAJ_partition.9.a: "Abbiamo tempo limitato"
+
+ GOE_RAJ_partition.10.t: "Guerra nel subcontinente indiano"
+ GOE_RAJ_partition.10.desc: "È scoppiata la guerra nel subcontinente indiano. Potrebbe essere utile intervenire, visto che abbiamo esercitato una notevole influenza su entrambi i paesi, e porre fine a questa follia."
+ GOE_RAJ_partition.10.a: "Non abbiamo tempo"
+ GOE_RAJ_partition.10.b: "Dobbiamo porvi fine"
+
+ #Loyalist Branch
+ GOE_RAJ_partition.11.desc: "Per molti anni [RAJ.GetNameDef] è stata governata principalmente da uomini della Corona, ma con le crescenti richieste di autogoverno è indispensabile istituire un nuovo Parlamento indiano. Ciò permetterà alla leadership autoctona di avere un ruolo nel plasmare il paese, garantendo al contempo che la nazione tenga conto degli interessi dell'Impero. Detto questo, dobbiamo decidere chi debba guidare questo nuovo governo."
+ GOE_RAJ_loyalist.01.t: "[FROM.GetAdjective] esportazioni per l'Impero"
+ GOE_RAJ_loyalist.01.desc: "Portiamo buone notizie oggi. La dirigenza di [RAJ.GetNameDef] ci ha avvicinati con una proposta per aumentare la produzione e l'esportazione di beni di prima necessità da [RAJ.GetNonIdeologyName] verso il resto dell'Impero. Possiamo aspettarci che i nostri magazzini si riempiano di tè, cotone e juta indiani, mentre [RAJ.GetNameDef] si dimostra una risorsa preziosa per il nostro generoso dominio."
+ GOE_RAJ_loyalist.01.a: "$NSB_soviet_spanish_civil_war.4.a$"
+ GOE_RAJ_loyalist.02.t: "$RAJ_the_empires_workshop$"
+ GOE_RAJ_loyalist.02.desc: "Ci sono stati negoziati approfonditi sullo sviluppo delle linee di produzione in tutto l'Impero. Questo ci ha permesso di avviare e ampliare impianti industriali in [?RAJ_crown_commodities_civ_built_flag.GetName]. Ci auguriamo che ciò rafforzi l'Impero di fronte alle crescenti richieste globali."
+ GOE_RAJ_loyalist.02.a: "$NSB_soviet_civil_war_common.126.a$"
+ GOE_RAJ_loyalist.03.t: "La proposta [FROM.GetAdjective] di invadere l'Iran"
+ GOE_RAJ_loyalist.03.desc: "Questa mattina, gli uffici di governo di [RAJ.GetNameDef] ci hanno sottoposto una proposta che chiede il permesso di lanciare un'invasione su vasta scala di [PER.GetNameDef]. Adducono molteplici motivi, tra cui la protezione del corridoio persiano e la rivendicazione preventiva dei giacimenti petroliferi di [PER.GetNameDef] prima che i nostri nemici possano metterci le mani sopra. Un'invasione del genere potrebbe attirare le critiche della comunità internazionale, ma sarebbe sciocco rifiutare i benefici. Come dobbiamo procedere?"
+ GOE_RAJ_loyalist.03.a: "Questa guerra potrebbe esserci utile. Procedete."
+ GOE_RAJ_loyalist.03.b: "Guerra con [PER.GetNameDef]? No, troppo rischioso."
+ GOE_RAJ_loyalist.04.t: "[FROM.GetNameDefCap] Agrees to War"
+ GOE_RAJ_loyalist.04.desc: "Abbiamo ricevuto buone notizie dal nostro inviato presso [ENG.GetNameDef]. Il governo [ENG.GetAdjective] ha acconsentito a farci preparare un'invasione di [PER.GetNameDef]. Con la benedizione della Corona, dobbiamo radunare le nostre truppe e prepararci alla guerra."
+ GOE_RAJ_loyalist.04.a: "Marciamo su [PER.GetNameDef]."
+ GOE_RAJ_loyalist.05.t: "[FROM.GetNameDefCap] chiede che ci fermiamo"
+ GOE_RAJ_loyalist.05.desc: "Purtroppo, sembra che la nostra richiesta di invadere [PER.GetNameDef] sia caduta nel vuoto. La Corona ha deciso che non dobbiamo avviare alcuna operazione militare e, sebbene possiamo non essere d'accordo, è prudente rispettare gli ordini del governo [ENG.GetAdjective]."
+ GOE_RAJ_loyalist.05.a: "Dobbiamo rispettare la volontà della Corona."
+ GOE_RAJ_loyalist.06.t: "Comando del Sud-Est asiatico"
+ GOE_RAJ_loyalist.06.desc: "Con l'istituzione del Comando del Sud-Est asiatico, ci troviamo a un bivio. Disponiamo di un numero limitato di risorse da dedicare a questa operazione, e dobbiamo decidere su cosa concentrarci per sostenere lo sforzo bellico in tandem con [ENG.GetNameDef]."
+ GOE_RAJ_loyalist.06.a: "Dobbiamo rafforzare i fondi per la difesa."
+ GOE_RAJ_loyalist.06.b: "Dovremmo concentrarci sulle capacità offensive."
+ GOE_RAJ_loyalist.06.c: "The [RAJ.GetAdjective] airforce needs support."
+ GOE_RAJ_loyalist.06.d: "Potenziamo le operazioni navali."
+ GOE_RAJ_loyalist.07.t: "La difesa della Malesia"
+ GOE_RAJ_loyalist.07.desc: "In nome della protezione, [FROM.GetNameDefCap] propone di porre [event_target:RAJ.RAJ_annexing_country_target.GetName] sotto l'amministrazione [FROM.GetAdjective] per garantire lo sviluppo delle sue difese. Sebbene questo scenario non sia ideale per la nostra sovranità, possiamo solo presumere che sia una misura temporanea. O almeno, lo speriamo."
+ GOE_RAJ_loyalist.07.a: "Non possiamo permettere che lo facciano."
+ GOE_RAJ_loyalist.07.b: "Dobbiamo fare sacrifici per la nostra difesa."
+ GOE_RAJ_loyalist.77.t: "La difesa della Birmania"
+ GOE_RAJ_loyalist.08.desc: "In nome della protezione, [FROM.GetNameDefCap] propone di porre [event_target:RAJ.RAJ_annexing_country_target.GetName] sotto l'amministrazione [FROM.GetAdjective] per garantire lo sviluppo delle sue difese. Sebbene questo scenario non sia ideale per la nostra sovranità, possiamo solo presumere che sia una misura temporanea. O almeno, lo speriamo."
+ GOE_RAJ_loyalist.08.a: "$GOE_RAJ_loyalist.07.a$"
+ GOE_RAJ_loyalist.08.b: "$GOE_RAJ_loyalist.07.b$"
+ GOE_RAJ_loyalist.09.t: "[FROM.GetNameDefCap] respinge il nostro piano difensivo"
+ GOE_RAJ_loyalist.09.desc: "Purtroppo, nonostante i nostri sforzi, [FROM.GetNameDef] ha respinto la nostra offerta di protezione. Sembra che il nostro piano difensivo non sia bastato a convincerli a mettersi sotto la nostra tutela."
+ GOE_RAJ_loyalist.09.a: "So be it."
+ GOE_RAJ_loyalist.10.t: "[FROM.GetNameDefCap] trasferisce [event_target:RAJ.RAJ_annexing_country_target.GetName] sotto la nostra amministrazione"
+ GOE_RAJ_loyalist.10.desc: "Ottime notizie! [FROM.GetNameDefCap] ha accettato di permetterci di stazionare truppe nel loro territorio e di lavorare per proteggere le loro terre da invasioni straniere. Questo aiuterà enormemente il nostro sforzo bellico."
+ GOE_RAJ_loyalist.10.a: "Eccellente. Iniziate le procedure."
+ GOE_RAJ_loyalist.11.t: "$RAJ_the_jewel_becomes_the_crown$"
+ GOE_RAJ_loyalist.11.desc: "È un giorno buio per l'Impero [ENG.GetAdjective]. Dopo la caduta di [ENG.GetNameDef], ci troviamo in una posizione unica per ospitare la sua leadership in esilio. Ciò è in parte dovuto agli sforzi che abbiamo fatto per ribadire la nostra lealtà alla Corona. $ENG_winston_churchill$ ha guidato [ENG.GetNameDef] al meglio delle sue capacità, e dobbiamo decidere quale posizione potrebbe ricoprire in [RAJ.GetNameDef]."
+ GOE_RAJ_loyalist.11.a: "$ENG_winston_churchill$ should lead [RAJ.GetNameDef]."
+ GOE_RAJ_loyalist.11.b: "Churchill sarà più utile in un ruolo consultivo."
+ GOE_RAJ_loyalist.11.c: "Churchill non ha posto in [RAJ.GetNameDef]."
+ GOE_RAJ_loyalist.12.t: "$ENG_winston_churchill$ flees [ENG.GetNameDef]"
+ GOE_RAJ_loyalist.12.desc: "In questi tempi difficili c'è ancora speranza da trovare. Nonostante la nostra capitolazione, $ENG_winston_churchill$ è riuscito a fuggire dall'isola e a raggiungere [RAJ.GetNameDef]. Da qui può tutelare gli interessi [ENG.GetAdjective] e condurre le operazioni di guerra fino a quando potremo riconquistare la nostra patria."
+ GOE_RAJ_loyalist.12.a: "Farewell, $ENG_winston_churchill$."
+ GOE_RAJ_loyalist.13.t: "The Return of $ENG_winston_churchill$"
+ GOE_RAJ_loyalist.13.desc: "Con le nostre terre native finalmente di nuovo sotto il nostro controllo, possiamo ora cominciare a ricostituire il nostro precedente gabinetto. $ENG_winston_churchill$ ha fatto il suo ben accolto ritorno da [RAJ.GetNameDef] ed è giunto il momento di decidere come procedere."
+ GOE_RAJ_loyalist.13.a: "$ENG_winston_churchill$ dovrebbe tornare primo ministro."
+ GOE_RAJ_loyalist.13.b: "Non abbiamo più bisogno dei suoi servigi."
+ GOE_RAJ_loyalist.14.t: "[BRM.GetAdjective] $state_resource_tungsten$ for [FROM.GetName]"
+ GOE_RAJ_loyalist.14.desc: "Questa mattina abbiamo ricevuto un inviato da [FROM.GetNameDef]. Il loro governo chiede il diritto di sfruttare il [BRM.GetAdjective] $state_resource_tungsten$ in [288.GetName] per sostenere il crescente sforzo bellico. Dobbiamo decidere come procedere con una proposta del genere, che non va presa alla leggera."
+ GOE_RAJ_loyalist.14.a: "Possiamo permetterlo."
+ GOE_RAJ_loyalist.14.b: "Abbiamo altri piani per quelle risorse."
+ GOE_RAJ_loyalist.15.t: "[288.GetName]'s $state_resource_tungsten$ Granted to [RAJ.GetName]"
+ GOE_RAJ_loyalist.15.desc: "Il nostro sovrano [OVERLORD.GetNameDef] ha concesso a [RAJ.GetNameDef] i diritti di sfruttamento del $state_resource_tungsten$ in [288.GetName], affinché possano alimentare la loro industria e contribuire allo sforzo bellico. È un'opportunità per dimostrare a [OVERLORD.GetNameDef] che siamo dediti a sostenere i suoi interessi nella regione."
+ GOE_RAJ_loyalist.15.a: "È utile saperlo."
+ GOE_RAJ_loyalist.16.t: "[FROM.GetName] concede i diritti di sfruttamento delle risorse"
+ GOE_RAJ_loyalist.16.desc: "[FROM.GetNameDefCap] ci ha concesso i diritti di sfruttamento del $state_resource_tungsten$ in [288.GetName]. Questo dovrebbe aiutare il nostro sforzo bellico e ci permetterà di continuare a combattere in nome della Corona."
+ GOE_RAJ_loyalist.16.a: "A mighty boon."
+ GOE_RAJ_loyalist.17.t: "Burmese $state_resource_tungsten$ Denied by [FROM.GetName]"
+ GOE_RAJ_loyalist.17.desc: "Purtroppo [FROM.GetNameDef] ha respinto la nostra richiesta di sfruttare il $state_resource_tungsten$ birmano. È una grande delusione, poiché quelle risorse sarebbero state cruciali per mantenere lo sviluppo della nostra macchina da guerra."
+ GOE_RAJ_loyalist.17.a: "How disappointing."
+
+
+
+  #EIC
+ GOE_RAJ_eic.2.t: "Appoint a CEO"
+ GOE_RAJ_eic.2.desc: "Una compagnia ha bisogno di una mano ferma per guidarne la crescita, e dobbiamo scegliere un leader che ottenga il rendimento più alto sull'investimento. La sua personalità si rifletterà sul resto del gruppo dirigente, quindi è importante fare la scelta giusta."
+ GOE_RAJ_eic.2.a: "Devono essere flessibili"
+ GOE_RAJ_eic.2.b: "Devono essere parsimoniosi"
+ GOE_RAJ_eic.2.c: "Deve avere buoni rapporti con il governo"
+ GOE_RAJ_eic.2.d: "Devono essere spietati"
+
+ GOE_RAJ_eic.3.t: "[RAJ.GetName] chiede che abbracciamo il commercio dell'oppio"
+ GOE_RAJ_eic.3.desc: "[FROM.GetName] esige che l'oppio possa circolare liberamente tra i nostri paesi. Se la gente è disposta a pagarlo, chi siamo noi per negare loro il diritto di consumarlo? Potrebbe essere moralmente sbagliato e dannoso per gli individui, ma chi siamo noi per fermarli se sono disposti a pagare? L'unico problema è che anche il governo [FROM.GetAdjective] chiede un porto commerciale per diffondere ulteriormente la...merce."
+ GOE_RAJ_eic.3.a: "Sono impazziti?"
+ GOE_RAJ_eic.3.b: "Che il loto blu scorra"
+
+ GOE_RAJ_eic.4.t: "[FROM.GetName] flat out refuses"
+ GOE_RAJ_eic.4.desc: "[FROM.GetName] rifiuta apertamente le nostre richieste e ci ricorda di essere un paese sovrano con le proprie leggi. Il fatto che tentassimo di imporre la nostra richiesta confina con la blasfemia."
+ GOE_RAJ_eic.4.a: "Abbiamo provato le buone maniere, ora il bastone"
+
+ GOE_RAJ_eic.5.t: "[FROM.GetName] Agrees"
+ GOE_RAJ_eic.5.desc: "[FROM.GetName] ha accettato di commerciare grandi quantità di oppio tra i nostri paesi. Grazie al nuovo porto commerciale possiamo distribuire direttamente la merce in tutto il mondo. Lasciamo che questo consumo avvicini amici e nemici."
+ GOE_RAJ_eic.5.a: "Un accordo senza brutalità"
+
+ GOE_RAJ_eic.6.t: "[RAJ.GetName] wants to buy [RAJ_i_want_to_buy_this_land.GetName]"
+ GOE_RAJ_eic.6.desc: "[RAJ.GetName], looking to expand its business operations has given us an offer for them to acquire [RAJ_i_want_to_buy_this_land.GetName] in exchange for a substantional amout of investment in our country."
+ GOE_RAJ_eic.6.a: "Non siamo disposti a vendere questa terra"
+ GOE_RAJ_eic.6.a_tt: "[FROM.GetName] non potrà più richiedere questo stato, ma potrà chiedere altri stati."
+ GOE_RAJ_eic.6.b: "Never"
+ GOE_RAJ_eic.6.b_tt: "[FROM.GetName] non potrà più richiedere alcuna terra da noi"
+ GOE_RAJ_eic.6.c: "Sembra un accordo" 
+
+ GOE_RAJ_eic.7.t: "[FROM.GetName] non intende cedere la sua terra"
+ GOE_RAJ_eic.7.desc: "[FROM.GetName] non è disposto a separarsi da questo appezzamento di terra, ma non esclude altre opportunità future per diversi trasferimenti di terre."
+ GOE_RAJ_eic.7.a: "They'll come around"
+
+ GOE_RAJ_eic.8.t: "[FROM.GetName] esclude qualsiasi trasferimento"
+ GOE_RAJ_eic.8.desc: "[FROM.GetName] haas ruled out any transferal of lands to us, stating that to even propose such is an affront to common decency"
+ GOE_RAJ_eic.8.a: "Odd Stance"
+
+ GOE_RAJ_eic.9.t: "[FROM.GetName] accepts"
+ GOE_RAJ_eic.9.desc: "[FROM.GetName] ha accettato lo scambio. Invieremo loro il denaro a breve e il trasferimento dei beni è imminente"
+ GOE_RAJ_eic.9.a: "Great deals!"
+
+  # MUGHAL EMPIRE
+ GOE_RAJ_princely.1.t: "Scegliete un principe che guidi [ROOT.GetNameDef]"
+ GOE_RAJ_princely.1.desc: "Il vasto e benevolo impero storico di Babur governò il subcontinente per molte centinaia di anni. C'è ancora molto lavoro da fare se vogliamo essere all'altezza di questa eredità. Sebbene molti discendenti della dinastia Gurkani sopravvivano, solo uno potrà condurci alla gloria."
+ GOE_RAJ_princely.1.a: "Mir Osman Ali Khan guiderà il nostro impero verso la grandezza"
+ GOE_RAJ_princely.1.b: "Mirza Khurshid Jah Bahadur è l'opzione più ragionevole"
+ GOE_RAJ_princely.1.c: "Ahmad Yar Khan ci proteggerà!"
+ GOE_RAJ_princely.1.d: "Huseyn Shaheed Suhrawardy ci guiderà verso il futuro!"
+
+ GOE_RAJ_princely.2.t: "Scegliete un principe che guidi [ROOT.GetNameDef]"
+ GOE_RAJ_princely.2.desc: "$GOE_RAJ_princely.1.desc$"
+ GOE_RAJ_princely.2.a: "Huseyn Shaheed Suhrawardy ci guiderà verso il futuro!"
+ GOE_RAJ_princely.2.b: "Il Maharaja Hari Singh ha la volontà del popolo!"
+ GOE_RAJ_princely.2.c: "Bodh Chandra Singh è il nostro miglior stratega!"
+ GOE_RAJ_princely.2.d: "Nessuno di loro è abbastanza bravo."
+
+ GOE_RAJ_princely.3.t: "Scegliete un principe che guidi [ROOT.GetNameDef]"
+ GOE_RAJ_princely.3.desc: "$GOE_RAJ_princely.1.desc$"
+ GOE_RAJ_princely.3.a: "Umed Singh sa come parlare al popolo."
+ GOE_RAJ_princely.3.b: "Pratap Singh Rao Gaekwad è la scelta ovvia!"
+ GOE_RAJ_princely.3.c: "Il maharaja Jayachamarajendra Wadiyar è il migliore."
+ GOE_RAJ_princely.3.d: "Forse dovremmo riconsiderare la prima lista."
+ 
+ GOE_RAJ_navy.1.t: "[RAJ.GetNameDefCap] proposes naval agreement"
+ GOE_RAJ_navy.1.desc: "[RAJ.GetLeader] ci ha inviato una proposta per stabilire un accordo commerciale navale tra le amministrazioni [RAJ.GetAdjective] e [ENG.GetAdjective]. \nQuesto permetterebbe una collaborazione reciproca nella produzione navale e aprirebbe la porta a ulteriori accordi commerciali in futuro."
+ GOE_RAJ_navy.1.a: "Ne trarremo grande beneficio entrambi!"
+ GOE_RAJ_navy.1.b: "Non siamo interessati."
+
+ GOE_RAJ_navy.2.t: "[FROM.GetNameDefCap] Accepts!"
+ GOE_RAJ_navy.2.desc: "I funzionari di [FROM.GetNameDefCap] hanno accettato l'accordo navale proposto e lo hanno firmato: ci gioverà molto in futuro."
+ GOE_RAJ_navy.2.a: "Perfect"
+
+ GOE_RAJ_navy.3.t: "[ENG.GetNameDefCap] respinge l'accordo commerciale."
+ GOE_RAJ_navy.3.desc: "I funzionari di [FROM.GetNameDefCap] hanno respinto il nostro accordo navale proposto, affermando che non porta loro alcun vantaggio ed è palesemente sbilanciato."
+ GOE_RAJ_navy.3.a: "That's a shame."
+
+ GOE_RAJ_navy.4.t: "[RAJ.GetNameDefCap] chiede il trasferimento del comandante navale"
+ GOE_RAJ_navy.4.desc: "I funzionari di [RAJ.GetNameDefCap] hanno chiesto che trasferissimo uno dei nostri comandanti navali al servizio della Marina Reale Indiana per aiutare i loro sforzi di espansione e di addestramento di nuovi marines. È un'impresa costosa, ma offrono un compenso consistente."
+ GOE_RAJ_navy.4.a: "Il sacrificio ne vale la pena."
+ GOE_RAJ_navy.4.b: "In nessuna circostanza accetteremo!"
+
+ GOE_RAJ_navy.5.t: "[ENG.GetNameDefCap] Accepts!"
+ GOE_RAJ_navy.5.desc: "I funzionari di [FROM.GetNameDefCap] hanno accettato di inviare uno dei loro comandanti a [RAJ.GetNameDefCap] per aiutare la nostra espansione navale."
+ GOE_RAJ_navy.5.a: "Perfect"
+
+ GOE_RAJ_navy.6.t: "[ENG.GetNameDefCap] ha rifiutato l'offerta."
+ GOE_RAJ_navy.6.desc: "I funzionari di [FROM.GetNameDefCap] hanno rifiutato di inviare uno dei loro comandanti a [RAJ.GetNameDefCap], e insistono che addestriamo da soli i nostri comandanti."
+ GOE_RAJ_navy.6.a: "That's a shame."
+
+ GOE_RAJ_navy.7.t: "[RAJ.GetNameDefCap] chiede l'acquisto delle nostre navi dismesse"
+ GOE_RAJ_navy.7.desc: "[FROM.GetLeader] ha chiesto di acquistare le nostre vecchie navi dismesse: attualmente non sono in uso, ma [FROM.GetLeader] insiste che [FROM.GetNameDefCap] possa impiegarle. Offrono un compenso consistente"
+ GOE_RAJ_navy.7.a: "Non è che le stessimo usando comunque!"
+ GOE_RAJ_navy.7.b: "Non siamo interessati."
+
+ GOE_RAJ_navy.8.t: "[ENG.GetNameDefCap] accetta la nostra offerta commerciale!"
+ GOE_RAJ_navy.8.desc: "[FROM.GetLeader] ha accettato la nostra richiesta di acquistare le loro navi dismesse, che dovrebbero arrivare in India a breve."
+ GOE_RAJ_navy.8.a: "È un'ottima notizia per la Marina Reale Indiana!"
+
+ GOE_RAJ_navy.9.t: "[ENG.GetNameDefCap] ha rifiutato l'offerta."
+ GOE_RAJ_navy.9.desc: "[FROM.GetLeader] ha respinto la nostra offerta di acquistare le loro navi, e ora dobbiamo trovare un'alternativa per espandere la nostra marina."
+ GOE_RAJ_navy.9.a: "That's a shame."
+
+ GOE_RAJ_navy.10.t: "[RAJ.GetNameDefCap] chiede i diritti sui contratti per le navi moderne."
+ GOE_RAJ_navy.10.desc: "I funzionari di [RAJ.GetNameDefCap] hanno chiesto di acquistare i diritti sui nostri contratti per navi moderne, e chiedono il diritto di sviluppare i nostri incrociatori del 1936 per la Marina Reale Indiana. Offrono di pagarci generosamente per i contratti."
+ GOE_RAJ_navy.10.a: "Un accordo reciprocamente vantaggioso!"
+ GOE_RAJ_navy.10.b: "Non siamo interessati."
+
+ GOE_RAJ_navy.11.t: "[ENG.GetNameDefCap] accetta di concederci i contratti per le navi moderne!."
+ GOE_RAJ_navy.11.desc: "I funzionari di [ENG.GetNameDefCap] hanno risposto alla nostra richiesta e hanno acconsentito a concederci contratti navali migliorati: abbiamo ricevuto cinque incrociatori per cominciare, che stanno arrivando ora."
+ GOE_RAJ_navy.11.a: "È un'ottima notizia per la Marina Reale Indiana!"
+
+ GOE_RAJ_navy.12.t: "[ENG.GetNameDefCap] ha rifiutato l'offerta."
+ GOE_RAJ_navy.12.desc: "I funzionari di [ENG.GetNameDefCap] hanno risposto alla nostra richiesta e hanno rifiutato di concederci contratti navali migliorati, affermando che la nostra offerta è troppo bassa perché la considerino."
+ GOE_RAJ_navy.12.a: "That's a shame."
+
+ GOE_RAJ_goa.1.t: "[RAJ.GetNameDefCap] demands Goa"
+ GOE_RAJ_goa.1.desc: "[RAJ.GetLeader] ha chiesto la restituzione di Goa. [RAJ.GetLeader] insiste che Goa sia territorio [RAJ.GetAdjective] e minaccia un'azione militare se non gliela consegniamo."
+ GOE_RAJ_goa.1.a: "Non vale il potenziale conflitto."
+ GOE_RAJ_goa.1.b: "Assolutamente no. Goa è nostra!"
+
+ GOE_RAJ_goa.2.t: "[FROM.GetNameDefCap] releases Goa"
+ GOE_RAJ_goa.2.desc: "[FROM.GetLeader] ha deciso di lasciar cadere la questione e di permetterci di annettere Goa per evitare un conflitto."
+ GOE_RAJ_goa.2.a: "Goa is ours!"
+
+ GOE_RAJ_goa.3.t: "[FROM.GetNameDefCap] rifiuta il trasferimento di Goa"
+ GOE_RAJ_goa.3.desc: "[FROM.GetLeader] ha risposto alle nostre richieste e ci ha negato il diritto su Goa, nonostante le nostre minacce di azione militare."
+ GOE_RAJ_goa.3.a: "This means war!"
+ GOE_RAJ_goa.3.b: "Ripensandoci, facciamo marcia indietro."
+
+ GOE_RAJ_goa.4.t: "[RAJ.GetNameDefCap] steps back."
+ GOE_RAJ_goa.4.desc: "[RAJ.GetLeader] ha risposto alle nostre minacce di azione militare e i soldati [RAJ.GetAdjective] sono stati rimossi da Goa."
+ GOE_RAJ_goa.4.a: "Great."
+
+ GOE_RAJ_generals.1.t: "Colonial Cadet Exchange"
+ GOE_RAJ_generals.1.desc: "[RAJ.GetLeader] ha chiesto di inviare truppe [RAJ.GetAdjective] in [ENG.GetNameDefCap] per essere addestrate da soldati britannici, offrendo un compenso consistente per questo servizio."
+ GOE_RAJ_generals.1.a: "Absolutely!"
+ GOE_RAJ_generals.1.b: "Non siamo interessati."
+
+ GOE_RAJ_generals.2.t: "[ENG.GetNameDefCap] accepts!"
+ GOE_RAJ_generals.2.desc: "[ENG.GetLeader] ha risposto alla nostra proposta e ha accettato di farci inviare le nostre truppe in [ENG.GetNameDefCap]"
+ GOE_RAJ_generals.2.a: "Great!"
+
+ GOE_RAJ_generals.3.t: "[ENG.GetNameDefCap] rejects our offer."
+ GOE_RAJ_generals.3.desc: "[ENG.GetLeader] ha risposto alla nostra proposta dichiarando di non essere interessato."
+ GOE_RAJ_generals.3.a: "That's a shame."
+
+ GOE_RAJ_generals.4.t: ""
+ GOE_RAJ_generals.4.desc: ""
+ GOE_RAJ_generals.4.a: ""
+ GOE_RAJ_generals.4.b: ""
+
+ GOE_RAJ_generals.5.t: ""
+ GOE_RAJ_generals.5.desc: ""
+ GOE_RAJ_generals.5.a: ""
+
+ GOE_RAJ_generals.6.t: ""
+ GOE_RAJ_generals.6.desc: ""
+ GOE_RAJ_generals.6.a: ""
+
+ GOE_RAJ_generals.7.t: "[RAJ.GetNameDefCap] chiede l'acquisto di forniture"
+ GOE_RAJ_generals.7.desc: "[RAJ.GetLeader] ci ha inviato una richiesta di acquisto di equipaggiamento per le forniture dalle industrie civili [ENG.GetAdjective]. Ci è stata offerta una commissione consistente per organizzare questi scambi."
+ GOE_RAJ_generals.7.a: "Un accordo reciprocamente vantaggioso!"
+ GOE_RAJ_generals.7.b: "Non siamo interessati."
+
+ GOE_RAJ_generals.8.t: "[ENG.GetNameDefCap] accepts!"
+ GOE_RAJ_generals.8.desc: "[ENG.GetLeader] ha risposto alla nostra proposta e ha accettato di farci acquistare equipaggiamento per le forniture da loro."
+ GOE_RAJ_generals.8.a: "Great!"
+
+ GOE_RAJ_generals.9.t: "[ENG.GetNameDefCap] rejects our offer."
+ GOE_RAJ_generals.9.desc: "[ENG.GetLeader] ha risposto alla nostra proposta dichiarando di non essere interessato."
+ GOE_RAJ_generals.9.a: "That's a shame."
+
+ GOE_RAJ_transfered_commander_tt: "Transfered to [RAJ.GetNameDefCap]"
+
+ # NEWS
+ GOE_RAJ_news.1.t: "Il ritorno della Compagnia delle Indie Orientali [?event_target:EIC_FORMER.GetAdjective]"
+ GOE_RAJ_news.1.desc: "Con la tensione in [RAJ.GetNonIdeologyName] che continua a salire, la questione di come [?event_target:EIC_FORMER.GetNonIdeologyName] possa stabilizzare la regione è diventata un tema centrale del dibattito nel suo parlamento. Questa mattina [?event_target:EIC_FORMER.GetLeader] ha pronunciato un discorso annunciando [?event_target:EIC_FORMER.GetLeader.GetHerHis] piano di creare un nuovo stato aziendale in [429.GetName] per favorire la crescita economica tanto in [RAJ.GetNonIdeologyName] quanto in [?event_target:EIC_FORMER.GetNonIdeologyName]. [?event_target:EIC_FORMER.GetLeader.GetSheHeCap] sostiene che questo stato opererà indipendentemente dalla Corona, ma resterà comunque legato economicamente a [?event_target:EIC_FORMER.GetNonIdeologyName] attraverso la tassazione. [?event_target:EIC_FORMER.GetSheHeCap] lo ha descritto come 'il successore spirituale della Compagnia delle Indie Orientali del XIX secolo'. \n\n [?event_target:EIC_FORMER.GetLeader] ha affermato che, sebbene ciò possa generare confusione temporanea e un'instabilità maggiore, aprirà la strada a una nuova sicurezza economica e a una graduale stabilizzazione della regione."
+ GOE_RAJ_news.1.a: "La seconda volta porta fortuna."
+
+ GOE_RAJ_news.2.t: "Ammutinamento nella Marina Reale Indiana"
+ GOE_RAJ_news.2.desc: "Il crescente sentimento comunista in [RAJ.GetNonIdeologyName] ha raggiunto oggi un punto di svolta critico, quando la Marina Reale Indiana ha dichiarato un ammutinamento, facendo perdere all'amministrazione coloniale, già indebolita, quel poco di influenza che ancora aveva su [RAJ.GetNonIdeologyName]. Di conseguenza, [RAJ.GetLeader] ha proclamato la nascita di una nuova Repubblica Popolare Indiana.\n\nPer evitare il conflitto inevitabile, [RAJ.GetLeader] ha già ottenuto un accordo per l'autonomia [PAK.GetAdjective], con la formazione di uno stato [PAK.GetAdjective] indipendente guidato da [PAK.GetLeader], insieme a una tregua tra le due nazioni, in vigore immediatamente."
+ GOE_RAJ_news.2.a: "Il Raj è caduto."
+
+ GOE_RAJ_news.3.t: "Il rintocco a morto del Raj"
+ GOE_RAJ_news.3.desc: "La decisione di riformare la Compagnia delle Indie Orientali in [RAJ.GetNonIdeologyName] fu presa da [?event_target:EIC_FORMER.GetNonIdeologyName] diversi anni fa per stabilizzare la declinante economia [RAJ.GetAdjective]. Poiché questa mossa è stata generalmente considerata un successo dagli economisti [?event_target:EIC_FORMER.GetAdjective], il governo [?event_target:EIC_FORMER.GetAdjective] ha annunciato che, a partire da subito, le terre rimanenti controllate dal Raj saranno trasferite a [RAJ.GetNameDefCap]. L'amministrazione del Raj sarà smantellata, permettendo a [RAJ.GetNameDefCap] di sovrintendere all'intero subcontinente."
+ GOE_RAJ_news.3.a: "Promising."
+
+ currentStateResistance: "  Currently §R[?var:THIS.resistance]%§! Resistance."
+ currentStateCompliance: "  Currently §Y[?var:THIS.compliance]%§! Compliance."
+ ##############
+ #### IRAN ####
+ ##############
+
+ #############
+ ### FLAGS ###
+ #############
+
+ PER_fawzia_married: "Fawzia Fuad Married"
+ PER_teymourtash_married: "Teymourtash Married"
+ PER_irandokht_married: "Irandokht Married"
+ PER_saadabad_pact_member: "Saadabad Pact Member"
+ PER_saadabad_pact: "Saadabad Pact Requested"
+ PER_orchestrating_rebellions: "Orchestrating Rebellions"
+ PER_kurds_armed_and_ready: "Curdi armati e pronti"
+ PER_kurdish_rebellion_growing: "Kurdish Rebellion Growing"
+
+
+ ###########################
+ #### INDUSTRIAL EVENTS ####
+ ###########################
+
+ PER_industrial_events.1.t: "[FROM.GetNameDefCap] Offers Resource Rights"
+ PER_industrial_events.1.desc: "Il governo [PER.GetAdjective] ci ha avvicinati oggi con un'offerta di diritti di sfruttamento sul petrolio appena acquisito in $STATE_413$. L'area in questione è ricca della risorsa cruciale. Forse è un'offerta da prendere in considerazione?"
+ PER_industrial_events.1.a: "Sembra un buon affare"
+ PER_industrial_events.1.b: "Non ne abbiamo bisogno."
+
+ PER_industrial_events.2.t: "[FROM.GetNameDefCap] accetta la nostra offerta commerciale"
+ PER_industrial_events.2.desc: "[FROM.GetNameDefCap] ha accolto con favore la nostra offerta sul petrolio appena ottenuto. Questo servirà soltanto ad ampliare il nostro vasto impero petrolifero."
+ PER_industrial_events.2.a: "È solo un buon affare!"
+ PER_resource_rights_on_war_tt: "§RSe scoppierà una guerra tra i nostri paesi, i diritti di sfruttamento e le fabbriche offmap verranno rimossi!§!"
+
+ PER_industrial_events.3.t: "[FROM.GetNameDefCap] rifiuta la nostra offerta commerciale"
+ PER_industrial_events.3.desc: "Purtroppo [FROM.GetNameDef] ha rifiutato la nostra generosa offerta commerciale di petrolio [PER.GetAdjective]. Forse faremo meglio a portare altrove i nostri affari?"
+ PER_industrial_events.3.a: "It's their loss!"
+
+ #########################
+ #### IMPERIAL EVENTS ####
+ #########################
+
+ PER_imperial_events.1.t: "[FROM.GetNameDefCap] desidera negoziare un patto di non aggressione"
+ PER_imperial_events.1.desc: "Questa mattina un inviato da [PER.Capital.GetCapitalVictoryPointName] è arrivato a [SOU.Capital.GetCapitalVictoryPointName] con l'offerta dello Scià di [PER.GetNameDef] di firmare un patto di non aggressione per garantire la sicurezza dei nostri due paesi. Data la vicinanza di [PER.GetNameDef] ai nostri confini meridionali, è una proposta da prendere in considerazione."
+ PER_imperial_events.1.a: "Accettiamo. È la cosa migliore."
+ PER_imperial_events.1.b: "Non possiamo accettare."
+
+ PER_imperial_events.2.t: "[SOU.GetNameDefCap] accetta il patto di non aggressione"
+ PER_imperial_events.2.desc: "Buone notizie! Il nostro diplomatico è tornato da [SOU.Capital.GetCapitalVictoryPointName] con la notizia che [SOU.GetNameDef] desidera unirsi a noi in un patto di non aggressione. Ciò ci permetterà di continuare a formulare i nostri piani di guerra senza che i fastidiosi [SOU.GetAdjective] vi si intromettano."
+ PER_imperial_events.2.a: "Excellent news."
+
+ PER_imperial_events.3.t: "[SOU.GetNameDefCap] Rejects Our Offer"
+ PER_imperial_events.3.desc: "Purtroppo non siamo riusciti a convincere [SOU.GetNameDef] a firmare un patto di non aggressione. Ciò significa che dobbiamo guardarci dalla minaccia da nord se continueremo con i nostri piani di espansione."
+ PER_imperial_events.3.a: "Una sfortunata svolta degli eventi..."
+
+ PER_imperial_events.10.t: "[FROM.GetNameDefCap] Demands Baluchistan Territories"
+ PER_imperial_events.10.desc: "Oggi è giunto un messaggio dallo Scià di [PER.GetNameDef] che esige la nostra rinuncia al controllo della regione del Belucistan a suo favore. Secondo il governo [PER.GetAdjective], quel territorio appartiene loro per diritto divino. Dobbiamo fare attenzione: se li provochiamo, potrebbero dichiararci guerra."
+ PER_imperial_events.10.a: "Non abbiamo altra scelta che cedere."
+ PER_imperial_events.10.b: "Forse possiamo farci pagare?"
+ PER_imperial_events.10.c: "Dovranno prenderlo sui nostri cadaveri."
+
+ PER_imperial_events.11.t: "[FROM.GetNameDefCap] accetta di cedere il Beluchistan"
+ PER_imperial_events.11.desc: "Ottime notizie. [FROM.GetNameDefCap] ha preso la decisione saggia di cedere i territori del Belucistan al nostro controllo. Finalmente abbiamo una base nella regione dell'Indo."
+ PER_imperial_events.11.a: "Excellent work."
+
+ PER_imperial_events.12.t: "[FROM.GetNameDefCap] offre di vendere il Beluchistan"
+ PER_imperial_events.12.desc: "Sembra che il governo [RAJ.GetAdjective] non sia desideroso di cedere il Belucistan senza ricevere una qualche forma di compensazione. Possiamo soddisfare le loro richieste oppure dichiarare loro guerra. La scelta è tua."
+ PER_imperial_events.12.a: "Va bene, se dobbiamo."
+ PER_imperial_events.12.b: "Lo prenderemo con la forza, allora."
+ PER_imperial_events.12.c: "È stato tutto troppo rischioso. Interrompere i negoziati."
+
+ PER_imperial_events.13.t: "[FROM.GetNameDefCap] accetta di acquistare il Beluchistan"
+ PER_imperial_events.13.desc: "Ottime notizie! Lo Scià di [PER.GetNameDef] ha accettato di pagarci per il trasferimento del Belucistan sotto il suo controllo. Potremmo aver perso una piccola parte del nostro territorio, ma il denaro aiuterà i nostri sforzi."
+ PER_imperial_events.13.a: "Fantastic!"
+
+ PER_imperial_events.14.t: "[FROM.GetNameDefCap] Threatens War"
+ PER_imperial_events.14.desc: "Temo che la nostra scommessa non abbia dato i frutti sperati: alla ricezione della nostra notifica, lo Scià di [PER.GetNameDef] ha ufficialmente minacciato di dichiararci guerra. Le sue truppe si preparano a travolgere l'Indo e a prendere con la forza ciò che volevano. È una situazione triste."
+ PER_imperial_events.14.a: "Rally our troops!"
+
+ PER_imperial_events.15.t: "[FROM.GetNameDefCap] Backs Down"
+ PER_imperial_events.15.desc: "Sembra che [PER.GetNameDef] abbia deciso che cercare di strappare il Belucistan da noi non valesse il rischio. Almeno ora possiamo avere la pace, per il momento."
+ PER_imperial_events.15.a: "Meno male."
+
+ PER_imperial_events.16.t: "[FROM.GetNameDefCap] rifiuta di cedere il Beluchistan"
+ PER_imperial_events.16.desc: "Sembra che il governo [RAJ.GetAdjective] si sia rifiutato categoricamente di cedere i territori del Belucistan. È giunto il momento di tenere duro e dichiarare guerra a [RAJ.GetNameDef]!"
+ PER_imperial_events.16.a: "Allora sarà guerra."
+
+ PER_imperial_events.20.t: "Reza Scià Pahlavi assassinato!"
+ PER_imperial_events.20.desc: "Oggi pomeriggio nel centro di Teheran sono risuonati degli spari: durante un discorso alla nazione, Reza Shah Pahlavi è stato colpito da un proiettile e le sue condizioni sono diventate critiche. Nonostante gli sforzi dei soccorritori, lo Scià è purtroppo deceduto per le ferite. I responsabili sono stati identificati come ufficiali dell'esercito [PER.GetAdjective], in disaccordo con la leadership dello Scià. Il figlio di Reza Shah Pahlavi, Mohammed Reza Pahlavi, sta per giurare come nuovo Scià di [PER.GetNameDef]. Speriamo che il suo regno sia meno turbolento."
+ PER_imperial_events.20.a: "Un giorno triste per [PER.GetNameDef]..."
+
+ PER_imperial_events.30.t: "Celebrazione dell'Impero persiano"
+ PER_imperial_events.30.desc: "Per celebrare la fondazione dell'antico Impero achemenide da parte di Ciro il Grande, lo Scià di [PER.GetNameDef] ha organizzato una dimostrazione sontuosa per mettere in luce la civiltà e la storia antica di [PER.GetNonIdeologyName], nonché i progressi contemporanei compiuti sotto il suo governo. Grandi leader di tutte le principali nazioni del mondo sono stati invitati a partecipare alla celebrazione, ma tra i più poveri di [PER.GetNameDef] si diffonde rapidamente il malcontento, convinti che la manifestazione sia uno spreco di denaro. Tuttavia, tutti gli ospiti si sono divertiti moltissimo, mangiando cibi squisiti e assistendo a una grande parata militare."
+ PER_imperial_events.30.a: "Che momento squisito!"
+
+ PER_imperial_events.40.t: "Choosing a Shahbanu"
+ PER_imperial_events.40.desc: "Nel tempo trascorso a prepararsi a salire al trono come Scià, Mohammed Reza Pahlavi ha avuto molte occasioni per cercare l'amore. Ci sono tre donne che hanno attirato la sua attenzione, ma solo una potrà essere incoronata Shahbanu e regnare al suo fianco come reggente di [PER.GetNameDef]. C'è Fawzia d'Egitto, principessa di un sultano; Iran Teymourtash, la prima cotta dello Scià; e Irandokht, un'ex principessa Qajar che ha incontrato lo Scià in Svizzera."
+ PER_imperial_events.40.a: "Lo Scià sposerà Fawzia d'Egitto"
+ PER_imperial_events.40.b: "Lo Scià sposerà Iran Teymourtash"
+ PER_imperial_events.40.c: "Lo Scià sposerà Irandokht Qajar"
+
+ PER_imperial_events.50.t: "Reza Scià Pahlavi sopravvive a un tentativo di assassinio!"
+ PER_imperial_events.50.desc: "Oggi pomeriggio nel centro di Teheran sono risuonati degli spari: durante un discorso alla nazione, Reza Shah Pahlavi è stato quasi colpito da un proiettile in un fallito attentato. I responsabili sono stati immediatamente arrestati e identificati come ufficiali dell'esercito [PER.GetAdjective], in disaccordo con la leadership dello Scià. Lo Scià ha usato questo attentato alla sua vita per radunare il popolo attorno alla sua causa."
+ PER_imperial_events.50.a: "Meno male!" 
+
+ PER_imperial_events.60.t: "[FROM.GetNameDefCap] desidera negoziare un patto di non aggressione"
+ PER_imperial_events.60.desc: "Questa mattina un inviato da [PER.Capital.GetCapitalVictoryPointName] è arrivato a [GER.Capital.GetCapitalVictoryPointName] con l'offerta dello Scià di [PER.GetNameDef] di firmare un patto di non aggressione per garantire la sicurezza dei nostri due paesi. Data la vasta produzione di risorse vitali di [PER.GetNameDef], come il petrolio, è una proposta da prendere in considerazione."
+ PER_imperial_events.60.a: "Accettiamo. È la cosa migliore."
+ PER_imperial_events.60.b: "Non possiamo accettare."
+
+ PER_imperial_events.61.t: "[GER.GetNameDefCap] accetta il patto di non aggressione"
+ PER_imperial_events.61.desc: "Buone notizie! Il nostro diplomatico è tornato da [GER.Capital.GetCapitalVictoryPointName] con la notizia che [GER.GetNameDef] desidera unirsi a noi in un patto di non aggressione. Tenuto conto degli obiettivi di [GER.GetNameDef], questa è la cosa migliore che possiamo fare per garantire la sicurezza del nostro paese."
+ PER_imperial_events.61.a: "Excellent news."
+
+ PER_imperial_events.62.t: "[GER.GetNameDefCap] Rejects Our Offer"
+ PER_imperial_events.62.desc: "Purtroppo non siamo riusciti a convincere [GER.GetNameDef] a firmare un patto di non aggressione. È un peccato, ma potrebbe comunque permetterci di entrare nella loro fazione in futuro."
+ PER_imperial_events.62.a: "Una sfortunata svolta degli eventi..." 
+
+ PER_imperial_events.70.t: "Reza Scià Pahlavi desidera visitare [GER.GetNameDef]"
+ PER_imperial_events.70.desc: "Stamattina abbiamo ricevuto una lettera, inviata direttamente dal palazzo di Sa'dabad a Teheran, [PER.GetNameDef]. Era un messaggio di buona volontà di Reza Shah Pahlavi in persona, che esprimeva l'interesse a visitare Berlino con la speranza di migliorare i rapporti tra le nostre due nazioni. Il Führer è stato ansioso di mantenere [PER.GetNameDef] nei suoi buoni rapporti. Cosa dovremmo fare?"
+ PER_imperial_events.70.a: "Un'offerta gradita. Inviate l'invito."
+ PER_imperial_events.70.b: "Non abbiamo tempo per simili frivolezze"
+
+ PER_imperial_events.71.t: "[GER.GetNameDefCap] estende l'invito a visitare"
+ PER_imperial_events.71.desc: "In risposta alla nostra lettera di buona volontà a [GER.GetNameDef], [GER.GetLeader] ha espresso interesse a ospitarci a Berlino con la speranza di migliorare i rapporti tra le nostre nuove nazioni. Il viaggio dovrà essere breve, perché abbiamo molti impegni a Teheran, ma varrebbe la pena di tenere [GER.GetNameDef] dalla nostra parte, data la tesa situazione mondiale."
+ PER_imperial_events.71.a: "Ho sentito che la Porta di Brandeburgo è bellissima in questa stagione!"
+
+ PER_imperial_events.72.t: "[GER.GetNameDefCap] è troppo occupata per ospitare"
+ PER_imperial_events.72.desc: "In risposta alla nostra lettera di buona volontà a [GER.GetNameDef], [GER.GetLeader] ha purtroppo declinato la nostra offerta di venire a visitare Berlino. Peccato, sarebbe stata una buona occasione per frequentare un leader potente. Purtroppo non doveva essere."
+ PER_imperial_events.72.a: "Pazienza, allora torniamo al lavoro."
+
+ PER_imperial_events.80.t: "The Situation in [PER.GetNameDef]"
+ PER_imperial_events.80.desc: "Unfortunately, a recent push by the [PER.GetAdjective] army has resulted in numerous losses on our side, particularly as they assert control over a number of our regions. The situation in [PER.GetNameDef] has developed unfavoroubly for us, and we may want to consider consolidating our losses and withdrawing troops from the region. However, this will result in us ceding some lost territory to the [PER.GetAdjective]s."
+ PER_imperial_events.80.a: "Abbiamo problemi più grandi altrove. Ritirate le nostre truppe"
+ PER_imperial_events.80.b: "No! Dobbiamo andare avanti!"
+
+ PER_imperial_events.100.t: "Il trattato di Teheran"
+ PER_imperial_events.100.desc: "After managing to push out the invaders and send them further back into their own lands, we were able to reach out to our enemies to invite their diplomats to Tehran to initiate peace talks. Fortunately, they were receptive to the suggestion, and after hours of discussion, we have agreed that they will cease attacking [PER.GetNameDef] whilst ceding their border territories as a repurcussion."
+ PER_imperial_events.100.a: "Possano non tentare mai più di attaccare."
+
+ PER_imperial_events.101.t: "Failed Negotiations"
+ PER_imperial_events.101.desc: "Dopo essere riusciti a ricacciare gli invasori e a rispingerli nei loro stessi territori, abbiamo potuto contattare i nostri nemici per invitare i loro diplomatici a Teheran e avviare i negoziati di pace. Purtroppo non hanno accolto favorevolmente la nostra proposta, e di conseguenza la guerra prosegue."
+ PER_imperial_events.101.a: "Li spingeremo fino alla loro capitale!"
+
+ PER_imperial_events.110.t: "$PER_imperial_events.80.t$"
+ PER_imperial_events.110.desc: "$PER_imperial_events.80.desc$"
+ PER_imperial_events.110.a: "$PER_imperial_events.80.a$"
+ PER_imperial_events.110.b: "$PER_imperial_events.80.b$"
+
+ PER_imperial_events.111.t: "Mettere in sicurezza i nostri Stati cuscinetto"
+ PER_imperial_events.111.desc: "Dopo essere riusciti a ricacciare i [SOV.GetAdjective] e a rispingerli nei loro stessi territori, abbiamo potuto contattare i nostri nemici per invitare i loro diplomatici a Teheran e avviare i negoziati di pace. Fortunatamente hanno accolto la proposta e, dopo ore di discussione, abbiamo concordato che cederanno i loro territori di confine come compromesso per evitare una lunga guerra."
+ PER_imperial_events.111.a: "Il nostro piano ha funzionato!"
+
+ PER_imperial_events.112.t: "Failed Negotiations"
+ PER_imperial_events.112.desc: "Dopo essere riusciti a ricacciare i [SOV.GetAdjective] e a rispingerli nei loro stessi territori, abbiamo potuto contattare i nostri nemici per invitare i loro diplomatici a Teheran e avviare i negoziati di pace. Purtroppo non hanno accolto favorevolmente la nostra proposta, e di conseguenza la guerra prosegue."
+ PER_imperial_events.112.a: "Li spingeremo fino alla loro capitale!"
+
+ PER_imperial_events.120.t: "[PER.GetNameDefCap] Negotiates Their Surrender"
+ PER_imperial_events.120.desc: "Stamattina abbiamo ricevuto comunicazione dal governo [PER.GetAdjective] con l'intenzione di arrendersi e avviare il processo di capitolazione. Come parte di questo, sono disposti a permetterci di occupare le loro terre mantenendo la monarchia come leader fantoccio. Come dobbiamo rispondere?"
+ PER_imperial_events.120.a: "Sì, mi sembra accettabile"
+ PER_imperial_events.120.b: "Assolutamente no, avanzare verso la capitale."
+
+ PER_imperial_events.121.t: "[ENG.GetNameDefCap] Accepts Our Proposal"
+ PER_imperial_events.121.desc: "Fortunatamente il governo [ENG.GetAdjective] ha accettato di permetterci di continuare a governare [PER.GetNameDef] sotto il suo sguardo attento. Speriamo che ciò porti fine allo spargimento di sangue e alle morti."
+ PER_imperial_events.121.a: "Che sollievo..."
+
+ PER_imperial_events.122.t: "[ENG.GetNameDefCap] Rejects Our Proposal"
+ PER_imperial_events.122.desc: "Purtroppo il governo [ENG.GetAdjective] ha rifiutato la nostra proposta di resa. Ciò significa che dobbiamo continuare a combattere, ma se perderemo, è probabile che ci arrenderemo alle loro condizioni."
+ PER_imperial_events.122.a: "Sono tempi bui..."
+
+ PER_imperial_events.130.t: "[PER.GetNameDefCap] Negotiates Their Surrender"
+ PER_imperial_events.130.desc: "Stamattina abbiamo ricevuto comunicazione dal governo [PER.GetAdjective] con l'intenzione di arrendersi e avviare il processo di capitolazione. Come parte di questo, sono disposti a cederci i loro territori settentrionali e a permetterne l'annessione al nostro paese. Come dobbiamo rispondere?"
+ PER_imperial_events.130.a: "Sì, mi sembra accettabile"
+ PER_imperial_events.130.b: "Assolutamente no, avanzare verso la capitale."
+
+ PER_imperial_events.131.t: "[SOU.GetNameDefCap] Accepts Our Proposal"
+ PER_imperial_events.131.desc: "Fortunatamente il governo [SOU.GetAdjective] ha accettato la nostra proposta. Potremmo aver perso i nostri territori settentrionali, ma almeno abbiamo impedito la continua avanzata dell'esercito [SOU.GetAdjective]..."
+ PER_imperial_events.131.a: "Che sollievo..."
+
+ PER_imperial_events.132.t: "[SOU.GetNameDefCap] Rejects Our Proposal"
+ PER_imperial_events.132.desc: "Purtroppo il governo [SOU.GetAdjective] ha rifiutato la nostra proposta di resa. Ciò significa che dobbiamo continuare a combattere, ma se perderemo, è probabile che ci arrenderemo alle loro condizioni."
+ PER_imperial_events.132.a: "Sono tempi bui..."
+
+ PER_imperial_events.140.t: "[FROM.GetNameDefCap] Declares Independence"
+ PER_imperial_events.140.desc: "[FROM.GetLeader] ha dichiarato che [FROM.GetNameDef] non accetterà più il dominio [ROOT.GetAdjective]. [FROM.GetNameDefCap] desidera mantenere buone relazioni con [ROOT.GetNameDef] se possibile, ma [FROM.GetLeader] dichiara di essere pronto a imbracciare le armi e combattere per la propria indipendenza, se necessario."
+ PER_imperial_events.140.a: "Devono imparare una lezione"
+ PER_imperial_events.140.b: "Abbiamo cose più importanti a cui pensare"
+
+ PER_imperial_events.142.t: "[PER.GetAdjective] Honor Restored"
+ PER_imperial_events.142.desc: "In una svolta piuttosto sorprendente, [FROM.GetLeader] ha accettato la Dichiarazione di Indipendenza [ROOT.GetAdjective]. Da questo momento in poi, [FROM.GetNameDef] non ha alcuna influenza sulla politica [ROOT.GetAdjective], né interna né esterna. Una folla enorme, in festa per la leadership di [ROOT.GetLeader], si è radunata nella piazza principale di [ROOT.Capital.GetCapitalVictoryPointName]."
+ PER_imperial_events.142.a: "Il giogo è scomparso"
+
+ PER_imperial_events.141.t: "The Struggle Resumes"
+ PER_imperial_events.141.desc: "Come previsto, [FROM.getLeader] ha respinto la richiesta di indipendenza formale da [ROOT.GetLeader]. Poiché si trattava di un esito prevedibile, le forze armate [ROOT.GetAdjective] stanno già occupando le posizioni chiave del paese. Questa volta la nazione è molto più preparata."
+ PER_imperial_events.141.a: "Azadi! Combatteremo fino all'ultimo uomo!"
+
+ PER_imperial_events.150.t: "[FROM.GetNameDefCap] Demands White Peace"
+ PER_imperial_events.150.desc: "Con il progredire della guerra, non siamo riusciti a raggiungere gli obiettivi che ci eravamo prefissati nei tempi stabiliti. Per questo di recente abbiamo ricevuto dal governo [FROM.GetAdjective] richieste di porre fine alle ostilità. Potremmo continuare a premere, ma dobbiamo tenere conto delle nostre perdite."
+ PER_imperial_events.150.a: "La situazione non è a nostro favore..."
+ PER_imperial_events.150.b: "Dobbiamo andare avanti! Vinceremo!"
+
+ PER_imperial_events.151.t: "[FROM.GetNameDefCap] Pulls Their Forces"
+ PER_imperial_events.151.desc: "Ottime notizie! [FROM.GetNameDefCap] ha accettato le nostre richieste di pace e ha cominciato a ritirare le proprie truppe dai nostri confini. Abbiamo combattuto a lungo e con determinazione per tenerli a bada, e questo è un giorno da celebrare per gli anni a venire!"
+ PER_imperial_events.151.a: "Va considerata una vittoria!"
+
+ PER_imperial_events.152.t: "[FROM.GetNameDefCap] Refuses to Relent"
+ PER_imperial_events.152.desc: "È un giorno triste. Il nostro nemico ha deciso di continuare ad avanzare nel nostro territorio nonostante le perdite e nonostante le nostre richieste di pace. Se vogliono combattere, combatteranno."
+ PER_imperial_events.152.a: "Si pentiranno di non aver colto l'occasione per ritirarsi!"
+
+ PER_imperial_events.153.t: "[FROM.GetNameDefCap] Calls For Peace"
+ PER_imperial_events.153.desc: "Questa mattina il Gabinetto di Guerra ci ha informati che i nostri alleati, che guidano l'offensiva contro [PER.GetNameDef], esigono che cessiamo le ostilità in attesa delle loro trattative di pace con il nemico. Poiché siamo entrati nel conflitto per sostenere il governo [FROM.GetAdjective], non avrebbe senso continuare a combattere."
+ PER_imperial_events.153.a: "Ritirare immediatamente tutte le truppe."
+
+ PER_imperial_events.160.t: "[FROM.GetNameDefCap] Demands we Surrender"
+ PER_imperial_events.160.desc: "Con il progredire della guerra, non siamo riusciti a raggiungere gli obiettivi che ci eravamo prefissati nei tempi stabiliti. Anzi, quelli che abbiamo tentato di invadere sono riusciti a ricacciarci nei nostri territori. Per questo di recente abbiamo ricevuto dal governo [FROM.GetAdjective] richieste di porre fine alle ostilità. Se ci arrendessimo, [PER.GetNameDef] chiede la cessione dei nostri territori di confine come riparazione. Potremmo continuare a premere, ma dobbiamo tenere conto delle nostre perdite."
+ PER_imperial_events.160.a: "La situazione non è a nostro favore..."
+ PER_imperial_events.160.b: "Dobbiamo andare avanti! Vinceremo!"
+
+ PER_imperial_events.161.t: "[FROM.GetNameDefCap] Pulls Their Forces"
+ PER_imperial_events.161.desc: "Ottime notizie! [FROM.GetNameDefCap] ha accettato le nostre richieste di pace e ha cominciato a ritirare le proprie truppe dai nostri confini. Hanno anche avviato la procedura per cedere a noi i territori di confine vicini. Abbiamo combattuto a lungo e con determinazione per tenerli a bada, e questo è un giorno da celebrare per gli anni a venire!"
+ PER_imperial_events.161.a: "Va considerata una vittoria!"
+
+ PER_imperial_events.162.t: "[FROM.GetNameDefCap] Refuses to Relent"
+ PER_imperial_events.162.desc: "È un giorno triste. Il nostro nemico ha deciso di continuare ad avanzare nel nostro territorio nonostante le perdite e nonostante le nostre richieste di pace. La sua riluttanza a pagare per le proprie trasgressioni è un insulto a tutto ciò che è accaduto qui. Se vogliono combattere, combatteranno."
+ PER_imperial_events.162.a: "Si pentiranno di non aver colto l'occasione per ritirarsi!"
+
+ PER_imperial_events.170.t: "[FROM.GetNameDefCap] Demands we Surrender"
+ PER_imperial_events.170.desc: "Con il progredire della guerra, non siamo riusciti a raggiungere gli obiettivi che ci eravamo prefissati nei tempi stabiliti. Anzi, quelli che abbiamo tentato di invadere sono riusciti a ricacciarci nei nostri territori. Per questo di recente abbiamo ricevuto dal governo [FROM.GetAdjective] richieste di porre fine alle ostilità. Se ci arrendessimo, probabilmente soffriremmo per qualche anno nel pagare le riparazioni di guerra. Potremmo continuare a premere, ma dobbiamo tenere conto delle nostre perdite."
+ PER_imperial_events.170.a: "La situazione non è a nostro favore..."
+ PER_imperial_events.170.b: "Dobbiamo andare avanti! Vinceremo!"
+
+ PER_imperial_events.171.t: "[FROM.GetNameDefCap] Pulls Their Forces"
+ PER_imperial_events.171.desc: "Ottime notizie! [FROM.GetNameDefCap] ha accettato le nostre richieste di pace e ha cominciato a ritirare le proprie truppe dai nostri confini. Le trasgressioni commesse durante questa guerra ci permettono di ottenere risarcimenti per l'invasione. Abbiamo combattuto a lungo e con determinazione per tenerli a bada, e questo è un giorno da celebrare per gli anni a venire!"
+ PER_imperial_events.171.a: "Va considerata una vittoria!"
+
+ PER_imperial_events.172.t: "$PER_imperial_events.162.t$"
+ PER_imperial_events.172.desc: "$PER_imperial_events.162.desc$"
+ PER_imperial_events.172.a: "$PER_imperial_events.162.a$"
+
+ PER_imperial_events.180.t: "[FROM.GetNameDefCap] offre di giurare fedeltà"
+ PER_imperial_events.180.desc: "Stamattina abbiamo ricevuto dal governo [PER.GetAdjective] un'offerta per porre fine alle ostilità, in cambio della possibilità di essere governati come stato fantoccio sotto la nostra supervisione. Ciò porrebbe una rapida fine alla guerra e ci permetterebbe di concentrarci sui nostri obiettivi più grandi."
+ PER_imperial_events.180.a: "È vantaggioso per tutti."
+ PER_imperial_events.180.b: "Non è un'opzione: continuiamo la guerra."
+
+ PER_imperial_events.181.t: "[FROM.GetNameDefCap] accetta le nostre condizioni"
+ PER_imperial_events.181.desc: "Sembra che il governo [FROM.GetAdjective] abbia accettato la nostra offerta e abbia cominciato a redigere i termini della nostra resa. Pur non essendo la situazione ideale, risparmieremmo innumerevoli vite lasciandoci governare sotto il giogo di [FROM.GetNameDef]."
+ PER_imperial_events.181.a: "Una vittoria di Pirro, ma è il meglio che abbiamo."
+
+ PER_imperial_events.182.t: "[FROM.GetNameDefCap] Refuses Our Terms"
+ PER_imperial_events.182.desc: "È un giorno triste. Il nostro nemico ha deciso di continuare ad avanzare nel nostro territorio nonostante le perdite e nonostante le nostre richieste di pace. La sua riluttanza a permetterci di porre fine alla guerra con la sua vittoria è deludente, e non abbiamo altra scelta che continuare a combattere."
+ PER_imperial_events.182.a: "Che peccato..."
+
+ PER_imperial_events.190.t: "[FROM.GetNameDefCap] desidera negoziare i termini della resa"
+ PER_imperial_events.190.desc: "[GetROOTMainInvaderOrNot190]"
+ MainInvader190: "Stamattina abbiamo ricevuto dal governo [PER.GetAdjective] un'offerta per porre fine alle ostilità, in cambio della quale ci concederanno l'accesso a ingenti quantità delle loro risorse naturali. Ciò porrebbe una rapida fine alla guerra e ci permetterebbe di concentrarci sui nostri obiettivi più grandi. Non solo: saremo in una buona posizione per sostenere gli sforzi bellici futuri grazie alle loro concessioni petrolifere."
+ NotMainInvader190: "Stamattina abbiamo ricevuto dal governo [PER.GetAdjective] un'offerta per porre fine alle ostilità. Pur non traendone un vantaggio o un risarcimento immediato, ciò porrebbe una rapida fine alla guerra e ci permetterebbe di concentrarci sui nostri obiettivi più grandi."
+ PER_imperial_events.190.a: "Possiamo accettare queste condizioni"
+ PER_imperial_events.190.b: "Questo non ci è favorevole: continuiamo la guerra."
+
+ PER_imperial_events.191.t: "[FROM.GetNameDefCap] accetta le nostre condizioni"
+ PER_imperial_events.191.desc: "[GetROOTMainInvaderOrNot191]"
+ MainInvader191: "Sembra che il governo [FROM.GetAdjective] abbia accettato la nostra offerta e abbia cominciato a redigere i termini della nostra resa. Ciò significa che perderemo parte delle nostre risorse naturali, ma è molto più favorevole che diventare sudditi a pieno titolo sotto il controllo di [FROM.GetNameDef]."
+ NotMainInvader191: "Sembra che il governo [FROM.GetAdjective] abbia accettato la nostra offerta e abbia cominciato a redigere i termini della nostra resa. Speravamo di non dover arrivare a tanto, ma date le circostanze, questo è il risultato migliore possibile."
+ PER_imperial_events.191.a: "È il meglio che possiamo fare per [PER.GetNameDef]"
+
+ PER_imperial_events.192.t: "[FROM.GetNameDefCap] Refuses Our Terms"
+ PER_imperial_events.192.desc: "[GetROOTMainInvaderOrNot192]"
+ MainInvader192: "È un giorno triste. Il nostro nemico ha deciso di continuare ad avanzare nel nostro territorio nonostante le perdite e nonostante le nostre richieste di pace. La sua riluttanza a permetterci di porre fine alla guerra e di cedere loro le nostre risorse è deludente, e non abbiamo altra scelta che continuare a combattere."
+ NotMainInvader192: "È un giorno triste. Il nostro nemico ha deciso di continuare ad avanzare nel nostro territorio nonostante le perdite e nonostante le nostre richieste di pace. La sua riluttanza a permetterci di porre fine alla guerra è deludente, e ora non abbiamo altra scelta che continuare a combattere."
+ PER_imperial_events.192.a: "Che peccato..."
+
+ PER_imperial_events.200.t: "The Saadabad Pact"
+ PER_imperial_events.200.desc: "[SSB_leader.GetLeader] ha avvicinato [ROOT.GetLeader] con la proposta di firmare un patto di non aggressione reciproca, lasciando aperta la prospettiva di una cooperazione futura. I diplomatici [event_target:SSB_leader.GetAdjective] hanno lavorato duramente alla loro proposta, illustrando nel dettaglio le storie e gli interessi comuni delle nostre due nazioni, seguiti da un appello sentito alla pace tra nazioni fraterne. I negoziati, condotti in un clima piacevole, lasciano però a noi la scelta finale se firmare o meno."
+ PER_imperial_events.200.a: "Certo che firmeremo questo patto di amicizia!"
+ PER_imperial_events.200.b: "Non siamo parenti, [SSB_leader.GetLeader]: non ti conosciamo."
+
+ PER_imperial_events.210.t: "[event_target:SSB_leader.GetName] Demands Our Border Territories!"
+ PER_imperial_events.210.desc: "[event_target:SSB_leader.GetLeader] penned a long-winded letter to [ROOT.GetLeader] informing them of [event_target:SSB_leader.GetAdjective] demands for some of the border territory to be ceded into their hands. Whilst this is clearly an egregious attempt to disrespect our sovereignty, it could also mean that [event_target:SSB_leader.GetNameDef] may take drastic actions to secure these lands if we refuse. How should we proceed?"
+ PER_imperial_events.210.a: "Cede the territory..."
+ PER_imperial_events.210.b: "Non cederanno mai le nostre terre."
+
+ PER_imperial_events.211.t: "[event_target:SSB_leader.GetName] Agrees to our Demands!"
+ PER_imperial_events.211.desc: "This morning we received word from [event_target:SSB_leader.GetNameDef] stating that they reluctantly agree to our demands and have thus began the process of ceding their border territory over to us. Little do they know that this will only serve to aid us in our machinations further down the line."
+ PER_imperial_events.211.a: "Those fools..."
+
+ PER_imperial_events.212.t: "[FROM.GetName] Refuses our Demands!"
+ PER_imperial_events.212.desc: "This morning we received word from [FROM.GetNameDef] stating that they fervantly refuse our demands. Whilst this only presents a small problem in regards to our plans, it just means that we will have to take that territory the old fashioned way."
+ PER_imperial_events.212.a: "Se ne pentiranno."
+
+ PER_imperial_events.220.t: "Election Season"
+ PER_imperial_events.220.desc: "A seguito di un'ampia ristrutturazione del governo [PER.GetAdjective], sono state indette elezioni per permettere al popolo di [PER.GetNameDef] di scegliere il nuovo Primo Ministro. Mentre molti cittadini affluiscono ai seggi in tutto il paese, due candidati spiccano in particolare: Mohammad Mosaddegh e Mohammad Ali Foroughi. Come voterà alla fine la nazione?"
+ PER_imperial_events.220.a: "Mosaddegh è la scelta ovvia"
+ PER_imperial_events.220.b: "Forse Foroughi sarà l'opzione migliore?"
+ PER_imperial_events.220.c: "Kashani aumenterà il sostegno del clero."
+
+ PER_imperial_events.201.t: "[FROM.GetName] firma il Patto di Saadabad"
+ PER_imperial_events.201.desc: "[FROM.GetLeader] ha accolto con grande entusiasmo le nostre proposte per un trattato di amicizia e un patto di non aggressione, e non ha perso tempo a rispondere apponendo le firme sul nostro trattato. Con il loro accordo, siamo un passo più vicini al raggiungimento della pace in patria e nel mondo!"
+ PER_imperial_events.201.a: "Resterete sempre un caro amico di [ROOT.GetNameDef]."
+
+ PER_imperial_events.202.t: "[FROM.GetName] rifiuta il Patto di Saadabad!"
+ PER_imperial_events.202.desc: "[FROM.GetLeader] ha scritto una lunga lettera a [ROOT.GetLeader] per informarlo che l'offerta di un trattato di amicizia e di un patto di non aggressione non valeva la carta e l'inchiostro su cui era stata concepita. [FROM.GetLeader] ha proseguito scrivendo che nulla di meno di un'alleanza formale tra [FROM.GetNameDef] e [ROOT.GetNameDef] sarebbe una perdita di tempo, e che preferirebbe essere esentato da qualsiasi futuro progetto [ROOT.GetAdjective] d'ora in avanti."
+ PER_imperial_events.202.a: "...avresti potuto semplicemente dire 'no'."
+
+ PER_imperial_events.230.t: "Il ritorno della dinastia Qajar"
+ PER_imperial_events.230.desc: "Dopo molti anni di esilio in [ENG.GetNameDef], l'erede presuntivo della dinastia Qajar, Mohammad Hassan Mirza, è ansioso di tornare sul trono di [PER.GetNameDef]. Il dominio della dinastia Pahlavi non ha soddisfatto le aspettative del governo [ENG.GetAdjective], e si spera che riportando l'antica famiglia regnante al potere si assicurino gli interessi [ENG.GetAdjective] nella regione."
+ PER_imperial_events.230.a: "Perché aspettare? Preparate l'incoronazione!"
+ PER_imperial_events.230.b: "È prudente deporre la dinastia Pahlavi."
+ PER_imperial_events.230.c: "Esiliare la dinastia Pahlavi in [SAF.GetNameDef]."
+
+ PER_imperial_events.231.t: "Famiglia Pahlavi rimossa dal potere"
+ PER_imperial_events.231.desc: "Dopo un'attenta deliberazione, la dinastia Pahlavi è stata costretta a lasciare il trono di [PER.GetNameDef]. Nonostante decenni di servizio al paese, è cruciale operare a favore del governo [ENG.GetAdjective]. Pur non avendo più posto nella monarchia [PER.GetAdjective], i Pahlavi mirano comunque a restare presenti negli ambienti politici del paese."
+ PER_imperial_events.231.a: "Eccellente. Dobbiamo ora incoronare il nuovo Scià Qajar."
+
+ PER_imperial_events.232.t: "Pahlavi Family Exiled to [SAF.GetNameDef]."
+ PER_imperial_events.232.desc: "Seguendo il piano per reinsediare la dinastia Qajar sul trono di [PER.GetNameDef], si è deciso che il miglior esito per il futuro del nostro paese fosse esiliare la famiglia Pahlavi in [SAF.GetNameDef]. Ciò ci conquisterà il favore di [ENG.GetNameDef], che forse potremo convincere a concederci maggiore autonomia in futuro."
+ PER_imperial_events.232.a: "Un peccato, ma dobbiamo ora incoronare il nuovo Scià Qajar."
+
+ PER_imperial_events.233.t: "The Coronation of Mohammad Hassan Mirza."
+ PER_imperial_events.233.desc: "Stamattina, durante una sontuosa cerimonia di incoronazione tenutasi a [FROM.Capital.GetCapitalVictoryPointName], Mohammad Hassan Mirza è stato incoronato nuovo Scià di [PER.GetNameDef]. Dopo molti decenni di dominio Pahlavi, un Qajar è di nuovo il monarca regnante di questa grande nazione. I nostri sforzi per restaurare la dinastia Qajar hanno fatto piacere al governo [ENG.GetAdjective], che spera così di avere una presa più forte sui propri interessi in [PER.GetNameDef]."
+ PER_imperial_events.233.a: "Al nostro nuovo Scià!"
+
+ PER_islamic_revolution_events.1.t: "Instabilità all'interno del clero"
+ PER_islamic_revolution_events.1.desc: "Sembra che alcune delle decisioni prese riguardo allo sviluppo del nostro paese abbiano cominciato a irritare alcuni membri del clero. Mentre il loro malcontento continua a covare, dobbiamo agire con cautela per non alienarli ulteriormente."
+ PER_islamic_revolution_events.1.a: "Dobbiamo procedere con cautela."
+
+ PER_islamic_revolution_events.2.t: "I rivoluzionari islamici si agitano"
+ PER_islamic_revolution_events.2.desc: "Le nostre azioni hanno continuato a emarginare il clero e, di conseguenza, molti alti esponenti dell'Islam stanno guadagnando sostegno tra il popolo di [PER.GetNameDef]. Il tempo stringe e rischiamo una possibile rivoluzione. Come dobbiamo procedere?"
+ PER_islamic_revolution_events.2.a: "Reprimere questi rivoluzionari."
+ PER_islamic_revolution_events.2.b: "Placare immediatamente il clero."
+ PER_islamic_revolution_events.2.c: "Let them try!"
+
+ PER_foreign_policy_events.1.t: "Pressure from [FROM.GetNameDef]"
+ PER_foreign_policy_events.1.desc: "Sembra che il governo [FROM.GetAdjective] sia sempre più nervoso riguardo alla nostra situazione diplomatica. Nell'ultima settimana, l'ambasciatore [FROM.GetAdjective] ha incontrato [THIS.GetLeader] non meno di sei volte, e durante l'ultimo round di negoziati ha praticamente lanciato un ultimatum. \n\nO aderiamo con [FROM.GetNameDef] a un patto di difesa accettando \"un certo livello di consultazione negli affari interni\", oppure [FROM.GetNameDef] ricorrerà molto probabilmente a un intervento militare nel nostro paese."
+ PER_foreign_policy_events.1.a: "Combattere sarebbe inutile."
+ PER_foreign_policy_events.1.b: "Let them come!"
+
+ PER_foreign_policy_events.2.t: "[FROM.GetNameDefCap] Refuses"
+ PER_foreign_policy_events.2.desc: "Our attempts to solve our outstanding issues with [FROM.GetNameDef] diplomatically seem to have failed. When our ambassador called on [FROM.GetLeader] for another round of negotiations, he was bruskly told that the [FROM.GetAdjective] had made their position clear, and that there were no further things to discuss."
+ PER_foreign_policy_events.2.a: "Non li spingeremo oltre... per ora."
+ PER_foreign_policy_events.2.b: "Preparare l'invasione di [FROM.GetNameDef]!"
+ PER_foreign_policy_events.2.c: "Dobbiamo preparare un'invasione congiunta con gli [SOU.GetAdjective]"
+
+ PER_foreign_policy_events.3.t: "Invasione anglo-[SOV.GetAdjective] dell'Iran"
+ PER_foreign_policy_events.3.desc: "Abbiamo ricevuto una nota diplomatica da [FROM.GetNameDef], che propone un'operazione militare congiunta contro [PER.GetNameDef]. Il Comando [FROM.GetAdjective] afferma che questa operazione ci permetterà di assicurarci i giacimenti petroliferi iraniani e le nostre linee di rifornimento verso [FROM.GetNameDef], impedendo al contempo una possibile avanzata nemica da [TUR.GetNameDef] attraverso [PER.GetName] verso i giacimenti di Baku e [RAJ.GetNameDef]."
+ PER_foreign_policy_events.3.a: "Dobbiamo garantire il Corridoio persiano!"
+ PER_foreign_policy_events.3.b: "Rispetteremo l'indipendenza [PER.GetAdjective]."
+
+ PER_foreign_policy_events.4.t: "Invasione anglo-[SOV.GetAdjective] dell'Iran"
+ PER_foreign_policy_events.4.desc: "L'ambasciatore [FROM.GetAdjective] ha consegnato una nota con la quale [FROM.GetNameDef] accetta di organizzare e condurre un'operazione militare congiunta contro [PER.GetNameDef]. Sia il Comando [ROOT.GetAdjective] che quello [FROM.GetAdjective] sono convinti che si tratterà di un'operazione rapida ed efficace contro un nemico in inferiorità numerica e tecnologica, che ci permetterà di assicurarci i giacimenti petroliferi iraniani e le linee di rifornimento [FROM.GetAdjective] verso [ROOT.GetNameDef], impedendo al contempo una possibile avanzata nemica da [TUR.GetNameDef] attraverso [PER.GetName] verso i giacimenti di Baku e [RAJ.GetNameDef]."
+ PER_foreign_policy_events.4.a: "Commence preparations!"
+
+ PER_foreign_policy_events.5.t: "The [FROM.GetAdjective] Government Refuses."
+ PER_foreign_policy_events.5.desc: "Dopo numerosi incontri estenuanti tra i diplomatici [ROOT.GetAdjective] e [FROM.GetAdjective], [FROM.GetNameDef] ha deciso di non coinvolgersi nei nostri piani per [PER.GetNameDef]. [FROM.GetLeader] ha perfino osato insinuare che questa proposta non fosse altro che un tentativo di giustificare le nostre ambizioni territoriali. \nPare che dovremo occuparci di [PER.GetNameDef] da soli."
+ PER_foreign_policy_events.5.a: "Always so unreliable..."
+
+ PER_revolution_events.1.t: "Coup Imminent"
+ PER_revolution_events.1.desc: "Stamattina i partiti dell'opposizione hanno formato una coalizione e, dopo essersi infiltrati nel nostro esercito, ora ci hanno dichiarato guerra! Le loro forze si preparano a marciare sul complesso di Saadabad! Dobbiamo prepararci a reagire per proteggere la sovranità di [PER.GetNameDef]!"
+ PER_revolution_events.1.a: "Rally the troops!"
+
+ PER_communist_events.1.t: "Radical Activity Increases"
+ PER_communist_events.1.desc: "I radicali che sostengono l'indipendenza da noi sono stati più attivi negli ultimi giorni. Non è ancora chiaro cosa abbia scatenato questo aumento di attività, ma le autorità locali esprimono preoccupazione per l'ondata di retorica nazionalista e socialista che si diffonde per le strade. Se vogliamo impedire che la situazione degeneri, probabilmente dovremo avviare una repressione."
+ PER_communist_events.1.a: "A concerning development."
+ PER_communist_events_1_tt: "Sblocca le decisioni §Y$PER_anti_gulf_decisions_cat$§! per reprimere la resistenza."
+
+ PER_communist_events.2.t: "Repressione del movimento per l'indipendenza curdo"
+ PER_communist_events.2.desc: "Le autorità [FROM.GetAdjective] hanno organizzato una repressione dei movimenti di indipendenza curda nella regione. I nostri contatti nell'area si sono quindi nascosti o sono fuggiti oltre confine in [ROOT.GetNameDef]."
+ PER_communist_events.2.a: "Raddoppieremo i nostri sforzi."
+
+ PER_communist_events.3.t: "Una rivolta curda potrebbe essere imminente"
+ PER_communist_events.3.desc: "L'attività dei separatisti e dei socialisti curdi ha raggiunto il culmine negli ultimi giorni. Ci sono anche sempre più prove che armi vengano distribuite nel paese in preparazione di una rivolta nelle prossime settimane. Se non agiamo presto, una guerra totale potrebbe diventare inevitabile."
+ PER_communist_events.3.a: "Dobbiamo impedire questa escalation!"
+ PER_communist_events_3_tt: "§RDobbiamo avviare una repressione del dissenso se vogliamo evitare una rivolta curda e una guerra!§!"
+
+ PER_communist_events.4.t: "Aumento della resistenza al confine [PER.GetAdjective]"
+ PER_communist_events.4.desc: "Negli ultimi giorni c'è stato un marcato aumento della resistenza alla nostra occupazione dei territori vicini al confine [PER.GetAdjective]. Sebbene non sia ancora chiaro il motivo, cresce la preoccupazione che qualcuno stia fomentando sentimenti anti-[ROOT.GetAdjective] nella speranza di indebolire la nostra presenza nella zona."
+ PER_communist_events.4.a: "Chi c'è dietro?"
+ PER_communist_events_4_tt: "§RI nostri stati nel Golfo Persico potrebbero registrare una maggiore resistenza nei prossimi mesi!§!"
+
+PER_communist_events.5.t: "Persian Gulf Crisis"
+PER_communist_events.5.desc: "Sembra che gran parte del recente fermento nel Golfo Persico e nelle aree circostanti abbia origine in [FROM.GetNameDef]. Dopo una serie di vittorie strategiche nella regione, sembra che si sentano ora abbastanza sicuri da compiere la loro mossa più audace. In un severo avvertimento al nostro governo, il regime [FROM.GetAdjective] ha chiesto il nostro ritiro completo dalla penisola arabica e dal Golfo Persico, arrivando a indicare la disponibilità a bloccare il Golfo qualora non ci conformassimo. " 
+PER_communist_events.5.a: "Ci ritireremo, con protesta."
+PER_communist_events.5.b: "Loro e di chi è la marina?"
+
+PER_communist_events.6.t: "[FROM.GetNameDefCap] Agrees to Withdraw"
+PER_communist_events.6.desc: "Nonostante molta retorica diplomatica, le forze [FROM.GetAdjective] hanno cominciato a ritirarsi dalla regione. Si tratta di una grande vittoria strategica per il nostro governo, accolta da molti nel mondo come un segno del declino coloniale." 
+PER_communist_events.6.a: "Il nostro lavoro non è ancora finito!"
+
+PER_communist_events.7.t: "[FROM.GetNameDefCap] Refuses to Withdraw"
+PER_communist_events.7.desc: "Come prevedibile, gli ostinati sciocchi di [FROM.Capital.GetCapitalVictoryPointName] hanno rifiutato di ritirarsi dalle aree contese del Golfo Persico e dell'Arabia. Sembra che pensino che ci manchi la determinazione per attuare le nostre minacce di bloccare le rotte marittime come conseguenza delle loro azioni." 
+PER_communist_events.7.a: "Allora dimostreremo la nostra determinazione."
+PER_communist_events.7.b: "Non possiamo permetterci di intensificare."
+
+PER_communist_events.8.t: "[FROM.GetNameDefCap] Blockades Persian Gulf"
+PER_communist_events.8.desc: "In una marcata escalation della crisi del Golfo, [FROM.GetNameDef] ha messo in atto le sue minacce e ha iniziato a bloccare il traffico civile marittimo e aereo nella zona. Inoltre, i servizi di intelligence indicano che le loro forze armate hanno alzato il livello di prontezza in previsione di un conflitto con le nostre forze." 
+PER_communist_events.8.a: "Prepare the gunboats."
+PER_communist_events.8.b: "Hanno fatto capire il loro punto, ordinate il ritiro."
+
+PER_communist_events.9.t: "[FROM.GetNameDefCap] Softens Rhetoric"
+PER_communist_events.9.desc: "Sembra che la recente spavalderia di [FROM.GetNameDef] sia stata infranta dal nostro incrollabile impegno a difendere i nostri interessi nella zona. In un discorso umiliante, [FROM.GetLeader] ha confermato il proprio incrollabile desiderio di mantenere la pace nella regione. È probabile che i loro alleati siano sconcertati per l'apparente abbandono dei principi [FROM.GetAdjective]." 
+PER_communist_events.9.a: "Questo darà loro una lezione."
+
+PER_communist_events.10.t: "[FROM.GetNameDefCap] Sends the Navy"
+PER_communist_events.10.desc: "Ogni possibilità di trovare una soluzione diplomatica alla crisi del Golfo in corso è svanita dopo che [FROM.GetNameDef] ha deciso di inviare una task force navale per rompere il nostro blocco nella regione. Se vogliamo mantenere un certo elemento di sorpresa, dovremmo lanciare subito un attacco preventivo. In caso contrario, probabilmente dovremmo tornare a scendere la scala dell'escalation." 
+PER_communist_events.10.a: "Colpiremo mentre abbiamo il vantaggio."
+PER_communist_events.10.b: "È ora di ingoiare il rospo."
+
+PER_communist_events.11.t: "[FROM.GetNameDefCap] Requests Military Technology"
+PER_communist_events.11.desc: "Il governo di [FROM.GetNonIdeologyName] ha richiesto supporto ingegneristico per lo sviluppo di tecnologie anti-nave, in modo da poter elaborare adeguate contromisure contro la minaccia delle potenze coloniali nel Golfo Persico. Si sono impegnati a condividere con noi ogni futuro sviluppo."
+PER_communist_events.11.a: "La loro sicurezza è importante per la nostra."
+PER_communist_events.11.b: "Non scambieremo segreti di stato."
+
+PER_communist_events.12.t: "[FROM.GetNameDefCap] accetta il trasferimento tecnologico"
+PER_communist_events.12.desc: "I nostri ingegneri attendono con impazienza l'arrivo dei progetti e della ricerca riservati [FROM.GetAdjective], in seguito alla decisione [FROM.GetAdjective] di condividere con noi alcune tecnologie militari. Questo accelererà notevolmente i nostri progetti."
+PER_communist_events.12.a: "Excellent!"
+
+PER_communist_events.13.t: "[FROM.GetNameDefCap] Rejects Technology Transfer"
+PER_communist_events.13.desc: "Il governo [FROM.GetAdjective] ha respinto la nostra richiesta di una tecnologia che ci avrebbe aiutato a difendere meglio il Golfo Persico dalle potenze navali esterne. È un duro colpo per i nostri ingegneri, ma sono decisi a proseguire lo sviluppo da soli."
+PER_communist_events.13.a: "Riusciremo senza di loro."
+
+PER_communist_events.14.t: "[FROM.GetNameDefCap] Delivers Design"
+PER_communist_events.14.desc: "Come concordato con [FROM.GetNameDef], ci hanno consegnato il progetto di un'arma che ritengono in grado di cacciare gli imperialisti dal Golfo Persico. Resta da vedere se il progetto sarà efficace per le nostre esigenze."
+PER_communist_events.14.a: "Meno male che hanno mantenuto la parola."
+
+PER_communist_events.20.t: "Il popolo [KUR.GetAdjective] chiede autonomia"
+PER_communist_events.20.desc: "Nel tentativo di contrastare gli sforzi di detribalizzazione e una richiesta generale di maggiore autonomia, il neonato Partito Democratico del Kurdistan ha formalmente chiesto di funzionare come una Repubblica Socialista separata all'interno di [SOU.GetNameDef]. Dobbiamo fare una scelta. Possiamo mantenere il controllo di questa regione noi stessi, oppure consegnarla al popolo [KUR.GetAdjective]."
+PER_communist_events.20.a: "Concedete loro l'autonomia."
+PER_communist_events.20.b: "Queste terre devono restare sotto la nostra giurisdizione."
+
+PER_fascist_events.1.t: "Imperial Council Convenes"
+PER_fascist_events.1.desc: "Il Consiglio Imperiale si è riunito per decidere chi debba ricevere il prestigioso incarico di Scià. Alcuni sostengono il ripristino della dinastia Qajar, altri propongono di mantenere un Pahlavi sul trono per garantire legittimità agli occhi del popolo. Nel frattempo, i lealisti del partito sostengono l'istituzione di una nuova dinastia."
+PER_fascist_events.1.a: "Un Pahlavi fantoccio ci va bene."
+PER_fascist_events.1.b: "Una nuova dinastia per un nuovo Iran."
+
+
+
+### Iraq Events ###
+
+ IRQ_political_events.10.t: "[FROM.GetNonIdeologyName] Revokes Treaty"
+ IRQ_political_events.10.desc: "Il Trattato anglo-iracheno fu negoziato nel 1930 per consentire alla giovane nazione una maggiore autonomia, mantenendola però sostanzialmente vincolata alla nostra politica estera. Il governo ha ora revocato il trattato e pretende che ci ritiriamo completamente dal territorio [FROM.GetAdjective]. Data la nostra dipendenza dal petrolio della regione, ciò potrebbe mettere a rischio la nostra intera sicurezza nazionale, se il governo [FROM.GetAdjective] decidesse di interrompere le forniture."
+ IRQ_political_events.10.a: "Interverremo e restituiremo il potere ai nostri amici."
+ IRQ_political_events.10.b: "Presentare una protesta diplomatica."
+
+ IRQ_political_events.11.t: "[FROM.GetNameDef] Issues Diplomatic Protest"
+ IRQ_political_events.11.desc: "Con nostra sorpresa, il governo [FROM.GetAdjective] si è limitato a presentare al nostro ambasciatore una protesta diplomatica dal tono severo in merito al nostro ritiro dal Trattato anglo-iracheno. Sembra che, per il momento, non dobbiamo temere serie conseguenze da parte dei [FROM.GetAdjective]."
+ IRQ_political_events.11.a: "Una vittoria per il mondo arabo!"
+ 
+ IRQ_political_events.12.t: "[FROM.GetNameDefCap] Demands Territory"
+ IRQ_political_events.12.desc: "Il governo di [FROM.GetNameDef] ci ha chiesto di cedere il nostro territorio occidentale, dove è presente una significativa minoranza araba. Sostengono che ciò sia necessario per proteggere gli arabi della zona. Tuttavia, le stesse aree ospitano anche una notevole quantità di infrastrutture petrolifere, che probabilmente gioverebbero alla loro economia. Se rifiutiamo questo ultimatum, sembra probabile che cerchino di prendere la terra con la forza."
+ IRQ_political_events.12.a: "Difenderemo il nostro territorio."
+ IRQ_political_events.12.b: "Non vale una guerra."
+ 
+ IRQ_political_events.13.t: "[FROM.GetNameDefCap] accetta di trasferire il territorio"
+ IRQ_political_events.13.desc: "Il governo [FROM.GetNameDefCap] ha accettato di trasferire il territorio che avevamo richiesto. Anche se il nostro esercito era pronto a combattere per la regione, sembra che abbiamo vinto senza combattere."
+ IRQ_political_events.13.a: "Un'altra vittoria per il mondo arabo."
+ 
+ IRQ_political_events.14.t: "[FROM.GetNameDefCap] rifiuta di trasferire il territorio"
+ IRQ_political_events.14.desc: "Il governo [FROM.GetNameDefCap] ha rifiutato di trasferire il territorio che avevamo richiesto. Sembra che dovremo contare sulle nostre forze armate se vogliamo liberare la regione dal dominio [FROM.GetAdjective]."
+ IRQ_political_events.14.a: "Allora lo prenderemo con la forza."
+ IRQ_political_events.14.b: "Hanno scoperto il nostro bluff."
+ 
+ IRQ_political_events.15.t: "Tensions with [FROM.GetNameDef] Recede"
+ IRQ_political_events.15.desc: "Sembra che le forze armate [FROM.GetAdjective] stiano smobilitando dallo stato di massima allerta lungo il confine. Anche se eravamo pronti a difendere il nostro territorio, è un sollievo accogliere la notizia che la guerra è stata evitata, almeno per ora."
+ IRQ_political_events.15.a: "A relief indeed."
+ 
+ IRQ_political_events.16.t: "[FROM.GetNameDefCap] Requests Control of [455.GetName]"
+ IRQ_political_events.16.desc: "Dopo aver dimostrato la loro lealtà nei nostri confronti eliminando dagli ufficiali militari quelli con simpatie per la [GER.GetAdjective], il governo [FROM.GetAdjective] ha chiesto di poter integrare il vicino stato di [455.GetName]. I legami tra le famiglie reali di entrambe le nazioni esistono già e ciò ci solleverebbe da parte del carico amministrativo."
+ IRQ_political_events.16.a: "Li premieremo, purché la popolazione locale non abbia obiezioni."
+ IRQ_political_events.16.b: "Non ci si può fidare. "
+ 
+ IRQ_political_events.17.t: "[FROM.FROM.GetNonIdeologyName] vuole governarci"
+ IRQ_political_events.17.desc: "[FROM.FROM.GetNonIdeologyName] sta cercando di ampliare le proprie responsabilità all'interno della sfera d'influenza [FROM.GetAdjective] assumendo l'amministrazione di [ROOT.GetNameDef]. Se accettiamo, non risponderemo più direttamente agli [FROM.GetAdjective], ma continueremo a mancare dei mezzi per agire in modo indipendente sulla scena mondiale."
+ IRQ_political_events.17.a: "Questo è un cambiamento gradito."
+ IRQ_political_events.17.b: "Siamo soddisfatti della situazione attuale."
+ 
+ IRQ_political_events.18.t: "[FROM.GetNameDefCap] Agrees to Transfer"
+ IRQ_political_events.18.desc: "Oggi è un giorno di gioia per la nostra nazione, poiché assumiamo ufficialmente il controllo dell'amministrazione di [455.GetName]. Questo segna un passo importante verso l'unificazione del mondo arabo sotto il nostro dominio. "
+ IRQ_political_events.18.a: "Time to celebrate!"
+ 
+ IRQ_political_events.19.t: "[FROM.GetNameDefCap] Rejects Transfer"
+ IRQ_political_events.19.desc: "A causa di una serie di complicazioni, [FROM.GetNameDef] ha respinto il nostro piano di assumere la responsabilità di [455.GetName]. Sembra che, nonostante tutti i nostri sforzi per compiacere gli [FROM.GetAdjective], continuino a guardarci con disprezzo e diffidenza."
+ IRQ_political_events.19.a: "Un giorno nefasto per [ROOT.GetNonIdeologyName] e [455.GetName]."
+ 
+ IRQ_political_events.20.t: "L'amministrazione di [FROM.GetNameDef] respinge la proposta"
+ IRQ_political_events.20.desc: "Il governo [FROM.GetAdjective] ha respinto il piano di trasferire la responsabilità del loro paese a [IRQ.GetNonIdeologyName]. Pensavamo che ciò li avrebbe soddisfatti, ma sembra che preferiscano restare con il diavolo che conoscono."
+ IRQ_political_events.20.a: "Sorprendente, senza dubbio."
+ 
+ IRQ_political_events.21.t: "[FROM.GetNameDefCap] Demands Control of [454.GetName]"
+ IRQ_political_events.21.desc: "Il governo di [FROM.GetNameDef] ha chiesto il nostro immediato ritiro da [PAL.GetName] in seguito alle recenti violenze nel territorio. Sostengono di essere più adatti a gestire l'amministrazione del mandato e che il nostro modo di gestirlo danneggia i loro fratelli arabi. Sebbene il ritiro sarebbe vantaggioso per il nostro esercito, i danni diplomatici potrebbero essere ingenti."
+ IRQ_political_events.21.a: "Organizzeremo il trasferimento, ma consulteremo prima la popolazione locale."
+ IRQ_political_events.21.b: "Hanno dimenticato il loro posto."
+ 
+ IRQ_political_events.22.t: "[FROM.FROM.GetNonIdeologyName] progetta di prendere il controllo"
+ IRQ_political_events.22.desc: "Il governo [FROM.GetAdjective] sta pianificando di ritirarsi da [ROOT.GetName] e di affidarne l'amministrazione a [IRQ.GetNameDef]. A meno che non prendiamo subito provvedimenti per ostacolare il processo, nel giro di pochi giorni riceveremo ordini da [IRQ.Capital.GetCapitalVictoryPointName]."
+ IRQ_political_events.22.a: "La situazione attuale è insostenibile..."
+ IRQ_political_events.22.b: "Abbiamo una nostra agenda."
+ 
+ IRQ_political_events.23.t: "[ENG.GetNameDefCap] Agrees to Transfer"
+ IRQ_political_events.23.desc: "Riconoscendo che la situazione era insostenibile per le loro forze, il governo [ENG.GetAdjective] ha accettato di ritirarsi da [454.GetName] e ha affidato a noi l'autorità sulla regione."
+ IRQ_political_events.23.a: "Oggi ha vinto la solidarietà araba."
+ 
+ IRQ_political_events.24.t: "[FROM.GetNameDefCap] Rejects Transfer"
+ IRQ_political_events.24.desc: "A causa di una serie di complicazioni, [FROM.GetNameDef] ha respinto il nostro piano di assumere la responsabilità di [454.GetName]. Pur avendo offerto un'opzione che avrebbe consentito agli [ENG.GetAdjective] di ritirarsi pacificamente dalla regione, hanno scelto di proseguire la loro sanguinosa e costosa occupazione dell'area, a qualunque costo."
+ IRQ_political_events.24.a: "Oggi il mondo arabo piange."
+ IRQ_political_events.24.b: "Non lo tollereremo. La nostra collaborazione con [FROM.GetNameDefCap] è finita."
+
+ IRQ_political_events.25.t: "L'amministrazione di [FROM.GetNameDef] respinge la proposta"
+ IRQ_political_events.25.desc: "Il governo [FROM.GetAdjective] ha respinto il piano di trasferire la responsabilità del loro paese a [IRQ.GetNonIdeologyName]. Pensavamo che ciò li avrebbe soddisfatti, ma sembra che preferiscano restare con il diavolo che conoscono."
+ IRQ_political_events.25.a: "Imperialist lackeys"
+ 
+ IRQ_political_events.26.t: "[FROM.GetNameDefCap] Offers Federation Membership"
+ IRQ_political_events.26.desc: "I diplomatici di [FROM.GetNameDef] ci hanno offerto l'adesione alla loro federazione. Non c'è dubbio che aderire porterebbe vantaggi economici e di sicurezza, ma dovremmo rinunciare a gran parte della nostra autonomia."
+ IRQ_political_events.26.a: "Siamo più forti insieme."
+ IRQ_political_events.26.b: "Non ci interessa in questo momento."
+ IRQ_political_events.26.c: "Non cederemo mai la nostra sovranità!"
+ 
+ IRQ_political_events.27.t: "[FROM.GetNameDefCap] accetta di aderire alla federazione"
+ IRQ_political_events.27.desc: "[FROM.GetNameDefCap] ha saggiamente deciso di accettare l'adesione alla federazione. I nostri funzionari pubblici e diplomatici stanno predisponendo tutti i preparativi per un rapido processo di integrazione."
+ IRQ_political_events.27.a: "Siamo più forti insieme."
+ 
+ IRQ_political_events.28.t: "[FROM.GetNameDefCap] Rejects Federation Membership"
+ IRQ_political_events.28.desc: "[FROM.GetNameDefCap] ha stoltamente deciso di rifiutare l'adesione alla federazione. Tuttavia, non hanno indicato di essere contrari a un'adesione futura, in un momento in cui il loro popolo potrebbe essere più ricettivo."
+ IRQ_political_events.28.a: "Forse cambieranno idea?"
+
+ IRQ_political_events.29.t: "[FROM.GetNameDefCap] Opposes Federation"
+ IRQ_political_events.29.desc: "[FROM.GetNameDefCap] ha respinto con durezza la nostra offerta di adesione alla federazione. Insistono che non accetteranno mai volontariamente un simile accordo, per via delle preoccupazioni sull'impatto che avrebbe sul loro paese."
+ IRQ_political_events.29.a: "Quanto sono miopi..."
+ rejected_hashemite_federation_tt: "§RNon potremo più invitare [FROM.GetNameDef] nella nostra federazione!§!"
+ IRQ_regent_turned_down_absolute_powers: "§YAbd Al-Ilah§! ha rifiutato l'opportunità di ripristinare la monarchia assoluta"
+
+# Demand Leb
+ IRQ_political_events.30.t: "[FROM.GetNameDef] Demands Control of [553.GetName]"
+ IRQ_political_events.30.desc: "Il governo di [FROM.GetNameDef] ha avanzato un'audace richiesta affinché rinunciamo al controllo del Libano, appellandosi al proprio dovere di proteggere e unire i popoli arabi della regione. Pur inquadrando le proprie pretese nel linguaggio del panarabismo, è chiaro che la posizione strategica e il potenziale economico del territorio, compresi i suoi porti e le infrastrutture, sono al centro delle loro ambizioni. Se rifiutiamo le loro richieste, è improbabile che lascino correre la questione."
+ IRQ_political_events.30.a: "Non possiamo permetterci un'altra guerra."
+ IRQ_political_events.30.b: "They're bluffing."
+ 
+ IRQ_political_events.31.t: "[FROM.GetNameDefCap] Demands Control of [553.GetName]"
+ IRQ_political_events.31.desc: "Il governo di [FROM.GetNameDef] ha chiesto il nostro immediato ritiro da [PAL.GetName] in seguito alle recenti violenze nel territorio. Sostengono di essere più adatti a gestire l'amministrazione del mandato e che il nostro modo di gestirlo danneggia i loro fratelli arabi. Sebbene il ritiro sarebbe vantaggioso per il nostro esercito, i danni diplomatici potrebbero essere ingenti."
+ IRQ_political_events.31.a: "Organizzeremo il trasferimento, ma consulteremo prima la popolazione locale."
+ IRQ_political_events.31.b: "Hanno dimenticato il loro posto."
+ 
+ IRQ_political_events.32.t: "[FROM.FROM.GetNonIdeologyName] progetta di prendere il controllo"
+ IRQ_political_events.32.desc: "Il governo [FROM.GetAdjective] sta pianificando di ritirarsi da [ROOT.GetName] e di affidarne l'amministrazione a [IRQ.GetNameDef]. A meno che non prendiamo subito provvedimenti per ostacolare il processo, nel giro di pochi giorni riceveremo ordini da [IRQ.Capital.GetCapitalVictoryPointName]."
+ IRQ_political_events.32.a: "La situazione attuale è insostenibile..."
+ IRQ_political_events.32.b: "Abbiamo una nostra agenda."
+ 
+ IRQ_political_events.33.t: "[ENG.GetNameDefCap] Agrees to Transfer"
+ IRQ_political_events.33.desc: "Riconoscendo che la situazione era insostenibile per le loro forze, il governo [ENG.GetAdjective] ha accettato di ritirarsi da [454.GetName] e ha affidato a noi l'autorità sulla regione."
+ IRQ_political_events.33.a: "Oggi ha vinto la solidarietà araba."
+ 
+ IRQ_political_events.34.t: "[FROM.GetNameDefCap] Rejects Transfer"
+ IRQ_political_events.34.desc: "A causa di una serie di complicazioni, [FROM.GetNameDef] ha respinto il nostro piano di assumere la responsabilità di [553.GetName]. Pur avendo offerto un'opzione che avrebbe consentito agli [ENG.GetAdjective] di ritirarsi pacificamente dalla regione, hanno scelto di proseguire la loro sanguinosa e costosa occupazione dell'area, a qualunque costo."
+ IRQ_political_events.34.a: "Oggi il mondo arabo piange."
+ 
+ IRQ_political_events.35.t: "L'amministrazione di [FROM.GetNameDef] respinge la proposta"
+ IRQ_political_events.35.desc: "Il governo [FROM.GetAdjective] ha respinto il piano di trasferire la responsabilità del loro paese a [IRQ.GetNonIdeologyName]. Pensavamo che ciò li avrebbe soddisfatti, ma sembra che preferiscano restare con il diavolo che conoscono."
+ IRQ_political_events.35.a: "Imperialist lackeys"
+ 
+ IRQ_political_events.40.t: "[FROM.GetNameDefCap] Requests Syria"
+ IRQ_political_events.40.desc: "Il governo di [FROM.GetNameDef] ha formalmente chiesto che trasferiamo il controllo della Siria alla loro autorità. Sostengono che la Siria, come parte integrante del mondo arabo, dovrebbe essere unita a [FROM.GetNameDef] sotto un'unica amministrazione per garantire stabilità e prosperità alla regione. Pur presentando la richiesta come un passo verso l'unità panaraba, cedere la Siria ridurrebbe in modo significativo la nostra influenza in Medio Oriente. Rifiutare la loro proposta potrebbe incrinare ulteriormente i rapporti e portare a un'escalation."
+ IRQ_political_events.40.a: "Non abbiamo molta scelta."
+ IRQ_political_events.40.b: "Absolutely not!"
+ 
+ IRQ_political_events.41.t: "[FROM.GetNameDefCap] intende trasferirci"
+ IRQ_political_events.41.desc: "In uno sviluppo sorprendente, il governo di [FROM.GetNameDef] ha accettato di trasferire l'autorità su di noi a [FROM.FROM.GetNameDef]. Molti nel nostro governo si chiedono se questo accordo rifletta davvero i nostri interessi o se siamo usati come pedine in un più ampio gioco geopolitico. È giunto il momento di decidere se accettare questo trasferimento o opporci all'imposizione di un controllo straniero."
+ IRQ_political_events.41.a: "Ne usciremo meglio."
+ IRQ_political_events.41.b: "La situazione attuale ci va bene."
+ 
+ IRQ_political_events.42.t: "[FROM.GetNameDefCap] Rejects Request"
+ IRQ_political_events.42.desc: "Il governo di [FROM.GetNameDef] ha respinto in modo netto la nostra proposta di trasferire la Siria alla nostra autorità, liquidando la nostra visione di unità araba e di stabilità regionale. Questo rifiuto mina gli sforzi per consolidare il mondo arabo e nega al popolo siriano la possibilità di entrare a far parte di uno stato più forte e unito. La domanda ora è se proseguire i canali diplomatici o prepararsi a una soluzione più energica di questa controversia."
+ IRQ_political_events.42.a: "Non dobbiamo insistere sulla questione."
+ IRQ_political_events.42.b: "Abbiamo altri modi per prendere la terra."
+ 
+ IRQ_political_events.43.t: "[FROM.GetNameDefCap] Agrees to Request"
+ IRQ_political_events.43.desc: "[FROM.GetNameDef] ha accettato la nostra proposta di trasferire la Siria alla nostra autorità, segnando un passo significativo verso l'unificazione del mondo arabo. Questo storico accordo rafforza la nostra posizione di guida nella regione e ci avvicina alla realizzazione della visione di una nazione araba unita e prospera."
+ IRQ_political_events.43.a: "Excellent!"
+ 
+ IRQ_political_events.50.t: "[FROM.GetNameDefCap] Requests Kuwait"
+ IRQ_political_events.50.desc: "Il governo di [FROM.GetNameDef] ha formalmente chiesto che trasferiamo il controllo del Kuwait alla loro autorità. Sostengono che il Kuwait, come parte integrante del mondo arabo, dovrebbe essere unito a [FROM.GetNameDef] sotto un'unica amministrazione per garantire stabilità e prosperità alla regione. Pur presentando la richiesta come un passo verso l'unità panaraba, cedere il Kuwait ridurrebbe in modo significativo la nostra influenza in Medio Oriente. Rifiutare la loro proposta potrebbe incrinare ulteriormente i rapporti e portare a un'escalation."
+ IRQ_political_events.50.a: "Non abbiamo molta scelta."
+ IRQ_political_events.50.b: "Absolutely not!"
+ 
+ IRQ_political_events.51.t: "[FROM.GetNameDefCap] intende trasferirci"
+ IRQ_political_events.51.desc: "In uno sviluppo sorprendente, il governo di [FROM.GetNameDef] ha accettato di trasferire l'autorità su di noi a [FROM.FROM.GetNameDef]. Molti nel nostro governo si chiedono se questo accordo rifletta davvero i nostri interessi o se siamo usati come pedine in un più ampio gioco geopolitico. È giunto il momento di decidere se accettare questo trasferimento o opporci all'imposizione di un controllo straniero."
+ IRQ_political_events.51.a: "Ne usciremo meglio."
+ IRQ_political_events.51.b: "La situazione attuale ci va bene."
+
+ IRQ_political_events.52.t: "[FROM.GetNameDefCap] Rejects Request"
+ IRQ_political_events.52.desc: "Il governo di [FROM.GetNameDef] ha respinto in modo netto la nostra proposta di trasferire il Kuwait alla nostra autorità, liquidando la nostra visione di unità araba e di stabilità regionale. Questo rifiuto mina gli sforzi per consolidare il mondo arabo e nega al popolo kuwaitiano la possibilità di entrare a far parte di uno stato più forte e unito. La domanda ora è se proseguire i canali diplomatici o prepararsi a una soluzione più energica di questa controversia."
+ IRQ_political_events.52.a: "Non dobbiamo insistere sulla questione."
+ IRQ_political_events.52.b: "Abbiamo altri modi per prendere la terra."
+
+ IRQ_political_events.53.t: "[FROM.GetNameDefCap] Agrees to Request"
+ IRQ_political_events.53.desc: "[FROM.GetNameDef] ha accettato la nostra proposta di trasferire il Kuwait alla nostra autorità, segnando un passo significativo verso l'unificazione del mondo arabo. Questo storico accordo rafforza la nostra posizione di guida nella regione e ci avvicina alla realizzazione della visione di una nazione araba unita e prospera."
+ IRQ_political_events.53.a: "Excellent!"
+
+ IRQ_political_events.60.t: "[FROM.GetNameDefCap] Offers Peace"
+ IRQ_political_events.60.desc: "Sotto la crescente pressione degli Alleati, gli usurpatori di [FROM.GetNonIdeologyName] hanno proposto un accordo di pace. Offrono di ripristinare il reggente e di riaffermare la nostra autorità, in cambio della fine delle ostilità e del mantenimento della loro integrità territoriale. Pur riconoscendo l'inutilità di ulteriori resistenze, la proposta segna un'inversione significativa delle ambizioni del Golden Square e potrebbe generare malcontento tra i loro sostenitori."
+ IRQ_political_events.60.a: "Very well."
+ IRQ_political_events.60.b: "Non ci si può fidare."
+
+ IRQ_political_events.61.t: "[FROM.GetNameDefCap] Accepts Peace Deal"
+ IRQ_political_events.61.desc: "[FROM.GetNameDefCap] ha accettato la nostra proposta di pace. Le condizioni ci obbligano a sottometterci all'autorità [FROM.GetAdjective], ponendo fine al conflitto. Sebbene la guerra sia finita, questa decisione potrebbe innescare agitazioni interne, poiché coloro che hanno combattuto per la sovranità e l'indipendenza dovranno fare i conti con il ripristino del controllo straniero sulla nazione."
+ IRQ_political_events.61.a: "Almeno possiamo porre fine allo spargimento di sangue."
+
+ IRQ_political_events.62.t: "[FROM.GetNameDefCap] Rejects Peace Deal"
+ IRQ_political_events.62.desc: "[FROM.GetNameDefCap] ha respinto la nostra proposta di pace, insistendo su una resa completa senza compromessi. Con i negoziati falliti, il conflitto proseguirà e dovremo affrontare l'intera potenza delle forze alleate. La strada che ci attende sarà irta di difficoltà, ma la nostra determinazione a ottenere l'indipendenza resta salda."
+ IRQ_political_events.62.a: "Allora combatteremo fino all'amaro fine."
+
+ IRQ_political_events.70.t: "$IRQ_bakr_sidqi$ Survives Assassination Attempt"
+ IRQ_political_events.70.desc: "In Mosul earlier today, $IRQ_bakr_sidqi$ was a target in an assassination attempt carried out by corporal Abdullah Al-Talafari, when the young man pulled a gun on Sidqi and his right hand man Muhmmad Ali Jawad. In the attempt, Jawad was heavily injusred, but Sidqi got out without a scratch."
+ IRQ_political_events.70.a: "Quanta fortuna può avere un uomo?"
+
+ IRQ_political_events.71.t: "Legitimizing Our Rule"
+ IRQ_political_events.71.desc: "Many in put nation still do not accept the Golden Square as their legitimate rulers, and regard us as usurpers and illegitimate scoundrels. In order to sole this issue, our ministers have come up with a few solutions. Either we simply ignore the people's calls, and hope they will fade with time, or we instate the Emir of Taif as a new regent for Faisal II. There is however always the option of reforming into a republic, though that might be widely unpopular among our religious population..."
+ IRQ_political_events.71.a: "Siamo già abbastanza legittimi"
+ IRQ_political_events.71.b: "$IRQ_sharaf_bin_rajeh$ will do"
+ IRQ_political_events.71.c: "Ci serve un presidente, non un re!"
+
+ IRQ_political_events.72.t: "La morte di Ghazi I"
+ IRQ_political_events.72.desc: "Sono giunte notizie che oggi il nostro grande re, Ghazi I, è tragicamente morto in un incidente d'auto mentre guidava la sua auto sportiva a Baghdad. Alcuni sostengono che sia stato un semplice incidente, altri ipotizzano che sia avvenuto per ordine di Nuri al-Said, a causa dei piani del re per l'unificazione con il Kuwait, ma nessuno lo sa con certezza. Una cosa è chiara: ora qualcuno deve raccogliere la fiaccola e prendere il suo posto."
+ IRQ_political_events.72.a: "Abd Al-Ilah assumerà la reggenza"
+ IRQ_political_events.72.b: "Faisal II dovrebbe sostituirlo direttamente!"
+
+ IRQ_political_events.73.t: "Cresce il sostegno al governo assoluto hashemita"
+ IRQ_political_events.73.desc: "A causa delle recenti processioni funebri per il defunto Ghazi I, il sentimento monarchico è cresciuto mentre il popolo piange. Questo offre ad Abd Al-Ilah l'occasione di ridimensionare il potere dei primi ministri, che da tempo minano il nostro governo assoluto, come primo passo per restaurare pienamente il dominio hashemita in Arabia."
+ IRQ_political_events.73.a: "Abd Al-Ilah rivendicherà il diritto di nascita hashemita"
+ IRQ_political_events.73.b: "È imperativo che manteniamo la natura costituzionale della nostra monarchia!"
+
+ IRQ_political_events.74.t: "[FROM.GetName] Invites Oil Delegation"
+ IRQ_political_events.74.desc: "I nostri nuovi amici [FROM.GetAdjective] propongono una missione di magnati del petrolio e dirigenti industriali per sollecitare investimenti nei loro vasti giacimenti di risorse. L'accordo sarà suggellato da un primo scambio reciprocamente vantaggioso: armi in cambio di petrolio."
+ IRQ_political_events.74.a: "Perfect timing."
+ IRQ_political_events.74.b: "Non possiamo permettercelo."
+ IRQ_political_events.75.t: "Delegation Accepted"
+ IRQ_political_events.75.desc: "I nostri amici [FROM.GetAdjective] hanno acconsentito a inviare una delegazione in vista di futuri investimenti, a condizione che firmiamo subito un accordo per il primo scambio. La cosa si è rivelata vantaggiosa."
+ IRQ_political_events.75.a: "Splendid"
+ IRQ_political_events.76.t: "Delegation Declined"
+ IRQ_political_events.76.desc: "Purtroppo il governo [FROM.GetAdjective] ha rifiutato la nostra richiesta di scambiare il prezioso petrolio con armi. La loro perdita è il nostro guadagno."
+ IRQ_political_events.76.a: "Unfortunate"
+
+
+
+# Kurdistan
+
+ IRQ_kurdistan_events.1.t: "I nazionalisti curdi ci chiedono aiuto"
+ IRQ_kurdistan_events.1.desc: "Abbiamo appena ricevuto comunicazioni da nazionalisti curdi in [IRQ.GetNameDefCap] che chiedono aiuto per la loro rivoluzione."
+ IRQ_kurdistan_events.1.a: "Certamente, aiuteremo!"
+ IRQ_kurdistan_events.1.b: "Non siamo interessati a una piccola rivoluzione in [IRQ.GetNameDefCap]."
+
+ IRQ_kurdistan_events.2.t: "[FROM.GetNameDefCap] accetta di aiutarci"
+ IRQ_kurdistan_events.2.desc: "I nostri contatti in [FROM.GetNameDefCap] hanno risposto alla nostra richiesta di aiuto e hanno accettato di sostenere la nostra causa."
+ IRQ_kurdistan_events.2.a: "Ottime notizie!"
+
+ IRQ_kurdistan_events.3.t: "[FROM.GetNameDefCap] rifiuta di aiutarci"
+ IRQ_kurdistan_events.3.desc: "I nostri contatti in [FROM.GetNameDefCap] hanno risposto alla nostra richiesta di aiuto, ma purtroppo si sono rifiutati di aiutarci: siamo soli."
+ IRQ_kurdistan_events.3.a: "Non lasceremo che ciò ci scoraggi!"
+
+ IRQ_kurdistan_events.4.t: "Trade Unions Form"
+ IRQ_kurdistan_events.4.desc: "Alla luce della nostra recente spinta all'industrializzazione, sono sorti diversi sindacati. Gli operai si sono uniti chiedendo quelle che ritengono condizioni di lavoro eque. Potremmo trarre vantaggio dal placarli, ma chi può dire come ciò influirà politicamente su di noi."
+ IRQ_kurdistan_events.4.a: "I lavoratori hanno ragione."
+ IRQ_kurdistan_events.4.b: "Non possiamo permettere queste pratiche socialiste!"
+
+###
+
+### News Events ###
+ GOE_IRQ_news.1.t: "La Grande Rivolta palestinese"
+ GOE_IRQ_news.1.d: "Dopo anni di malcontento per l'amministrazione [ENG.GetAdjective] e per l'immigrazione nella regione dalla Grande Guerra, la popolazione araba di [PAL.GetName] è insorta. I rivoltosi chiedono il ritiro delle forze [ENG.GetAdjective] e la piena indipendenza della Palestina. Sebbene gli [ENG.GetAdjective] difficilmente accetteranno tali richieste, è chiaro che amministrare il territorio diventerà per loro un impegno sempre più costoso."
+ GOE_IRQ_news.1.a: "Stiamo con i ribelli."
+ GOE_IRQ_news.1.b: "How will [ENG.GetNameDef] react?"
+ GOE_IRQ_news.1.c: "Dobbiamo riprendere il controllo della situazione."
+ the_1936_PAL_revolt_has_happened: "§YLa rivolta palestinese è avvenuta e gli [ENG.GetAdjective] hanno esiliato i dissidenti.§!"
+
+ GOE_IRQ_news.2.t: "[FROM.GetNameDefCap] Rejects Ankara Treaty"
+ GOE_IRQ_news.2.d: "In una mossa audace, il governo di [FROM.GetNameDef] ha ufficialmente respinto il Trattato di Ankara, liquidandone gli accordi territoriali come reliquie di un'epoca passata. Questa decisione sfida direttamente i confini e gli accordi tra [TUR.GetNameDef], [PER.GetNameDef] e [FROM.GetNonIdeologyName], gettando la regione nell'incertezza politica. Sia [TUR.Capital.GetCapitalVictoryPointName] sia [PER.Capital.GetCapitalVictoryPointName] hanno registrato l'indignazione pubblica per questa sfida, mentre crescono le richieste di una risposta decisa all'azione unilaterale di [FROM.GetNameDef]."
+ GOE_IRQ_news.2.a: "Dovremmo prepararci di conseguenza."
+ 
+ ### Mughal peace Deal
+ GOE_RAJ_mughals_peace_deal.1.t: "[UK_INDIA.GetName] Offers Territorial Concessions"
+ GOE_RAJ_mughals_peace_deal.1.desc: "At last the economic hardships of an ongoing war have prove too much for the [UK_INDIA.GetAdjective] government to manage. Despite their overlord's objections, they have offered us significant territorial concessions in exchange for peace."
+ GOE_RAJ_mughals_peace_deal.1.a: "Splendid"
+
+ GOE_generic_events.1.t: "[FRA.GetAdjective] Government Collapses"
+ GOE_generic_events.1.desc: "Il fallimento dell'esercito [FRA.GetAdjective] nel difendere Parigi ha portato al collasso del governo. Dopo un armistizio concordato in fretta, a Vichy è stato instaurato un nuovo regime. Tuttavia, diversi funzionari [FRA.GetAdjective] sono fuggiti dal paese per costituire un governo in esilio, giurando di continuare a combattere finché [FRA.GetNonIdeologyName] non sarà liberata. Ora il nostro governo deve affrontare una decisione difficile."
+ GOE_generic_events.1.a: "Il governo di Vichy è l'autorità legittima. "
+ GOE_generic_events.1.b: "Aiuteremo il governo in esilio."
+ GOE_generic_events.1.c: "Ci libereremo una volta per tutte dei [FRA.GetAdjective]!"
+ GOE_generic_events_1_tt: "§RLa Francia di Vichy potrebbe dichiararci guerra!§!"
+
+ GOE_generic_events.2.t: "[FROM.GetAdjective] Administration Remains Loyal"
+ GOE_generic_events.2.desc: "Il governo di [FROM.GetNameDef] ha chiarito il suo impegno a rispettare la nostra autorità, unica rappresentante del popolo [FRA.GetAdjective], e continuerà a seguire la nostra guida in tutte le questioni di politica estera."
+ GOE_generic_events.2.a: "A wise decision."
+
+ GOE_generic_events.3.t: "[FROM.GetAdjective] Administration Betrays Us"
+ GOE_generic_events.3.desc: "L'amministrazione di [FROM.GetNameDef] ci ha pugnalati alle spalle rifiutandosi di riconoscere la nostra autorità come legittimo governo [FRA.GetAdjective]. Ha invece giurato fedeltà ai nostri nemici."
+ GOE_generic_events.3.a: "Questo non può essere tollerato!"
+ GOE_generic_events.3.b: "Sono di poca importanza."
+
+ GOE_generic_events.4.t: "[FROM.GetAdjective] Administration Declares Independence"
+ GOE_generic_events.4.desc: "Il governo di [FROM.GetNameDef] ha approfittato dei recenti disordini per dichiarare l'indipendenza da noi. Le nostre forze armate, ancora scosse dal cambio di governo, ritengono possibile riprendere il controllo della situazione e riportare il territorio [FROM.GetAdjective] sotto il nostro dominio."
+ GOE_generic_events.4.a: "Questo comportamento opportunistico è inaccettabile."
+ GOE_generic_events.4.b: "Era inevitabile che accadesse qualcosa del genere."
+
+ GOE_generic_events.5.t: "Defending our Independence"
+ GOE_generic_events.5.desc: "I nostri ex oppressori sono furiosi per la nostra dichiarazione d'indipendenza e stanno cominciando a mobilitare le loro forze per soffocare la libertà appena conquistata. Sembra che la nostra indipendenza non sarà ottenuta senza spargimento di sangue."
+ GOE_generic_events.5.a: "We will prevail!"
+
+ PER_ssb_events.1.t: "[SSB_leader.GetNameDefCap] ci invita all'Alleanza di Saadabad"
+ PER_ssb_events.1.desc: "[SSB_leader.GetLeader] ha fissato un incontro con i leader di tutte le nazioni firmatarie del Patto di Saadabad. [SSB_leader.GetLeader] afferma che il Patto di Saadabad era nato come semplice patto di non aggressione tra le nostre nazioni, ma è cresciuto fino a diventare molto più grande, con la nostra collaborazione economica e militare sempre più stretta. Circondati da superpotenze da ogni lato, siamo impotenti di fronte a loro. [SSB_leader.GetLeader] ha proposto un'alleanza formale tra noi per garantire una piena collaborazione militare e unità economica, sostenendo che ciò è essenziale per la nostra sopravvivenza, perché di fronte a queste potenze siamo destinati a soccombere."
+ PER_ssb_events.1.a: "Assolutamente, la firmeremo!"
+ PER_ssb_events.1.b: "Questo non è nel migliore interesse di [THIS.GetNameDefCap]."
+
+ PER_ssb_events.2.t: "[FROM.GetNameDefCap] entra nell'Alleanza di Saadabad!"
+ PER_ssb_events.2.desc: "The meeting has concluded and [FROM.GetLeader] has made it clear that a formal alliance between the Saadabad Pact members is of the upmost importance for the survival of our nations, and has agreed to join the alliance."
+ PER_ssb_events.2.a: "Splendid!"
+
+ PER_ssb_events.3.t: "[FROM.GetNameDefCap] rifiuta la nostra offerta di alleanza."
+ PER_ssb_events.3.desc: "L'incontro si è concluso e purtroppo non siamo riusciti a convincere [FROM.GetLeader] ad aderire. La nostra collaborazione militare ed economica esistente proseguirà, ma [FROM.GetLeader] afferma che un'alleanza formale del Saadabad non è nel migliore interesse di [FROM.GetNameDefCap]."
+ PER_ssb_events.3.a: "L'Alleanza di Saadabad andrà avanti senza di loro!"
+
+ PER_ssb_events.4.t: "[FROM.GetNameDefCap] proposes economic integration"
+ PER_ssb_events.4.desc: "[FROM.GetLeader] ha organizzato un incontro tra i firmatari del Patto di Saadabad per discutere una proposta del governo [FROM.GetAdjective]. [FROM.GetLeader] afferma che siamo in una posizione pericolosa, minacciati dalle grandi potenze da ogni direzione, e propone di integrare le nostre economie ancora più strettamente, con il governo [FROM.GetAdjective] che investe risorse nell'espansione della nostra industria e ne condivide le strutture."
+ PER_ssb_events.4.a: "Questo è un accordo reciprocamente vantaggioso!"
+ PER_ssb_events.4.b: "Questo non è affatto nel nostro interesse."
+
+ PER_ssb_events.5.t: "[FROM.GetNameDefCap] Accepts!"
+ PER_ssb_events.5.desc: "Terminato l'incontro, [FROM.GetLeader] ha espresso entusiasmo per l'idea, ritenendola un accordo reciprocamente vantaggioso."
+ PER_ssb_events.5.a: "Wonderful!"
+
+ PER_ssb_events.6.t: "[FROM.GetNameDefCap] Rejects."
+ PER_ssb_events.6.desc: "Terminato l'incontro, [FROM.GetLeader] ha espresso dubbi sulla proposta, affermando che sembra unilaterale e ha come chiaro obiettivo l'instaurazione del predominio [THIS.GetAdjective] nella regione."
+ PER_ssb_events.6.a: "That's a shame."
+
+ PER_ssb_events.7.t: "[IRQ.GetNameDefCap] apre la ferrovia Berlino-Baghdad al Patto di Saadabad"
+ PER_ssb_events.7.desc: "[IRQ.GetNameDefCap] ha firmato oggi una legge che apre il commercio attraverso la ferrovia Berlino-Baghdad a tutte le nazioni firmatarie del Patto di Saadabad. Ciò consentirà scambi ampi, agevoli ed economici con tutta l'Europa e sarà un vantaggio per le nostre economie."
+ PER_ssb_events.7.a: "Oggi è un grande giorno per essere [ROOT.GetAdjective]!"
+
+ PER_ssb_events.8.t: "[FROM.PREV.GetNameDefCap] dichiara guerra a [FROM.PREV.FROM.GetNameDefCap], infrangendo il Patto di Saadabad!"
+ PER_ssb_events.8.desc: "Notizia allarmante: [FROM.PREV.GetNameDefCap] ha dichiarato guerra a un altro membro, violando la clausola fondamentale del Trattato di Saadabad. Di conseguenza, [FROM.PREV.GetNonIdeologyName] è stato espulso dal Patto di Saadabad. Solo il tempo dirà quali effetti avrà sul futuro del patto: forse porterà i membri rimanenti a una maggiore solidarietà, oppure innescherà una spirale che condurrà alla fine del Patto di Saadabad.."
+ PER_ssb_events.8.a: "Hopefully this wont spiral into a total collapse of the pact..."
+
+ PER_ssb_events.9.t: "L'alba della Cooperazione di ricerca di Saadabad"
+ PER_ssb_events.9.desc: "Da tempo si discute della possibilità di un accordo di ricerca congiunta nel Patto di Saadabad, ma dopo lunghe trattative si è finalmente raggiunto un accordo. Tutte le scoperte e le informazioni sulla ricerca dovranno essere condivise tra i membri del patto, e sono ora attivi sistemi che consentono progetti di ricerca congiunti. Ciò potrebbe favorire una nuova era scientifica per noi, permettendoci di stare tra le nazioni del mondo come leader e innovatori nella scienza."
+ PER_ssb_events.9.a: "Wonderful!"
+
+ SSB_resource_event_scripted_loc_oil: "$state_resource_oil$"
+ SSB_resource_event_scripted_loc_chromium: "$state_resource_chromium$"
+
+ PER_ssb_events.10.t: "[PER.GetName] firma un accordo di esportazione di petrolio"
+ PER_ssb_events.11.t: "[TUR.GetName] firma un accordo di esportazione di cromo"
+ PER_ssb_events.10.desc: "Il governo [FROM.GetAdjective] ha concluso accordi con importanti aziende in tutta la regione di Saadabad, scambiando grandi quantità di [SSB_resource_event_scripted_loc] con diverse risorse. Mentre la maggior parte del [SSB_resource_event_scripted_loc] va direttamente a soggetti privati, il nostro governo trattiene una modesta quota come commissione amministrativa."
+ PER_ssb_events.10.a: "Questo patto sta cominciando ad avere un forte impatto sulla nostra economia."
+
+ SSB_if_join_tt: "Accepting this agreement will enable a §YNon Agression Pact§! and unlock a §YJoint Focus Tree§! between all signatory nations, and give us the national spirit §YThe Saadabad Pact§! which will become better over time as focuses in the joint focus tree are completed."
+
+ SSB_you_will_lose_the_bonus_tt: "§RDichiarare guerra a un membro del Patto di Saadabad costituisce una violazione del trattato e comporterà l'espulsione, con la perdita dello Spirito Nazionale e dell'accesso permanente all'albero delle focus condiviso.§!"

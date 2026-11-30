@@ -1,0 +1,5 @@
+﻿l_english:
+ ww_BEL_event_diplomatic.15.c:0 "Gli invieremo $support_equipment$!"
+ ww_BEL_event_diplomatic.38.t:0 "[FROM.GetNameDefCap] investe nella nostra industria"
+ ww_BEL_event_diplomatic.38.desc:0 "Una delegazione [FROM.GetAdjective] è arrivata portando contratti firmati e un considerevole capitale. Nuovi stabilimenti verranno eretti nel nostro cuore industriale a spese del [FROM.GetFactionName], insieme a industrie civili e a un arsenale. Gli uomini che hanno firmato gli assegni sono stati piuttosto espliciti su ciò che sperano di ottenere: un'udienza favorevole la prossima volta che [FROM.GetNameDef] solleverà la questione di un'Europa federale."
+ ww_BEL_event_diplomatic.38.a:0 "L'Unione paga i suoi dividendi"

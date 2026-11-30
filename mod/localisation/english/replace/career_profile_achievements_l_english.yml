@@ -1,0 +1,283 @@
+﻿l_english:
+#Friends view
+ MENU_BAR_FRIENDS:0 "Amici"
+ FRIENDS_VIEW_LOADING_FRIENDS_LIST:0 "Caricamento della lista degli amici..."
+ FRIENDS_VIEW_LOADING_FRIENDS_LIST_FAILED:0 "Caricamento fallito, riprovare più tardi."
+ FRIENDS_VIEW_EMPTY_FRIENDS_LIST:0 "L'elenco degli amici è vuoto."
+ FRIENDS_VIEW_NAME:0 "Nome :"
+ FRIENDS_VIEW_STATUS:0 "Stato :"
+ FRIENDS_VIEW_STATUS_ONLINE:0 "In linea"
+ FRIENDS_VIEW_STATUS_OFFLINE:0 "Non in linea"
+ FRIENDS_VIEW_VIEW_FRIENDS_PROFILE:0 "VEDI PROFILO"
+ FRIENDS_VIEW_INVITE:0 "INVITARE IN MULTI"
+ FRIENDS_VIEW_ERROR_TITLE:0 "Si è verificato un errore"
+ FRIENDS_VIEW_ERROR_STEAM:0 "Assicurarsi che il client di Steam sia in esecuzione e riavviare il gioco."
+
+ FRIENDS_LOAD_FRIEND_PROFILE:0 "Caricamento della carriera..."
+ FRIENDS_LOAD_FRIEND_PROFILE_FAILED:0 "Caricamento fallito, riprovare più tardi."
+
+# Friends career profile
+ CAREER_PROFILE_PRIVATE:0 "Questa giocatore ha scelto di non rivelare la propria carriera."
+ CAREER_PROFILE_OLD_VERSION:0 "Le statistiche di questa giocatore provengono da una versione più recente del gioco."
+
+# Log in to PDX
+ LOGIN_HEADER:0 "Accesso all'account PDX"
+ LOGIN_MESSAGE:0 "Accedere al proprio account PDX per visualizzare l'elenco degli amici."
+ LOGIN_USERNAME:0 "Nome Utente"
+ LOGIN_PASSWORD:0 "Password"
+ LOGIN_FORGOT:0 "Dati di accesso dimenticati ?"
+
+# Header
+ CAREER_PROFILE_YOU:0 "Tu"
+ CAREER_PROFILE_CAREER_POINTS:0 "$POINTS|H$"
+ CAREER_PROFILE_CAREER_POINTS_LABEL:0 "§HPunti Carriera§!"
+ CAREER_PROFILE_HEADER_DISCLAIMER:0 "L'utilizzo dei controlli della console e della maggior parte delle mod disabilita le ricompense."
+
+# Career Profile tab
+ CAREER_PROFILE_DROPDOWN_BASEGAME:0 "Gioco di base"
+ CAREER_PROFILE_DROPDOWN_MODS:0 "Mod"
+ CAREER_PROFILE_LOADING:0 "Caricamento della carriera..."
+ CAREER_PROFILE_LOADING_FAILED:0 "Caricamento fallito, riprovare più tardi."
+ CAREER_PROFILE_BEST_IN_CAREER_TOOLTIP:0 "Carriera migliore"
+
+#Playthrough overview
+ PLAYTHROUGH_OV_NOT_ELIGIBLE:0 "Poiché si utilizzano mod o controlli da console, questa parte non è valida per le medaglie e le barre."
+ PLAYTHROUGH_OV_MP:0 "Le statistiche non vengono prese in considerazione in multiplayer"
+ PLAYTHROUGH_OV_MP_AWARDS:0 "Le medaglie e le barre non contano nelle partite multigiocatore."
+
+# Awards tab
+ CAREER_PROFILE_AWARD_TAB_LABEL:0 "Premi"
+
+ CAREER_PROFILE_AWARD_NOT_ACHIEVED:0 "Nessun premio"
+ CAREER_PROFILE_AWARD_ACHIEVED:0 "Ottenuto il $DATE|H$"
+ CAREER_PROFILE_COLLECT_AWARD:0 "Collezione"
+
+ CAREER_PROFILE_MOD_ACHIEVEMENT_AVAILABLE_WHEN:0 "Disponibile quando :"
+
+ CAREER_PROFILE_MEDALS:0 "Medaglie"
+ CAREER_PROFILE_MEDAL_TOOLTIP:0 "$NAME$\n\n$DESCRIPTION$\n\n$CAREER_PROFILE_MEDAL_TOOLTIP_BRONZE$\n$CAREER_PROFILE_MEDAL_TOOLTIP_SILVER$\n$CAREER_PROFILE_MEDAL_TOOLTIP_GOLD$\n\n$ACHIEVED_STATUS$"
+ CAREER_PROFILE_MEDAL_TOOLTIP_BRONZE:1 "$BRONZE_PREFIX$ §8Bronze§! : $BRONZE_REQUIREMENT$ (§H$BRONZE_POINTS$ points§!)"
+ CAREER_PROFILE_MEDAL_TOOLTIP_SILVER:1 "$SILVER_PREFIX$ Argent : $SILVER_REQUIREMENT$ (§H$SILVER_POINTS$ points§!)"
+ CAREER_PROFILE_MEDAL_TOOLTIP_GOLD:1 "$GOLD_PREFIX$ §YOr§! : $GOLD_REQUIREMENT$ (§H$GOLD_POINTS$ points§!)"
+ CAREER_PROFILE_MEDAL_TOOLTIP_PREFIX_YES:0 "£trigger_yes£"
+ CAREER_PROFILE_MEDAL_TOOLTIP_PREFIX_NO:0 "£white_dot£"
+
+ CAREER_PROFILE_TRIGGER_ATTACKS:0 "$VALUE|0H$ attacchi"
+ CAREER_PROFILE_TRIGGER_BONUS_PERCENT:0 "§H$VALUE|0$%§! di più"
+ CAREER_PROFILE_TRIGGER_DIVISIONS:0 "$VALUE|0H$ divisioni"
+ CAREER_PROFILE_TRIGGER_MODIFIERS:0 "$VALUE|0H$ modificatori"
+ CAREER_PROFILE_TRIGGER_REGIONS:0 "$VALUE|0H$ regioni"
+ CAREER_PROFILE_TRIGGER_SUPPLIES:0 "$VALUE|0H$ rinfreschi"
+ CAREER_PROFILE_TRIGGER_AIRPLANES:0 "$VALUE|0H$ aereo"
+
+ # Special medal tooltips
+ CAREER_PROFILE_LAND_ACQUISITION_MEDAL_BRONZE:0 "§H5§! province"
+ CAREER_PROFILE_LAND_ACQUISITION_MEDAL_SILVER:0 "§H10§! province"
+ CAREER_PROFILE_LAND_ACQUISITION_MEDAL_GOLD:0 "§H15§! province"
+
+ CAREER_PROFILE_RIBBONS:0 "Nastri"
+ CAREER_PROFILE_RIBBON_TOOLTIP:0 "$NAME$\n\n$DESCRIPTION$\n\n§H$RIBBON_POINTS$ points§!\n\n$ACHIEVED_STATUS$"
+
+ # Statistics
+  CAREER_PROFILE_OFFENSIVE_BATTLES_LABEL:0 "Battaglie offensive"
+  CAREER_PROFILE_DEFENSIVE_BATTLES_LABEL:0 "Battaglie difensive"
+  CAREER_PROFILE_TOTAL_BATTLES_LABEL:0 "Numero totale di battaglie"
+  CAREER_PROFILE_OFFENSIVE_BATTLES_RATIO_LABEL:0 "Quota di battaglie offensive"
+  CAREER_PROFILE_BATTLES_AGAINST_ENCIRCLED_LABEL:0 "Battaglie contro l'accerchiamento"
+  CAREER_PROFILE_BATTLES_AGAINST_ENCIRCLED_RATIO_LABEL:0 "Rapporto battaglie contro accerchiati"
+  CAREER_PROFILE_BATTLES_WITH_AIR_SUPPORT_LABEL:0 "Battaglie con supporto aereo"
+  CAREER_PROFILE_BATTLES_WITH_AIR_SUPPORT_RATIO_LABEL:0 "Rapporto battaglie con supporto aereo"
+  CAREER_PROFILE_YEARS_AT_WAR_LABEL:0 "Anni di guerra"
+  CAREER_PROFILE_PROVINCES_GAINED_LABEL:0 "Province vinte"
+  CAREER_PROFILE_PROVINCES_LOST_LABEL:0 "Province perdute"
+  CAREER_PROFILE_PROVINCES_GAINED_PER_YEAR_LABEL:1 "Province stimate guadagnate/perse all'anno"
+  CAREER_PROFILE_DESIGNED_PLANES_LABEL:0 "Velivoli progettati"
+  CAREER_PROFILE_FIELD_OFFICERS_PROMOTED_LABEL:0 "Ufficiali di campo promossi a generali"
+  CAREER_PROFILE_SHIPS_SUNK_BY_MARITIME_LABEL:0 "Navi affondate dai bombardieri da pattugliamento navale"
+  CAREER_PROFILE_MUSSOLINI_MISSIONS_LABEL:0 "Le missioni di Mussolini completate"
+
+ # Medals
+ CAREER_PROFILE_STALWART_DEFENDER_MEDAL:1 "Difensore Feroce"
+ CAREER_PROFILE_STALWART_DEFENDER_MEDAL_DESCRIPTION:1 "Difendersi con successo da una serie di attacchi nemici."
+ CAREER_PROFILE_SHIELD_MEDAL:1 "Lo Scudo"
+ CAREER_PROFILE_SHIELD_MEDAL_DESCRIPTION:1 "Avere una divisione con un certo vantaggio difensivo totale."
+ CAREER_PROFILE_MILITARY_PLANNER_MEDAL:1 "Pianificatore Militare"
+ CAREER_PROFILE_MILITARY_PLANNER_MEDAL_DESCRIPTION:1 "Avere una divisione con una certa percentuale di vantaggio sulla pianificazione."
+ CAREER_PROFILE_COMBAT_EFFICIENCY_MEDAL:1 "Efficacia in Combattimento"
+ CAREER_PROFILE_COMBAT_EFFICIENCY_MEDAL_DESCRIPTION:1 "Distruggere un certo numero di divisioni nemiche che hanno il modificatore di combattimento accerchiamento."
+ CAREER_PROFILE_GRAND_ENCIRCLEMENT_MEDAL:1 "Grande Accerchiamento"
+ CAREER_PROFILE_GRAND_ENCIRCLEMENT_MEDAL_DESCRIPTION:1 "Circondare un certo numero di divisioni nemiche in un'unica provincia."
+ CAREER_PROFILE_MILITARY_MASTERY_MEDAL:1 "Risultati Militari"
+ CAREER_PROFILE_MILITARY_MASTERY_MEDAL_DESCRIPTION:1 "Combattere con una serie di modificatori positivi che influenzano il combattimento."
+ CAREER_PROFILE_TURNING_THE_TIDE_MEDAL:1 "Ribaltamento dei Ruoli"
+ CAREER_PROFILE_TURNING_THE_TIDE_MEDAL_DESCRIPTION:1 "In tempo di guerra, schierare un numero di divisioni di almeno 5 battaglioni ciascuna entro 48 ore."
+ CAREER_PROFILE_LORD_OF_THE_SEAS_MEDAL:1 "Signore dei Mari"
+ CAREER_PROFILE_LORD_OF_THE_SEAS_MEDAL_DESCRIPTION:1 "imporre la propria supremazia navale almeno al 75% in una serie di regioni marittime contese."
+ CAREER_PROFILE_VETERANCY_MEDAL:1 "Veterano"
+ CAREER_PROFILE_VETERANCY_MEDAL_DESCRIPTION:1 "Avere un esercito composto da un certo numero di divisioni di veterani"
+ CAREER_PROFILE_SKY_SUPPLIES_MEDAL:1 "Rifornimento Aereo"
+ CAREER_PROFILE_SKY_SUPPLIES_MEDAL_DESCRIPTION:0 "Per far sì che gli aerei da trasporto consegnino una certa quantità di rifornimenti a una regione."
+ CAREER_PROFILE_PARADROP_MEDAL:1 "Paracadutismo"
+ CAREER_PROFILE_PARADROP_MEDAL_DESCRIPTION:1 "Eseguire un piano di battaglia con paracadute utilizzando un certo numero di divisioni di paracadutisti, ciascuna composta da almeno 5 battaglioni."
+ CAREER_PROFILE_NAVAL_INVASION_MEDAL:1 "Invasione Navale"
+ CAREER_PROFILE_NAVAL_INVASION_MEDAL_DESCRIPTION:1 "Entro una finestra di 96 ore, eseguire un piano di invasione navale utilizzando un certo numero di divisioni, ciascuna composta da almeno 5 battaglioni."
+ CAREER_PROFILE_LAND_ACQUISITION_MEDAL:1 "Conquista Territoriale"
+ CAREER_PROFILE_LAND_ACQUISITION_MEDAL_DESCRIPTION:1 "Attraverso battaglie terrestri, conquistare (e mantenere) un certo numero di province aggiuntive entro 48 ore."
+ CAREER_PROFILE_RAINING_DEBRIS_MEDAL:1 "Pioggia di Detriti"
+ CAREER_PROFILE_RAINING_DEBRIS_MEDAL_DESCRIPTION:1 "Abbattere un certo numero di aerei nemici entro 48 ore."
+
+ # Ribbons
+ CAREER_PROFILE_OFFENSE_IS_THE_BEST_DEFENSE:0 "L'attacco è la migliore difesa"
+ CAREER_PROFILE_OFFENSE_IS_THE_BEST_DEFENSE_DESCRIPTION:1 "In 2 anni, su un minimo di 100 battaglie, combattere il doppio delle battaglie offensive rispetto a quelle difensive."
+ CAREER_PROFILE_OFFENSE_IS_THE_BEST_DEFENSE_QUOTE:1 "Se si combatte un combattimento leale, non si è preparata la missione in modo adeguato.\n\n(Colonello David Hackworth)"
+ CAREER_PROFILE_GOING_THROUGH_NOT_AROUND:0 "Passare attraverso, non intorno"
+ CAREER_PROFILE_GOING_THROUGH_NOT_AROUND_DESCRIPTION:1 "Attaccare e prendere il controllo di un'area con fortificazioni di livello 10."
+ CAREER_PROFILE_GOING_THROUGH_NOT_AROUND_QUOTE:0 "Su cento uomini, dieci non dovrebbero nemmeno essere lì; ottanta sono bersagli; nove sono veri combattenti - e siamo felici di averli, perché sono loro a combattere. Ah, c'è ancora quello, il vero guerriero, che porta gli altri.\n\n(Lettere dei Cinici)"
+ CAREER_PROFILE_YOU_SHALL_NOT_PASS:1 "Strada bloccata"
+ CAREER_PROFILE_YOU_SHALL_NOT_PASS_DESCRIPTION:1 "Accumulare un vantaggio difensivo del 400%."
+ CAREER_PROFILE_YOU_SHALL_NOT_PASS_QUOTE:0 "Il combattimento non è un momento in cui si deve morire, anche se può succedere. È il luogo in cui si scopre se si vivrà ancora. Non sottovalutate il potere di questa rivelazione. Non sottovalutate quanto i giovani siano disposti a mettersi in gioco per vincere un'altra partita.\n\n(Sebastian Junger, « Guerre »)"
+ CAREER_PROFILE_THOUSAND_SPLENDID_SUNS:0 "Mille splendidi soli"
+ CAREER_PROFILE_THOUSAND_SPLENDID_SUNS_DESCRIPTION:1 "Far esplodere 3 bombe atomiche in un intervallo di 12 ore tra una detonazione e l'altra."
+ CAREER_PROFILE_THOUSAND_SPLENDID_SUNS_QUOTE:0 "Finora l'uomo ha vissuto con l'idea della sua morte come individuo; d'ora in poi l'umanità vivrà con l'idea della sua morte come specie.\n\n(Arthur Koestler)"
+ CAREER_PROFILE_THE_GUNS_OF_AUGUST:0 "I cannoni di Agosto"
+ CAREER_PROFILE_THE_GUNS_OF_AUGUST_DESCRIPTION:1 "Condurre almeno 15 battaglie contemporaneamente con il supporto dei cannoni ferroviari."
+ CAREER_PROFILE_THE_GUNS_OF_AUGUST_QUOTE:0 "È più facile trovare uomini disposti a morire che trovare persone disposte a sopportare il dolore con pazienza.\n\n(Giulio Cesare)"
+ CAREER_PROFILE_LEARNING_ON_THE_JOB:0 "Imparare il mestiere"
+ CAREER_PROFILE_LEARNING_ON_THE_JOB_DESCRIPTION:1 "Avere un comandante (non divisionale) le cui abilità sono aumentate di 4 volte."
+ CAREER_PROFILE_LEARNING_ON_THE_JOB_QUOTE:0 "Ci vogliono 15.000 morti per fare un generale di brigata.\n\n(Ferdinand Foch)"
+ CAREER_PROFILE_THEY_CAME_FROM_ABOVE:1 "Vengono dall'alto"
+ CAREER_PROFILE_THEY_CAME_FROM_ABOVE_DESCRIPTION:1 "Esecuzione di un piano di paracadute per 15 divisioni di paracadutisti."
+ CAREER_PROFILE_THEY_CAME_FROM_ABOVE_QUOTE:0 "Hanno seminato il vento, raccoglieranno il tornado.\n\n(Bibbia, Osea 8:7)"
+ CAREER_PROFILE_COORDINATED_INVASION:0 "Invasione coordinata"
+ CAREER_PROFILE_COORDINATED_INVASION_DESCRIPTION:1 "Eseguire 4 invasioni navali simultanee in 4 luoghi diversi."
+ CAREER_PROFILE_COORDINATED_INVASION_QUOTE:0 "Le battaglie si vincono con i massacri e le manovre. Più il generale è bravo, più contribuisce alla manovra, meno ha bisogno di essere massacrato.\n\n(Winston S. Churchill, « La Crisi Mondiale »)"
+ CAREER_PROFILE_NOT_SO_FAST:0 "Non così in fretta"
+ CAREER_PROFILE_NOT_SO_FAST_DESCRIPTION:1 "Spazzare via un'unità nemica."
+ CAREER_PROFILE_NOT_SO_FAST_QUOTE:0 "Quando la lingua locale è la violenza, è meglio essere fluenti.\n\n(Sconosciuto)"
+ CAREER_PROFILE_TANKS_NO_THANKS:0 "Caccia al serbatoio"
+ CAREER_PROFILE_TANKS_NO_THANKS_DESCRIPTION:1 "Spazzare via una divisione nemica di carri armati."
+ CAREER_PROFILE_TANKS_NO_THANKS_QUOTE:0 "In poche parole, un serbatoio è solo una piccola scatola d'acciaio riempita di sostanze infiammabili ed esplosive, che può essere facilmente trasformata in un crematorio mobile per il suo equipaggio altamente qualificato.\n\n(Brigadiere Shelford Bidwell)"
+ CAREER_PROFILE_WE_SHALL_FIGHT_IN_THE_SHADE:0 "Combatteremo nell'ombra"
+ CAREER_PROFILE_WE_SHALL_FIGHT_IN_THE_SHADE_DESCRIPTION:1 "Schierare più di 5.000 aeromobili in un'unica regione aerea."
+ CAREER_PROFILE_WE_SHALL_FIGHT_IN_THE_SHADE_QUOTE:0 "Gli aerei hanno così tanti difetti tecnici che è solo questione di tempo prima che qualsiasi uomo ragionevole si renda conto che sono inutilizzabili.\n\n(Attribuito a un articolo di Scientific American del 1910)"
+ CAREER_PROFILE_ACES_HIGH:0 "Un mazzo di assi"
+ CAREER_PROFILE_ACES_HIGH_DESCRIPTION:1 "Avere 20 assi che utilizzano lo stesso aeroporto come base di partenza."
+ CAREER_PROFILE_ACES_HIGH_QUOTE:1 "Il cielo è il loro campo di battaglia. Sono la cavalleria delle nuvole.\n\n(David Lloyd George)"
+ CAREER_PROFILE_BEHIND_ENEMY_LINES:0 "Dietro le linee nemiche"
+ CAREER_PROFILE_BEHIND_ENEMY_LINES_DESCRIPTION:0 "Prendete il controllo della capitale nemica con un ordine di lancio."
+ CAREER_PROFILE_BEHIND_ENEMY_LINES_QUOTE:0 "Siamo paracadutisti, signore. Dovremmo essere circondati.\n\n(Richard Winters, in Fratelli in Armi)"
+
+# First Startup Splash Screen Text
+ SUB_MESSAGE_SPLASHSCREEN_TITLE:0 "Guadagnate medaglie e barre per le vostre vittorie !"
+ SUB_MESSAGE_SPLASHSCREEN_DESC:0 "Le medaglie e le barre sono un nuovo tipo di sfida e premio per le partite non Ironman. Controlla l'elenco della tua carriera e confronta le tue statistiche e le tue medaglie con i tuoi amici.\n\nInoltre, la carriera presenta una raccolta di statistiche per le vostre mods !"
+
+# Backup Flavor Texts
+ CAREER_PROFILE_BACKUP_QUOTE_01:0 "Sono il flagello di Dio. Se non aveste commesso peccati così gravi, Dio non vi avrebbe mai mandato un castigo come il mio.\n\n(Gengis Khan)"
+ CAREER_PROFILE_BACKUP_QUOTE_02:0 "L'umanità si divide in tre categorie : quelli che non possono muoversi, quelli che possono muoversi e quelli che si muovono.\n\n(Attribuito a Benjamin Franklin)"
+ CAREER_PROFILE_BACKUP_QUOTE_03:1 "... coloro che dissipano la tempesta e cavalcano il tuono.\n\n(Theodore Roosevelt)"
+ CAREER_PROFILE_BACKUP_QUOTE_04:0 "Colpire l'altro, il più velocemente possibile, il più forte possibile, dove fa più male e mentre non sta guardando.\n\n(Sir William Slim)"
+ CAREER_PROFILE_BACKUP_QUOTE_05:1 "Quando tornate, parlate loro di noi e dite loro che, per il loro domani, abbiamo dato il nostro oggi.\n\n(John Maxwell Edmonds)"
+ CAREER_PROFILE_BACKUP_QUOTE_06:0 "Per tutto ciò per cui vale la pena lottare, vale la pena lottare in modo sporco.\n\n(Sconosciuto)"
+ CAREER_PROFILE_BACKUP_QUOTE_07:0 "Tornerò appena possibile e con tutto quello che posso. Nel frattempo, tenete duro !\n\n(Attribuito a Douglas MacArthur)"
+ CAREER_PROFILE_BACKUP_QUOTE_08:0 "Da qualche parte l'artiglieria nemica si svegliò e le granate cominciarono a piovere. Si potevano contare mentre cadevano. E poi non si riusciva più a contarli, cadevano troppo a casaccio, uno, due o tre, e ogni volta sapevano esattamente dove eravamo, e cadevano a sinistra, a destra, davanti, dietro, e si schiantavano come enormi bidoni lanciati da giganti. Il terreno rotto ricadeva su di noi, le rocce sgretolate sulla pietra intatta della collina. La notte che cadeva risuonava nelle nostre orecchie.\n\n(Alvah Bessie, « Uomini in battaglia: Una storia di americani in Spagna, 1939)"
+ CAREER_PROFILE_BACKUP_QUOTE_09:0 "Dove andrete quando il lampo accecante disperderà i semi di un milione di soli? E cosa farete sotto la pioggia di cenere? Ma come sarà quando il fulmine accecante disperderà la fitta rete che è il vostro corpo, facendo emergere alla luce le vostre belle ossa? Cosa indosserete sotto la pioggia di cenere ?\n\n(Estratto da Charles Martin, Colloquio terminale)"
+ CAREER_PROFILE_BACKUP_QUOTE_10:0 "Passate all'offensiva come Alessandro, Annibale, Cesare, Gustavo Adolfo, Turenne, il Principe Eugenio e Federico; leggete e rileggete la storia delle loro ottantatré campagne, prendete esempio da loro; è l'unico modo per diventare un grande capitano e per imparare tutti i segreti dell'arte.\n\n(Napoleone Bonaparte)"
+ CAREER_PROFILE_BACKUP_QUOTE_11:0 "Devo studiare la politica e la guerra, perché i miei figli possano godere della libertà di studiare la matematica e la filosofia, (...) perché possano offrire ai loro figli il diritto di studiare la pittura, la poesia e la musica.\n\n(John Adams)"
+ CAREER_PROFILE_BACKUP_QUOTE_12:0 "L'oceano pieno non può affondare nessuna nave se non entra in acqua.\n\n(Sconosciuto)"
+ CAREER_PROFILE_BACKUP_QUOTE_13:0 "Guidate come se l'aveste rubata.\n\n(Sconosciuto)"
+ CAREER_PROFILE_BACKUP_QUOTE_14:0 "Ce ne sono così tanti, e così pochi di noi. Come faremo a seppellirli tutti ?\n\n(Espressione finlandese della Guerra d'Inverno)"
+ CAREER_PROFILE_BACKUP_QUOTE_15:0 "Bisogna essere coraggiosi per essere vigliacchi nell'Armata Rossa.\n\n(Stalin)"
+ CAREER_PROFILE_BACKUP_QUOTE_16:0 "Il tuo nome è sconosciuto, il tuo risultato è immortale.\n\n(Tomba del soldato ignoto, Mosca)"
+ CAREER_PROFILE_BACKUP_QUOTE_17:0 "Morire per l'Imperatore significa vivere per sempre.\n\n(Sconosciuto)"
+ CAREER_PROFILE_BACKUP_QUOTE_18:0 "Sun Tzu ha detto : « Nella pratica della guerra, la cosa migliore di tutte è prendere il paese del nemico intero e intatto; distruggerlo e devastarlo non è altrettanto valido. »\n\n(Sun Tzu, « L'Art de la guerre »)"
+ CAREER_PROFILE_BACKUP_QUOTE_19:0 "Tutti gli uomini sono fratelli, come i mari di tutto il mondo; allora come mai ovunque i venti e le onde si scontrano con tanta furia ?\n\n(Hirohito)"
+ CAREER_PROFILE_BACKUP_QUOTE_20:0 "Facta non verba\n\n(Dal latino : « Fatti, non parole »)"
+ CAREER_PROFILE_BACKUP_QUOTE_21:0 "La guerra è vita moltiplicata per un numero che nessuno ha mai sentito nominare.\n\n(Sebastian Junger, « Guerre »)"
+ CAREER_PROFILE_BACKUP_QUOTE_22:0 "La causa non deve essere necessariamente giusta e la battaglia non deve essere vinta, ma nel corso della storia gli uomini hanno sempre scelto di morire in battaglia con i loro amici piuttosto che fuggire da soli per sopravvivere.\n\n(Sebastian Junger, « Guerre »)"
+ CAREER_PROFILE_BACKUP_QUOTE_23:0 "Ma il problema della paura è che non si tratta di una sola cosa. Ci sono tutti i tipi di paure : ansia, timore, panico, presentimento; e ci si può preparare per una di queste forme ma crollare completamente di fronte a un'altra.\n\n(Sebastian Junger, « Guerre »)"
+ CAREER_PROFILE_BACKUP_QUOTE_24:0 "I civili sono riluttanti a riconoscere che una delle cose più traumatiche del combattimento è dover rinunciare. La guerra è ovviamente così malvagia, così malsana, che l'idea stessa che possa essere buona in qualche modo sembra quasi oscena.\n\n(Sebastian Junger, « Guerre »)"
+ CAREER_PROFILE_BACKUP_QUOTE_25:0 "Il combattimento rilasciava così tanta adrenalina nel corpo che la paura era raramente un problema; il modo in cui ci si sentiva prima di un'operazione importante era molto più indicativo del vero coraggio, quando le implicazioni della possibile perdita della vita avevano la possibilità di essere percepite. La mia debolezza personale non era tanto la paura, quanto l'anticipazione della paura.\n\n(Sebastian Junger, « Guerre »)"
+ CAREER_PROFILE_BACKUP_QUOTE_26:0 "La Linea Maginot è sicura, è stata firmata una tregua e ho ottenuto la promessa che non invaderà la Polonia.\n\n(Jeff Lindsay)"
+ CAREER_PROFILE_BACKUP_QUOTE_27:0 "L'unica cosa più difficile che far entrare una nuova idea nella mente del soldato è farne uscire una vecchia.\n\n(Sir Basil Liddell Hart, « Pensieri sulla guerra », 1944)"
+ CAREER_PROFILE_BACKUP_QUOTE_28:0 "La guerra è molte cose, ed è vano fingere che l'eccitazione non sia una di queste.\n\n(Sebastian Junger, « Guerre »)"
+ CAREER_PROFILE_BACKUP_QUOTE_29:0 "Filosofi e scienziati hanno dimostrato che il segreto dell'esistenza è l'adattamento. La storia, tuttavia, è un catalogo di fallimenti nell'evolversi con i tempi secondo le necessità. E gli eserciti, che in virtù del loro ruolo dovrebbero essere l'istituzione più adattabile, sono stati i più rigidi di tutti, a scapito delle cause che sostenevano.\n\n(Sir Basil Liddell Hart, « Pensieri sulla guerra », 1944)"
+ CAREER_PROFILE_BACKUP_QUOTE_30:0 "Il cambiamento è il segno distintivo del mondo moderno. O abbracciate il cambiamento o vi schiaccerà.\n\n(Gordon R. Sullivan)"
+
+# Profile Picture Tab
+ CAREER_PROFILE_PROFILE_PICTURES:0 "Immagini disponibili"
+ CAREER_PROFILE_TOOLTIP_POINTS:0 "Vincere $VALUE|H$ punti carriera da sbloccare."
+ CAREER_PROFILE_TOOLTIP_RIBBON:0 "Sbloccato dal nastro $VALUE|H$."
+ CAREER_PROFILE_TOOLTIP_PICTURE_UNLOCKED:0 "Utilizzare come immagine del profilo"
+ CAREER_PROFILE_TOOLTIP_PICTURE_LOCKED:0 "§b.§!\n\n£$ICON$£\n\n§b.§!\n\n$REQUIREMENT$" # The black . prevent the newlines from being trimmed
+
+# Countries in Profile Picture Tab, original loc key in comment
+ CAREER_PROFILE_COUNTRY_BUL:0 "Bulgaria" # BUL_neutrality
+ CAREER_PROFILE_COUNTRY_CHI:0 "Cina" # CHI_neutrality
+ CAREER_PROFILE_COUNTRY_CZE:0 "Cecoslovacchia" # CZE_democratic
+ CAREER_PROFILE_COUNTRY_ENG:0 "Regno Unito" # ENG_democratic
+ CAREER_PROFILE_COUNTRY_EST:0 "Repubblica di Estonia" # EST_democratic
+ CAREER_PROFILE_COUNTRY_FRA:0 "Francia" # FRA_democratic
+ CAREER_PROFILE_COUNTRY_GER:0 "Terzo Reich" # GER_fascism
+ CAREER_PROFILE_COUNTRY_GRE:0 "Regno di Grecia" # GRE_neutrality
+ CAREER_PROFILE_COUNTRY_HOL:0 "Paesi Bassi" # HOL_democratic
+ CAREER_PROFILE_COUNTRY_JAP:0 "Giappone" # JAP_fascism
+ CAREER_PROFILE_COUNTRY_LIT:0 "Lituania" # LIT_neutrality
+ CAREER_PROFILE_COUNTRY_MEX:0 "Messico" # MEX_neutrality
+ CAREER_PROFILE_COUNTRY_POL:0 "Polonia" # POL_neutrality
+ CAREER_PROFILE_COUNTRY_POR:0 "Portogallo" # POR_neutrality
+ CAREER_PROFILE_COUNTRY_RAJ:0 "Raj Britanico" # RAJ_UK_neutrality
+ CAREER_PROFILE_COUNTRY_SOV:0 "Unione Sovietica" # SOV_communism
+ CAREER_PROFILE_COUNTRY_SPR:0 "Spagna" # SPR_democratic
+ CAREER_PROFILE_COUNTRY_USA:0 "Stati Uniti" # USA_democratic
+ CAREER_PROFILE_COUNTRY_YUG:0 "Jugoslavia" # YUG_neutrality
+
+### BATCH 2 ###
+ CAREER_PROFILE_FAILED_UPDATE_TITLE:0 "Mancato aggiornamento"
+ CAREER_PROFILE_FAILED_UPDATE_MSG:0 "Non è stato possibile aggiornare la carriera o i dati personali. Riprovare più tardi."
+ CAREER_PROFILE_STEAM_NOT_RUNNING:0 "La carriera non è disponibile se il client Steam non è in esecuzione."
+ CAREER_PROFILE_SWITCHER_TOOLTIP:0 "§HVisibilité du profil§!\n\nImpostare su « Pubblico » se volete che il vostro profilo sia visibile ai vostri amici, o disattivatelo se volete che sia privato."
+ CAREER_PROFILE_SHOW_IN_STORE:1 "Mostra di più"
+
+ # Statistics
+ CAREER_PROFILE_TOTAL_OWN_CASUALTIES_LABEL:0 "Le tue perdite"
+ CAREER_PROFILE_ENEMY_CASUALTIES_LABEL:0 "Perdite nemiche"
+ CAREER_PROFILE_CASUALTIES_PER_WEEK_LABEL:0 "Perdite a settimana"
+
+ # Playthrough overview
+ CAREER_PROFILE_END_GAME_TAB_LABEL:1 "Statistiche"
+ CAREER_PROFILE_AWARDS_NOT_AVAILABLE_IN_MULTIPLAYER:0 "Le ricompense non sono disponibili in multiplayer."
+
+ # DLC promotion
+ BY_BLOOD_ALONE:0 "By Blood Alone"
+ DLC_DESCRIPTION_dlc036:0 "Costruire un nuovo impero, resistere all'aggressione straniera o esplorare i limiti della neutralità. By Blood Alone aggiunge ed espande la storia alternativa e le opzioni di gioco per l'Italia, l'Etiopia e la Svizzera, oltre a molte altre importanti modifiche."
+
+ # Profile Picture Tab
+ CAREER_PROFILE_TOOLTIP_BRONZE:0 "Sbloccato da $NAME|H$ bronzo"
+ CAREER_PROFILE_TOOLTIP_SILVER:0 "Sbloccato da $NAME|H$ argento"
+ CAREER_PROFILE_TOOLTIP_GOLD:0 "Sbloccato da $NAME|H$ oro"
+ CAREER_PROFILE_OFFENSIVE_BATTLES_LABEL:0 "Offensive battles"
+ CAREER_PROFILE_DEFENSIVE_BATTLES_LABEL:0 "Defensive battles"
+ CAREER_PROFILE_TOTAL_BATTLES_LABEL:0 "Numero totale di battaglie"
+ CAREER_PROFILE_OFFENSIVE_BATTLES_RATIO_LABEL:0 "Offensive battles ratio"
+ CAREER_PROFILE_BATTLES_AGAINST_ENCIRCLED_LABEL:0 "Battles against encircled"
+ CAREER_PROFILE_BATTLES_AGAINST_ENCIRCLED_RATIO_LABEL:0 "Rapporto battaglie contro accerchiati"
+ CAREER_PROFILE_BATTLES_WITH_AIR_SUPPORT_LABEL:0 "Battaglie con supporto aereo"
+ CAREER_PROFILE_BATTLES_WITH_AIR_SUPPORT_RATIO_LABEL:0 "Rapporto battaglie con supporto aereo"
+ CAREER_PROFILE_YEARS_AT_WAR_LABEL:0 "Years at war"
+ CAREER_PROFILE_PROVINCES_GAINED_LABEL:0 "Provinces gained"
+ CAREER_PROFILE_PROVINCES_LOST_LABEL:0 "Provinces lost"
+ CAREER_PROFILE_PROVINCES_GAINED_PER_YEAR_LABEL:1 "Province stimate guadagnate/perse all'anno"
+ CAREER_PROFILE_DESIGNED_PLANES_LABEL:0 "Airplanes designed"
+ CAREER_PROFILE_FIELD_OFFICERS_PROMOTED_LABEL:0 "Ufficiali di campo promossi a generali"
+ CAREER_PROFILE_SHIPS_SUNK_BY_MARITIME_LABEL:0 "Navi affondate dai bombardieri da pattugliamento navale"
+ CAREER_PROFILE_MUSSOLINI_MISSIONS_LABEL:0 "Completed Mussolini Missions"
+ CAREER_PROFILE_MIO_SIZE_UPS_LABEL: "Ampliamenti delle Organizzazioni Industriali Militari"
+ CAREER_PROFILE_SPECIAL_FORCES_DEPLOYED_LABEL: "Special forces deployed"
+ CAREER_PROFILE_EQUIPMENT_SOLD_LABEL: "Unità di equipaggiamento vendute sul mercato"
+ CAREER_PROFILE_SPECIAL_PROJECTS_COMPLETED_LABEL: "Special Projects completed"
+ CAREER_PROFILE_LAUNCHED_RAIDS_LABEL: "Launched raids"
+ CAREER_PROFILE_SCIENTIST_LEVEL_UPS_LABEL: "Scientist level-ups"
+ 
+ REQUIRES_DLC_TEXT: "Requires DLC $DLC|Y$"
+ DLC_OWNED_TEXT: "§GPossiedi questo contenuto!§!"
+ DLC_NOT_OWNED_TEXT: "§HClick to visit the store page for this content.§!"

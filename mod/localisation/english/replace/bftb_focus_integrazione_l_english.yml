@@ -1,0 +1,13 @@
+﻿l_english:
+ SOV_isolating_turkey:0 "Sostenute le ambizioni contro la Turchia"
+ GRE_if_does_right_to_rule_effect_tt:0 "Se il focus §Y$GRE_the_right_to_rule$§! è stato completato:\n"
+ GRE_if_does_metaxism_effect_tt:0 "Se il focus §Y$GRE_metaxism_focus$§! è stato completato:\n"
+ schachtplan_required_tt:0 "Non possiede alcuna variante dello §YSchachtplan§!"
+ TUR_continue_the_sumerbank_industrialization_scheme:0 "Continuare il programma di industrializzazione Sümerbank"
+ TUR_continue_the_sumerbank_industrialization_scheme_desc:0 "Istituita nel 1933, la fabbrica tessile Sümerbank è una banca statale che finanzia la costruzione e lo sviluppo dell'industria tessile nel nostro paese. Dovremmo continuare ad ampliare le responsabilità della banca ed espandere le nostre industrie in linea con il piano quinquennale."
+ TUR_continue_the_sumerbank_industrialization_scheme_tt:0 "Se §Y$TUR_first_five_year_plan$§! è §GAttivo§!:"
+ TUR_continue_the_sumerbank_industrialization_scheme_2_tt:0 "Se §Y$TUR_first_five_year_plan$§! NON è attivo:"
+ TUR_millet_mektebi_focus:0 "Millet Mektepleri"
+ TUR_millet_mektebi_focus_desc:0 "Sebbene il programma sia in corso da parecchio tempo, le riforme dell'alfabeto e della lingua sono ancora in fase di attuazione in tutto il paese. Per combattere il diffuso analfabetismo, dovremmo avvalerci della Società per la Ricerca sulla Lingua Turca e del programma scolastico nazionale. Bisogna inoltre finanziare le squadre di insegnanti itineranti che si spostano tra i villaggi privi di scuole, in una campagna per aumentare l'alfabetizzazione."
+ TUR_third_expedition_to_aceh:0 "Una terza spedizione ottomana ad Aceh"
+ TUR_third_expedition_to_aceh_desc:0 "Ora che l'Impero è di nuovo sulla giusta strada, è giunto il momento di riaffermare il nostro controllo sui protettorati e sui domini d'oltremare un tempo sotto il nostro dominio. Per farlo dobbiamo assicurarci che la nostra marina sia all'altezza, e il primo obiettivo sarà ristabilire il protettorato su Aceh."

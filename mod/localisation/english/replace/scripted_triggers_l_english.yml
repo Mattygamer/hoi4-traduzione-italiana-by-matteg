@@ -1,0 +1,9 @@
+﻿l_english:
+ is_controlled_by_ROOT_or_ally:0 "Controllato da §H[Root.GetName]§! o da uno dei suoi alleati."
+ is_league_of_nations_member_tt:0 "È un Paese membro della Società delle Nazioni"
+ has_war_with_non_exiled_country_tt:0 "In guerra con un paese non in esilio"
+ state_is_fully_controlled_by_ROOT_or_subject_tt:0 "È sotto il pieno controllo di §Y[ROOT.GetFlag][ROOT.GetNameDef]§! o da qualsiasi §Yassoggettato [ROOT.GetAdjective]§!"
+ is_at_peace_exiled_countries_excluded_tt:0 "È in pace (esclusa la guerra con i paesi in esilio)"
+ is_alpine_TT:0 "È uno Stato alpino"
+ is_not_controlled_by_ROOT_or_ally: "§YNon§! è controllato da §H[Root.GetNameDef]§! o uno dei suoi alleati."
+ state_is_fully_controlled_by_ROOT_subject_or_faction_member_tt: "E' pienamente controllato da §Y[ROOT.GetFlag][ROOT.GetNameDef]§!, un qualsiasi soggetto §Y[ROOT.GetAdjective]§! o un §Ymembro della sua fazione§!"

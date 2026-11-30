@@ -1,0 +1,13 @@
+﻿l_english:
+ CZE_bop_army_readiness:0 "Prontezza dell'Esercito"
+ CZE_bop_army_readiness_of_power_category:0 "L'Esercito cecoslovacco è unito e pronto ad affrontare le sfide future. Tuttavia, la politica interna e gli eventi internazionali potrebbero minare la fiducia dell'Esercito nella capacità di difendere adeguatamente il paese."
+ CZE_bop_army_readiness_of_power_category_desc:0 "L'Esercito cecoslovacco è unito e pronto ad affrontare le sfide future. Tuttavia, la politica interna e gli eventi internazionali potrebbero minare la fiducia dell'Esercito nella capacità di difendere adeguatamente il paese."
+ CZE_bop_army_readiness_left_side:0 "Esercito Impreparato"
+ CZE_bop_army_low_confidence:0 "Esercito Impreparato"
+ CZE_bop_army_very_low_confidence:0 "Esercito Molto Impreparato"
+ CZE_bop_army_readiness_right_side:0 "Esercito Preparato"
+ CZE_bop_army_high_confidence:0 "Esercito Preparato"
+ CZE_bop_army_very_high_confidence:0 "Esercito Molto Preparato"
+ CZE_bop_army_readiness_middle:0 "Prontezza dell'Esercito Media"
+ CZE_bop_modifier_czech_sovereignty_is_threatened:0 "Vicini Minacciosi"
+ CZE_bop_has_started_tt:0 "§Y$CZE_bop_army_readiness$§! L'Equilibrio di Potere è iniziato in §Y[ROOT.GetName]§!."

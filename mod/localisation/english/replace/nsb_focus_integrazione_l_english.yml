@@ -1,0 +1,8 @@
+﻿l_english:
+ LIT_occupation_tt:0 "Effetti perché §Y[LIT.GetNameDef]§! ha completato §Y$LIT_occupation$§!:"
+ BALTIC_seek_support_of_soviets_tt:0 "§RAccogliere l'influenza [SOV.GetAdjective] ci porterà a diventare loro fantoccio una volta iniziata la rivoluzione.§!"
+ SOV_found_the_warsaw_pact:0 "Fondare il Patto di Varsavia"
+ SOV_found_the_warsaw_pact_desc:0 "Con i venti di cambiamento che soffiano sull'Europa, diventa sempre più chiaro che avremo bisogno di un trattato di difesa collettiva per respingere ogni aggressione dell'Occidente decadente. A tal fine, dovremmo formalizzare l'Organizzazione del Patto di Varsavia, complemento militare del COMECON."
+ SOV_warsaw_pact_faction:0 "Patto di Varsavia"
+ SOV_approach_primakov_desc:0 "Vitalij Primakov è uno dei nostri migliori comandanti di cavalleria, e il suo sostegno sarebbe molto prezioso per cercare di mettere in sicurezza il Paese."
+ modify_the_red_army_tt:0 "Modifica §YL'Armata Rossa§! di: "

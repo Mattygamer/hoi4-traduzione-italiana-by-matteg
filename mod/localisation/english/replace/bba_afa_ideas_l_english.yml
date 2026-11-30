@@ -1,0 +1,18 @@
+﻿l_english:
+ 
+ bba_AFA_skilled_desert_warriors:0 "Soldati Esperti nella Guerra nel Deserto"
+ bba_AFA_skilled_desert_warriors_desc:0 "I soldati Afar sono da sempre noti per la loro abilità nei combattimenti nel deserto ed è per questo motivo, oltre che per le asperità della regione del Danakil, che l'Aussa è riuscita a evitare l'annessione da parte dell'impero etiope per così tanto tempo."
+ HOA_state_bank_idea:0 "Banca di Stato di [ROOT.GetNameDef]"
+ HOA_state_funded_projects_idea:0 "Progetti Finanziati dallo Stato"
+ HOA_improved_irregulars_idea:0 "Miglioramento delle Tecniche Militari Irregolari"
+ HOA_every_man_a_warrior_idea:0 "Ogni uomo è un Guerriero"
+ HOA_our_finest_idea:0 "Il Nostro Meglio"
+ HOA_our_strength_idea:0 "La Forza del Popolo [ROOT.GetAdjective]"
+ HOA_education_idea:0 "Miglioramento dell'Istruzione"
+ HOA_volunteers_idea:0 "Il Corpo di Volontari [ROOT.GetAdjective]"
+ HOA_jagged_alliance_idea:0 "Protezione nelle Alleanze"
+ HOA_rallying_the_people_idea:0 "Radunare il Popolo"
+ HOA_rightfully_ours_idea:0 "Rivendicare l'Impero"
+
+
+

@@ -1,0 +1,5 @@
+﻿l_english:
+ ETH_peoples_army_focus:0 "L'Esercito del Popolo"
+ ETH_peoples_army_focus_desc:0 "Nonostante la nostra iniziale debolezza nella guerra moderna, siamo riusciti a rallentare l'invasione [ITA.GetAdjective] ricorrendo a tattiche non convenzionali. Possiamo inserire questo nella nostra dottrina militare e addestrare i nostri ufficiali a condurre la guerra asimmetrica."
+ add_faction_goal_secure_north_africa_tt:0 "Aggiunge l'obiettivo §Y$secure_north_africa_goal_name$§! se [ROOT.GetName] fa parte di una fazione."
+ ITA_has_disbanded_blackshirts_tt_NOT:0 "NO: ha sciolto le Camicie Nere"

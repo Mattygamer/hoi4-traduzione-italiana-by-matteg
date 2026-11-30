@@ -1,0 +1,5 @@
+﻿l_english:
+ BBA_italy_council_deposes_duce.2.t:0 "Il Gran Consiglio valuta l'intervento diretto"
+ BBA_italy_council_deposes_duce.2.desc:0 "A causa delle recenti prove e tribolazioni affrontate da [ROOT.GetLeader], il Gran Consiglio ha iniziato a tramare per togliergli il potere e impossessarsene, una mossa impopolare che potrebbe persino portare a una guerra civile nella nostra nazione. Dobbiamo fare tutto il possibile per ridurre il rischio che ciò accada."
+ BBA_italy_council_deposes_duce.2.a:0 "Dobbiamo prendere misure drastiche per evitare che ciò accada!"
+ ITA_grand_council_considers_intervention_tt:0 "Se il potere passerà ulteriormente nelle mani del §YGran Consiglio§!, potrebbe §RPrendere il potere§! da §Y[ROOT.GetLeader]!§!"

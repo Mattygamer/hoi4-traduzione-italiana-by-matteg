@@ -1,0 +1,7 @@
+﻿l_english:
+ AIR_MISSION_INTEL_RANGE_MISSILES:0 "In questa regione ci sono $RANGE|H$ missili assegnati alla missione $MISSION|H$."
+ AIR_MISSION_INTEL_RANGE_GUNS:0 "In questa regione ci sono $RANGE|H$ cannoni assegnati alla missione $MISSION|H$."
+ MIN_INTEL_REQUIRED_FOR_GRAND_DOCTRINE:0 "Intelligence richiesta per visualizzare la Grande dottrina: $MIN|H.0%$"
+ MIN_INTEL_REQUIRED_FOR_SUBDOCTRINES:0 "Intelligence richiesta per visualizzare le sottodottrine: $MIN|H.0%$"
+ MIN_INTEL_REQUIRED_FOR_MASTERY:0 "Intelligence richiesta per visualizzare i livelli di £doctrine_mastery Padronanza: $MIN|H.0%$"
+ NAVY_LEDGER_THRESHOLD_FULL_DOMINANCE:0 "Nessuna penalità al dominio navale"

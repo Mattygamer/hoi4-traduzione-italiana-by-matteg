@@ -1,0 +1,10 @@
+l_italian:
+ PDX_DUMMY_LOCALIZATION:0 ""
+ l_english:0 "Inglese"
+ l_braz_por:0 "Portoghese Brasiliano"
+ l_french:0 "Francese"
+ l_german:0 "Tedesco"
+ l_polish:0 "Polacco"
+ l_russian:0 "Russo"
+ l_spanish:0 "Spagnolo"
+ l_italian:0 "Italiano"

@@ -1,0 +1,9 @@
+﻿l_english:
+ germany.55.e:0 "Istituisci Boemia e Slovacchia entrambe come stati fantoccio"
+ china.1.b_tt_SND:0 "§Y[SND.GetNameDefCap]§! sarà sottoposta a pressioni affinché ceda il proprio territorio a §Y[JAP.GetName]§!"
+ china.1.b_tt_HBC:0 "§Y[HBC.GetNameDefCap]§! sarà sottoposta a pressioni affinché ceda il proprio territorio a §Y[JAP.GetName]§!"
+ soviet.13.d.2:0 "Il governo [FROM.GetAdjective] ha respinto le nostre richieste, ma era prevedibile. Se vogliamo la Carelia, dovremo prenderla con la forza. È giunto il momento di dare loro una lezione che non dimenticheranno!"
+ finland.8.b:0 "Abbiamo bisogno di tutta [From.GetNameDef]"
+ germany.89.a.tt:0 "§Y[ROOT.GetName]§! aderisce a §Y$the_berlin_moscow_axis$§!."
+ generic.5.t.backup:0 "[From.GetNameDefCap] ci invita nella sua fazione"
+ wtt_xian_incident_warning_8:0 "§R[CHI.GetNameDef] potrebbe decidere di dichiarare guerra per questo!§!"
